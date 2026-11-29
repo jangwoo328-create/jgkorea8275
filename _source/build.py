@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261127'
+VER = '20261129'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -152,6 +152,10 @@ TV_SPINE = [('칼럼', '허리디스크, 꼭 수술해야 하나요? 치료 기�
             ('방송통합본', '1~4부 한 번에 보기', 'https://blog.naver.com/jgkorea8275/221188934176')]
 TV_SPINE_SERIES = '[요통과 허리디스크]'
 TV_SPINE_TOPIC = {'칼럼': '건강 칼럼', '방송1부': TV_SPINE_SERIES, '방송2부': TV_SPINE_SERIES, '방송3부': TV_SPINE_SERIES, '방송4부': TV_SPINE_SERIES, '방송통합본': TV_SPINE_SERIES}
+TV_TRAFFIC = [('종합편', '교통사고 후유증 치료, 이것만 알면 됩니다', 'traffic-accident.html', '접수·8주룰·진단서·한방치료'),
+              ('1편', '사고 직후 괜찮아 보여도, 이것만은 챙기세요', 'traffic-series-1.html', '사고 직후·내원 준비물'),
+              ('2편', '대인접수·대물접수·운전자보험, 무엇이 다른가요?', 'traffic-series-2.html', '보험 접수'),
+              ('3편', '8주룰, 사고 난 날부터 계산합니다', 'traffic-series-3.html', '치료 기간')]
 TV_BOYAK = [('방송1부', '오해의 종류와 녹용', 'https://blog.naver.com/jgkorea8275/223459097458'),
             ('방송2부', '노년보약, 여름보약', 'https://blog.naver.com/jgkorea8275/223459148340'),
             ('방송3부', '금기식? 먹고 살찌는 거 아닌가?', 'https://blog.naver.com/jgkorea8275/223459164071'),
@@ -163,7 +167,8 @@ def tv_sheet(sid, title, items, series=TV_SPINE_SERIES, kicker='방송 출연분
         sm = sm or (series if isinstance(series, str) else series[n])
         ext = u.startswith('http')
         tgt = ' target="_blank" rel="noopener"' if ext else ''
-        return f'<li><a href="{u}"{tgt}><span class="n{' num' if n.isdigit() else ''}">{n}</span><span class="t"><small>{sm}</small>{t}</span>{ic("ext" if ext else "chev")}</a></li>'
+        hl = ' class="hl"' if n in ('방송통합본', '종합편') else ''
+        return f'<li{hl}><a href="{u}"{tgt}><span class="n{' num' if n.isdigit() else ''}">{n}</span><span class="t"><small>{sm}</small>{t}</span>{ic("ext" if ext else "chev")}</a></li>'
     lis = ''.join(li(*it) for it in items)
     return (f'    <dialog class="sheet" id="{sid}" aria-labelledby="{sid}-h"><div class="sheet-in">'
             f'<div class="sheet-hd"><p class="sheet-k">{kicker}</p><h3 id="{sid}-h">{title}</h3>'
@@ -176,7 +181,7 @@ COL_MUSCLE = [('1', '삐끗했는데 왜 이렇게 오래 가죠? 근육·인대
               ('5', '어깨 힘줄(회전근개) 부분 파열, 수술해야 하나요? 치료방법과 회복기간', 'column-8.html'),
               ('6', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html')]
 COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통'}
-CLINIC_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "name": "정관고려한의원", "url": "https://jgkorea8275.co.kr/", "telephone": "+82-51-727-8275", "image": "https://jgkorea8275.co.kr/og-image-2.jpg", "logo": "https://jgkorea8275.co.kr/images/c9de5ada.png", "description": "부산 기장군 정관읍 정관고려한의원. 한의학박사·한방재활의학과 전문의가 직접 진료합니다. 교통사고 후유증, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능. 051-727-8275", "medicalSpecialty": "Physiatry", "address": {"@type": "PostalAddress", "streetAddress": "정관4로 37 2층", "addressLocality": "기장군 정관읍", "addressRegion": "부산광역시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00"}], "founder": {"@type": "Person", "name": "박장우", "jobTitle": "대표원장"}, "foundingDate": "2010", "sameAs": ["https://blog.naver.com/jgkorea8275"]}
+CLINIC_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "name": "정관고려한의원", "url": "https://jgkorea8275.co.kr/", "telephone": "+82-51-727-8275", "image": "https://jgkorea8275.co.kr/og-image-2.jpg", "logo": "https://jgkorea8275.co.kr/images/c9de5ada.png", "description": "부산 기장군 정관읍 정관고려한의원. 한의학박사·한방재활의학과 전문의가 직접 진료합니다. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능. 051-727-8275", "medicalSpecialty": "Physiatry", "address": {"@type": "PostalAddress", "streetAddress": "정관4로 37 2층", "addressLocality": "기장군 정관읍", "addressRegion": "부산광역시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00"}], "founder": {"@type": "Person", "name": "박장우", "jobTitle": "대표원장"}, "foundingDate": "2010", "sameAs": ["https://blog.naver.com/jgkorea8275"]}
 
 FAQS = [
     ('예약 없이 가도 진료받을 수 있나요?', '네, 예약 없이 언제든 방문하셔서 진료받으실 수 있습니다.'),
@@ -221,7 +226,7 @@ def spin(items, label, ratio, cls='', extra=''):
 
 def index():
     areas = [
-        ('car', '교통사고 후유증', '사고 이후 남은 통증과 불편을 전문적으로 진료', 'traffic-accident.html', '안내 보기', True),
+        ('car', '교통사고 후유증', '사고 이후 남은 통증과 불편을 전문적으로 진료', '#tv-traffic', '종합편·연재 보기', True),
         ('spine', '허리·목디스크', '허리통증·다리 저림<br>목통증·팔 저림', '#tv-spine', '칼럼·방송 출연분 보기', False),
         ('knee', '근육통·관절통', '어깨·팔꿈치·손목 통증<br>고관절·무릎·발목 통증', '#tv-muscle', '칼럼 보기', False),
         ('neck', '담결림', '목과 등의 담을 사혈부항과 침, 약침 등을 이용해 치료', 'column-5.html', '칼럼 보기', False),
@@ -271,7 +276,7 @@ def index():
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>정관고려한의원 | 부산 기장군 정관읍 한방재활의학과 전문의</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 교통사고 후유증, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.">
+<meta name="description" content="정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.">
 <meta name="google-site-verification" content="j5edXme60Dbx0P52GLduuovIJlDX7XBwTngunqrttzU" />
 <meta name="naver-site-verification" content="7645e75f9b64aa19ec814efb47641c5b23b4a674" />
 <meta name="theme-color" content="#171511">
@@ -282,7 +287,7 @@ def index():
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="정관고려한의원">
 <meta property="og:title" content="정관고려한의원 | 부산 기장군 정관읍">
-<meta property="og:description" content="정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 교통사고 후유증, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.">
+<meta property="og:description" content="정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.">
 <meta property="og:url" content="https://jgkorea8275.co.kr/">
 <meta property="og:image" content="https://jgkorea8275.co.kr/og-image-2.jpg">
 <meta property="og:image:secure_url" content="https://jgkorea8275.co.kr/og-image-2.jpg">
@@ -334,7 +339,7 @@ def index():
     <h2>주요 진료 분야</h2>
     <p class="lead"><b class="lead-em">한방재활의학과 전문의</b>가 통증이 생긴 원인부터 살펴 진료합니다. 특히 교통사고 후유증을 전문적으로 봅니다.</p>
     <div class="areas">{cards}</div>
-{tv_sheet("tv-spine", "허리·목디스크", TV_SPINE, TV_SPINE_TOPIC, "칼럼 · 방송 출연분", "칼럼은 홈페이지에서, 방송 출연분은 네이버 블로그에서 열립니다.")}{tv_sheet("tv-boyak", "보약 처방", TV_BOYAK, TV_BOYAK_SERIES)}{tv_sheet("tv-muscle", "근육통·관절통", COL_MUSCLE, COL_MUSCLE_TOPIC, "건강 칼럼", "원장이 직접 쓴 칼럼으로 이동합니다.")}
+{tv_sheet("tv-traffic", "교통사고 후유증", TV_TRAFFIC, "", "종합편 · 연재", "종합편에 전체 내용을, 연재에서 한 편씩 나누어 안내합니다.")}{tv_sheet("tv-spine", "허리·목디스크", TV_SPINE, TV_SPINE_TOPIC, "칼럼 · 방송 출연분", "칼럼은 홈페이지에서, 방송 출연분은 네이버 블로그에서 열립니다.")}{tv_sheet("tv-boyak", "보약 처방", TV_BOYAK, TV_BOYAK_SERIES)}{tv_sheet("tv-muscle", "근육통·관절통", COL_MUSCLE, COL_MUSCLE_TOPIC, "건강 칼럼", "원장이 직접 쓴 칼럼으로 이동합니다.")}
   </div>
 </section>
 
@@ -3593,7 +3598,7 @@ def rss():
     <title>정관고려한의원</title>
     <link>{SITE}</link>
     <atom:link href="{SITE}rss.xml" rel="self" type="application/rss+xml"/>
-    <description>정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 교통사고 후유증, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.</description>
+    <description>정관고려한의원. 한의학박사·한방재활의학과 전문의 진료. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능.</description>
     <language>ko</language>
     <lastBuildDate>{POSTS[0]['date']}</lastBuildDate>
     <image>
