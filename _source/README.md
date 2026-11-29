@@ -12,5 +12,3 @@
 - `preview/` : 모바일 미리보기 창, 컴퓨터 화면 대문 사진 조절 화면
 
 원본이 만들지 않는 페이지: `traffic-accident.html`(교통사고 후유증 안내), `404.html` — 반영할 때 그대로 둡니다.
-
-- `tools/traffic_series.py` : 교통사고 후유증 연재(`traffic-series-N.html`)를 만들고, `traffic-accident.html`의 연재 목록(SERIES:START~END)과 sitemap.xml을 갱신합니다. 새 편은 SERIES에 한 편을 추가한 뒤 저장소 루트에서 `python3 _source/tools/traffic_series.py` 실행. 그림은 `images/ta-sN-*.jpg`.
