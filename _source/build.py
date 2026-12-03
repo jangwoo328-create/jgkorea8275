@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261202'
+VER = '20261203'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -168,7 +168,7 @@ def tv_sheet(sid, title, items, series=TV_SPINE_SERIES, kicker='방송 출연분
         ext = u.startswith('http')
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         hl = ' class="hl"' if n in ('방송통합본', '종합편') else ''
-        return f'<li{hl}><a href="{u}"{tgt}><span class="n{' num' if n.isdigit() else ''}">{n}</span><span class="t"><small>{sm}</small>{t}</span>{ic("ext" if ext else "chev")}</a></li>'
+        return f'<li{hl}><a href="{u}"{tgt}><span class="n{' num' if n.isdigit() else ''}{' tv' if n.startswith('방송') else ''}">{n}</span><span class="t"><small>{sm}</small>{t}</span>{ic("ext" if ext else "chev")}</a></li>'
     lis = ''.join(li(*it) for it in items)
     return (f'    <dialog class="sheet" id="{sid}" aria-labelledby="{sid}-h"><div class="sheet-in">'
             f'<div class="sheet-hd"><p class="sheet-k">{kicker}</p><h3 id="{sid}-h">{title}</h3>'
