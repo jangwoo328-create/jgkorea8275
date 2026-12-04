@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261203'
+VER = '20261204'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -155,7 +155,8 @@ TV_SPINE_TOPIC = {'칼럼': '건강 칼럼', '방송1부': TV_SPINE_SERIES, '방
 TV_TRAFFIC = [('종합편', '교통사고 후유증 치료, 이것만 알면 됩니다', 'traffic-accident.html', '접수·8주룰·진단서·한방치료'),
               ('1편', '사고 직후 괜찮아 보여도, 이것만은 챙기세요', 'traffic-series-1.html', '사고 직후·내원 준비물'),
               ('2편', '대인접수·대물접수·운전자보험, 무엇이 다른가요?', 'traffic-series-2.html', '보험 접수'),
-              ('3편', '8주룰, 사고 난 날부터 계산합니다', 'traffic-series-3.html', '치료 기간')]
+              ('3편', '8주룰, 사고 난 날부터 계산합니다', 'traffic-series-3.html', '치료 기간'),
+              ('4편', '치료는 얼마나 자주 받나요?', 'traffic-series-4.html', '치료 횟수·일정')]
 TV_BOYAK = [('방송1부', '오해의 종류와 녹용', 'https://blog.naver.com/jgkorea8275/223459097458'),
             ('방송2부', '노년보약, 여름보약', 'https://blog.naver.com/jgkorea8275/223459148340'),
             ('방송3부', '금기식? 먹고 살찌는 거 아닌가?', 'https://blog.naver.com/jgkorea8275/223459164071'),
@@ -179,8 +180,9 @@ COL_MUSCLE = [('1', '삐끗했는데 왜 이렇게 오래 가죠? 근육·인대
               ('3', '자다가 종아리에 쥐가 나요 (야간 하지 경련의 원인과 대처법)', 'column-4.html'),
               ('4', '어깨가 아프면 다 오십견일까요? (오십견의 특징과 운동법)', 'column-3.html'),
               ('5', '어깨 힘줄(회전근개) 부분 파열, 수술해야 하나요? 치료방법과 회복기간', 'column-8.html'),
-              ('6', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html')]
-COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통'}
+              ('6', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html'),
+              ('7', '테니스엘보, 왜 자꾸 도질까요?', 'column-13.html')]
+COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통', '7': '테니스엘보'}
 CLINIC_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "name": "정관고려한의원", "url": "https://jgkorea8275.co.kr/", "telephone": "+82-51-727-8275", "image": "https://jgkorea8275.co.kr/og-image-2.jpg", "logo": "https://jgkorea8275.co.kr/images/c9de5ada.png", "description": "부산 기장군 정관읍 정관고려한의원. 한의학박사·한방재활의학과 전문의가 직접 진료합니다. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능. 051-727-8275", "medicalSpecialty": "Physiatry", "address": {"@type": "PostalAddress", "streetAddress": "정관4로 37 2층", "addressLocality": "기장군 정관읍", "addressRegion": "부산광역시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00"}], "founder": {"@type": "Person", "name": "박장우", "jobTitle": "대표원장"}, "foundingDate": "2010", "sameAs": ["https://blog.naver.com/jgkorea8275"]}
 
 FAQS = [
@@ -422,6 +424,15 @@ def index():
       <a class="btn-dark" href="{BLOG}" target="_blank" rel="noopener" style="margin-top:22px">블로그에서 더 보기{ic("chev")}</a>
     </div>
     <div class="col-list">
+    <a class="colcard" href="column-13.html">
+      <img src="images/column-13-hero.jpg" alt="테니스엘보 · 테니스엘보, 왜 자꾸 도질까요?" width="743" height="743" loading="lazy">
+      <div class="body">
+        <span class="chip">칼럼 · 테니스엘보</span>
+        <h3>테니스엘보, 왜 자꾸 도질까요? — 테니스엘보와 같은 건병증이 오래가는 이유와 치료</h3>
+        <p>"원장님, 주사도 맞았는데 또 아파요" 테니스엘보가 오래가고 자꾸 도지는 이유, 주사와 침·전침 치료의 연구 결과, 회복 기간과 집에서 하는 운동을 정리했습니다.</p>
+        <time datetime="2026-12-03">2026.12.03</time>
+      </div>
+    </a>
     <a class="colcard" href="column-12.html">
       <img src="images/column-12-hero.jpg" alt="손떨림 · 젓가락질할 때 손이 떨려요, 혹시 파킨슨병일까요?" width="743" height="743" loading="lazy">
       <div class="body">
@@ -3776,6 +3787,275 @@ def column12():
 '''
     return head + '\n' + body
 
+COL13_URL = 'https://jgkorea8275.co.kr/column-13.html'
+COL13_TITLE = "테니스엘보, 왜 자꾸 도질까요? — 테니스엘보와 같은 건병증이 오래가는 이유와 치료"
+COL13_LD = {"@context": "https://schema.org", "@type": "Article", "headline": "테니스엘보, 왜 자꾸 도질까요? — 테니스엘보와 같은 건병증이 오래가는 이유와 치료", "datePublished": "2026-12-03", "image": ["https://jgkorea8275.co.kr/images/column-13-hero.jpg"], "mainEntityOfPage": "https://jgkorea8275.co.kr/column-13.html", "author": {"@type": "Person", "name": "박장우", "jobTitle": "한의학박사, 한방재활의학과 전문의"}, "publisher": {"@type": "Organization", "name": "정관고려한의원", "logo": {"@type": "ImageObject", "url": "https://jgkorea8275.co.kr/favicon.png"}}}
+COL13_CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "정관고려한의원", "item": "https://jgkorea8275.co.kr/"},
+    {"@type": "ListItem", "position": 2, "name": "칼럼 및 에세이", "item": "https://jgkorea8275.co.kr/#column"},
+    {"@type": "ListItem", "position": 3, "name": "테니스엘보, 왜 자꾸 도질까요?", "item": "https://jgkorea8275.co.kr/column-13.html"}]}
+
+def column13():
+    title = COL13_TITLE.replace('"', '&quot;')
+    title_plain = title
+    title_attr = title
+    desc = "테니스엘보(외측상과염)는 염증보다 수리가 덜 된 힘줄, 건병증입니다. 스테로이드 주사가 1년 뒤 역전되는 이유, 침과 전침이 힘줄 회복을 돕는 원리, 회복 기간과 집에서 하는 운동을 정리했습니다."
+    toc = [('s1', "힘줄에 '불'이 난 게 아니라 '수리'가 덜 된 상태입니다"), ('s2', '주사 한 대, 왜 조심해야 할까요?'), ('s3', '침 치료, 무엇이 밝혀졌을까요?'),
+           ('s4', '정관고려한의원의 전침 치료'), ('s5', '얼마나 치료하면 나을까요?'), ('s6', '아플 때는 아끼고, 가라앉으면 조금씩 움직이세요'), ('s7', '오늘 꼭 기억하실 3가지')]
+    chk = lambda t: f'<li>{ic("check")}<span>{t}</span></li>'
+    toc_html = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    head = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title_plain} | 칼럼 | 정관고려한의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#171511">
+<link rel="canonical" href="{COL13_URL}">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" type="application/rss+xml" title="정관고려한의원 칼럼·에세이" href="https://jgkorea8275.co.kr/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="정관고려한의원">
+<meta property="og:title" content="{title_attr} | 정관고려한의원 칼럼">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{COL13_URL}">
+<meta property="og:image" content="https://jgkorea8275.co.kr/images/column-13-hero.jpg">
+<meta property="og:image:width" content="743">
+<meta property="og:image:height" content="743">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jgkorea8275.co.kr/images/column-13-hero.jpg">
+<meta property="article:published_time" content="2026-12-03">
+<script type="application/ld+json">{json.dumps(COL13_LD, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(COL13_CRUMB, ensure_ascii=False)}</script>
+{FONTS}
+<link rel="stylesheet" href="assets/site.css?v={VER}">
+</head>'''
+
+    body = f'''<body class="has-dock">
+{SPRITE}
+{header('index.html')}
+<div class="cbanner">
+  <img src="images/column-banner.jpg" alt="" width="1600" height="900">
+  <div class="wrap"><p class="ttl">건강 칼럼</p><p>진료실에서 자주 받는 질문을 쉽게 풀어 씁니다.</p></div>
+</div>
+<main class="art column">
+  <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+  <header class="art-head">
+    <span class="chip">칼럼 · 테니스엘보</span>
+    <h1>{title}</h1>
+    
+    <p class="art-meta"><span><time datetime="2026-12-03">2026.12.03</time></span><span>정관고려한의원 건강 칼럼</span></p>
+  </header>
+
+  <section class="sum" aria-labelledby="sum-h">
+    <h2 id="sum-h">이 글에서 알 수 있는 내용</h2>
+    <ul>
+      {chk('테니스엘보가 오래가고 자꾸 도지는 이유')}
+      {chk('스테로이드 주사와 침·전침 치료, 연구로 본 효과')}
+      {chk('회복 기간과 집에서 하는 운동 두 가지')}
+    </ul>
+    <details class="toc"><summary>목차 보기{ic("down")}</summary><ol>{toc_html}</ol></details>
+  </section>
+
+  <div class="prose" data-size="0">
+    <figure><img src="images/column-13-hero.jpg" alt="테니스엘보 · “원장님, 주사도 맞았는데 또 아파요” 테니스엘보, 왜 자꾸 도질까요? — 테니스엘보와 같은 건병증이 오래가는 이유와 치료. 팔꿈치 바깥쪽 힘줄이 흐트러진 상태입니다" width="743" height="743"></figure>
+
+    <p>테니스엘보로 한의원을 찾으시는 분들의 문진표를 보면, 유독 겹치는 공통점이 있습니다. 아프기 시작한 지 꽤 오래되었고, 이미 여러 치료를 거쳐 오셨다는 점입니다.</p>
+    <ul class="dl">
+      <li>컴퓨터 작업을 오래 하다 아파져 주사를 맞고 한동안 괜찮았지만, 다시 도져 물리치료를 받아도 그대로인 분</li>
+      <li>고물상 일을 하며 1년 넘게 아프고, 주사를 세 번 맞고 진통제를 먹다가 속이 불편해 끊으신 분</li>
+      <li>문구점을 하며 5년 넘게, 미용실 일을 하며 7년째 좋아졌다 나빠졌다를 되풀이하시는 분</li>
+      <li>기계 만지는 일을 하며 체외충격파를 받아 봤지만 그때뿐이었다는 분</li>
+    </ul>
+    <p>오래되지 않은 분들도 있습니다. 골프를 배운 지 3주 만에, 배드민턴을 치다가, 사무직에서 무거운 것을 많이 드는 부서로 옮기고 몇 달 만에 아프기 시작한 분들이죠.</p>
+    <p>그동안 받은 치료가 어땠는지 여쭤보면, 대개 받을 때뿐이었다거나 별로 나아지지 않았다고 하십니다.</p>
+    <p>처음 진단받으셨을 때는 주사 한 대면 금방 나을 거라 기대하셨을 겁니다. 그런데 왜 이렇게 오래가고, 자꾸 도지는 걸까요?</p>
+    <p class="key">결론부터 말씀드리면,<br><b>테니스엘보는 주사 한 대로 끝나는 병이 아닙니다.</b></p>
+    <p>오늘은 그 이유와 함께, 힘줄이 제대로 회복하려면 무엇이 필요한지 차근차근 풀어 보겠습니다.</p>
+
+    <h2 id="s1">힘줄에 '불'이 난 게 아니라 '수리'가 덜 된 상태입니다</h2>
+    <p>테니스엘보의 정식 이름은 <b>외측상과염</b>입니다. 팔꿈치 바깥쪽 튀어나온 뼈(외측상과)에 손목을 펴는 근육의 힘줄이 붙는데, 이 자리가 탈이 나는 병입니다. 테니스 선수에게 흔해서 붙은 별명일 뿐, 손목을 젖히고 꽉 쥐는 동작을 되풀이하면 누구에게나 생길 수 있습니다.</p>
+    <p>그런데 이름에 붙은 '염(炎)', 곧 염증이라는 말 때문에 오해가 생깁니다.</p>
+    <p>예전에는 힘줄이 아프면 염증이 생긴 것이라고 보고 '건염'이라고 불렀습니다. 그래서 소염제를 먹고, 염증을 누르는 주사를 맞았죠. 그런데 아픈 힘줄을 현미경으로 들여다보니 생각과 달랐습니다. 염증 세포는 거의 없고, 가지런해야 할 힘줄 섬유가 흐트러져 있었습니다.</p>
+    <p>그래서 지금은 이런 상태를 <b>'건병증(腱病症, tendinopathy)'</b>이라고 부릅니다. 아프기 시작한 초기에는 염증 반응이 일부 함께한다고 보지만, 핵심은 염증보다 힘줄의 회복이 부담을 따라가지 못하는 데 있습니다.</p>
+    <figure class="tall"><img src="images/column-13-tendinopathy.jpg" alt="건염에서 건병증으로. 예전 건염(tendinitis): 힘줄에 염증이 생겼다고 보고 소염제를 먹고 염증을 누르는 주사를 맞았습니다. 현미경으로 보니 건증(tendinosis): 염증 세포는 거의 없고 가지런해야 할 힘줄 섬유가 흐트러져 있었습니다. 지금 건병증(tendinopathy): 통증과 기능 저하를 함께 보는 이름으로, 반복된 부하를 힘줄이 따라잡지 못한 상태. 불이 난 게 아니라, 수리가 덜 끝난 상태입니다" width="743" height="924" loading="lazy"><figcaption>건염에서 건병증으로 — 힘줄 통증을 보는 눈이 이렇게 바뀌었습니다</figcaption></figure>
+    <p class="key">한마디로 요약하면,<br><b>힘줄에 불이 난 것이 아니라 수리가 덜 끝난 상태입니다.</b></p>
+    <p>힘줄은 원래 혈관이 적어서 피와 산소를 넉넉히 받지 못합니다. 손목 펴는 근육을 쉴 새 없이 쓰면 팔꿈치 부착부에 힘이 몰리고, 힘줄에 피가 잘 돌지 않는 상태가 되면서 조금씩 상합니다.<sup>1</sup> 그 사이 몸은 쉬지 않고 수리를 하는데, 망가지는 속도가 수리 속도를 앞지르면 통증이 남는 것이죠.</p>
+    <p>갑자기 무리해서 생긴 초기에는 부하만 잘 조절해도 원래대로 돌아오기 쉽습니다. 반면 무리한 상태가 오래 이어지면 수리가 꼬이고, 회복에도 시간이 더 걸립니다.<sup>2</sup> 같은 테니스엘보라도 사람마다 낫는 속도가 다른 이유입니다.</p>
+    <div class="qbox">
+      <p class="qbox-h">테니스엘보만 그런 게 아닙니다</p>
+      <p>같은 원리로 생기는 힘줄 통증은 몸 곳곳에 있습니다.</p>
+      <ul class="checks">
+        <li>{ic("check")}<span><b>테니스엘보(외측상과염):</b> 팔꿈치 바깥쪽</span></li>
+        <li>{ic("check")}<span><b>골프엘보(내측상과염):</b> 팔꿈치 안쪽</span></li>
+        <li>{ic("check")}<span><b>회전근개 건병증:</b> 어깨, 팔을 들어 올릴 때</span></li>
+        <li>{ic("check")}<span><b>아킬레스건 건병증:</b> 발뒤꿈치 위</span></li>
+        <li>{ic("check")}<span><b>슬개건 건병증(점퍼스 니):</b> 무릎뼈 바로 아래</span></li>
+      </ul>
+    </div>
+    <figure class="tall"><img src="images/column-13-elbows.jpg" alt="팔꿈치 바깥쪽 힘줄이 아프면 테니스엘보(외측상과염), 안쪽 힘줄이 아프면 골프엘보(내측상과염)" width="743" height="887" loading="lazy"><figcaption>팔꿈치 바깥쪽 힘줄이 아프면 테니스엘보, 안쪽이 아프면 골프엘보</figcaption></figure>
+    <p class="note">※ 어깨 회전근개는 힘줄이 일부 찢어진 '부분파열'과 함께 오는 경우도 많습니다. 어깨 이야기는 지난 칼럼 <a href="column-8.html">「어깨 힘줄(회전근개) 부분 파열, 수술해야 하나요? 치료방법과 회복기간」</a>에서 자세히 다뤘습니다.</p>
+
+    <h2 id="s2">주사 한 대, 왜 조심해야 할까요?</h2>
+    <p>그렇다면 염증을 누르는 주사는 어떨까요? 흔히 맞는 '뼈주사'는 스테로이드 주사입니다. 염증과 통증을 강하게 누르기 때문에 맞고 나면 거짓말처럼 편해지는 경우가 많죠.</p>
+    <p>문제는 그다음입니다.</p>
+    <p>호주에서 테니스엘보 환자 198명을 세 무리로 나눠 1년 동안 지켜본 연구가 있습니다. 스테로이드 주사를 맞은 쪽, 물리치료와 운동을 한 쪽, 생활 관리 안내만 받고 지켜본 쪽입니다.<sup>3</sup></p>
+    <ul class="dl">
+      <li><b>6주째:</b> 주사 맞은 쪽이 가장 좋았습니다.</li>
+      <li><b>그 뒤:</b> 주사로 좋아졌던 65명 가운데 47명이 다시 아파졌습니다.</li>
+      <li><b>1년째:</b> 주사 맞은 쪽이 물리치료한 쪽보다 오히려 결과가 나빴습니다.</li>
+    </ul>
+    <p>힘줄 주사 연구 41편(2,672명)을 모은 분석에서도 같은 흐름이었습니다. 테니스엘보에서 스테로이드 주사는 처음 몇 주 동안 통증을 크게 줄였지만, 반년과 1년 뒤에는 주사를 맞지 않은 쪽이 오히려 나았습니다.<sup>4</sup></p>
+    <figure class="tall"><img src="images/column-13-injection.jpg" alt="테니스엘보 환자 198명을 1년 동안 지켜본 연구. 주사는 6주에 가장 좋고, 1년 뒤에는 역전됩니다. 스테로이드 주사: 6주째 가장 좋음, 1년째 물리치료보다 나쁨. 물리치료·운동: 6주째 지켜본 쪽보다 좋음, 1년째 대부분 좋아짐. 생활 관리하며 지켜봄: 6주째 가장 더딤, 1년째 대부분 좋아짐. 주사로 좋아졌던 65명 가운데 47명이 그 뒤 다시 아파졌습니다. Bisset 외, BMJ 2006" width="743" height="916" loading="lazy"><figcaption>스테로이드 주사는 6주에 가장 좋고, 1년 뒤에는 역전됩니다</figcaption></figure>
+    <p>우리 몸에는 힘줄을 스스로 고치는 힘이 있습니다. 치료의 목표는 그 힘을 누르는 것이 아니라, 더 잘 발휘되도록 돕는 데 있습니다.</p>
+    <p>물론 스테로이드 주사가 무조건 나쁜 것은 아닙니다. 통증 때문에 밤잠을 못 이루거나, 당장 일을 쉴 수 없는데 팔을 쓰기 어려울 때는 주사의 도움을 받는 것이 현실적인 선택일 수 있습니다.</p>
+    <p class="key alert"><b>다만 주사로 통증이 가라앉았다고 힘줄이 나은 것은 아니니, 바로 무리하지 않으셔야 합니다.</b><br>같은 자리에 주사를 반복해서 맞는 것도 피하시기 바랍니다.</p>
+
+    <h2 id="s3">침 치료, 무엇이 밝혀졌을까요?</h2>
+    <p>그렇다면 침은 어떨까요? 연구 결과를 솔직하게 정리해 보겠습니다.</p>
+    <h3 class="sub-h">통증을 줄이는 효과</h3>
+    <p>테니스엘보 침 치료를 다룬 임상시험 6편을 검토한 연구에서, 6편 모두 침이 통증을 단기간에 줄였습니다.<sup>5</sup> 임상시험 10편(796명)을 모은 다른 분석에서도 침은 약물치료나 주사 치료(신경차단술)보다 나은 결과를 보였습니다.<sup>6</sup></p>
+    <h3 class="sub-h">힘줄에 피를 끌어오는 효과</h3>
+    <p>제가 칼럼에서 가장 소개하고 싶었던 연구입니다. 일본 도쿄대 연구팀이 레이저 빛으로 아킬레스건 속의 혈액량과 산소포화도를 직접 재 보았습니다.<sup>7</sup></p>
+    <ul class="dl">
+      <li>침을 놓자 힘줄 속 혈액량과 산소포화도가 올라갔습니다.</li>
+      <li>침을 뺀 뒤에도 40분 동안 높게 유지됐습니다.</li>
+      <li>같은 실험에서 뜨거운 찜질팩은 대는 동안에는 올라갔지만, 떼고 나자 곧 낮아졌습니다.</li>
+    </ul>
+    <p>앞서 말씀드렸듯 힘줄은 피가 잘 돌지 않아 더디게 낫는 조직입니다. 침이 그 자리에 피와 산소를 끌어온다는 점은 힘줄 회복을 돕는 중요한 단서가 됩니다.</p>
+    <figure class="tall"><img src="images/column-13-bloodflow.jpg" alt="레이저로 힘줄 속 혈류를 직접 재 본 연구. 침을 뺀 뒤에도 힘줄의 혈류가 유지됩니다. 침: 혈액량과 산소가 올라가고, 뺀 뒤 40분까지 유지. 찜질팩: 대는 동안은 올라가지만, 떼고 나면 곧 낮아짐. Kubo 외, Int J Sports Med 2011. 건강한 성인의 아킬레스건을 측정한 연구로, 흐름을 보여 주는 개념도이며 실제 수치를 그린 것은 아닙니다" width="743" height="918" loading="lazy"><figcaption>침을 놓으면 힘줄 속 혈류가 늘고, 침을 뺀 뒤에도 유지됩니다</figcaption></figure>
+    <h3 class="sub-h">아직 한계도 있습니다</h3>
+    <p>연구 대부분이 규모가 작고 설계가 엄격하지 못합니다. 혈류 연구는 건강한 사람을 대상으로 했고, 효과가 확인된 것도 주로 단기간의 통증입니다.</p>
+    <p>그래서 저는 침을 '힘줄을 새것으로 바꾸는 치료'라고 말씀드리지 않습니다. <b>힘줄이 스스로 회복할 수 있는 환경을 만들어 주는 치료</b>입니다.</p>
+
+    <h2 id="s4">정관고려한의원의 전침 치료</h2>
+    <p>저희 한의원에서는 침을 놓은 뒤 전침 자극을 함께 합니다. 전침은 침에 약한 전기를 흘려 자극을 더하는 치료입니다.</p>
+    <h3 class="sub-h">전침은 이렇게 돕습니다</h3>
+    <ol class="steps">
+      <li><b>몸속 진통 물질을 끌어냅니다.</b><br>전침 자극은 우리 몸이 스스로 만드는 엔도르핀 같은 진통 물질의 분비를 늘립니다.<sup>8</sup></li>
+      <li><b>힘줄에 가볍고 리듬 있는 부하를 줍니다.</b><br>자극에 맞춰 근육이 리듬감 있게 수축하면, 그때마다 힘줄이 살짝씩 당겨집니다. 관절은 거의 움직이지 않으면서 근육만 힘을 쓰는 셈이죠. 힘줄은 적당한 힘을 받아야 흐트러진 섬유를 다시 가지런히 정리합니다. 아파서 스스로 운동하기 힘든 시기에도 힘줄에 가볍게 자극을 줄 수 있습니다.</li>
+      <li><b>힘줄에 피를 돌게 합니다.</b><br>앞서 소개한 연구처럼 침은 피가 부족한 힘줄에 혈류를 끌어옵니다.<sup>7</sup></li>
+    </ol>
+    <p>동물실험에서는 손상된 힘줄에 전침을 했더니 콜라겐이 늘고 섬유가 더 가지런하게 회복됐다는 결과도 있습니다.<sup>9</sup> 다만 사람에게서도 같은 효과가 있는지는 아직 연구가 더 필요합니다. 전침만 따로 떼어 본 임상연구도 아직 많지 않고, 결과도 엇갈립니다.<sup>10</sup></p>
+
+    <h2 id="s5">얼마나 치료하면 나을까요?</h2>
+    <p>진료실에서 가장 많이 받는 질문입니다.</p>
+    <p class="quote">"원장님, 얼마나 치료하면 나을까요?"</p>
+    <p>저는 늘 솔직하게 말씀드립니다. 테니스엘보는 생각보다 오래 걸리는 병이니, 너무 조급하게 생각하지 마시라고요. 그리고 몇 달만 팔을 아끼면 대부분 낫는 병이라고 말씀드립니다. 팔꿈치를 아프게 하는 동작을 최대한 쉬다 보면, 어느새 나아져 있다고요.</p>
+    <p>중요한 것은 아프게 하는 동작을 최대한 쉬는 것입니다. 처음에 말씀드린 것처럼 몇 달, 몇 년이 지나도 낫지 않아 오시는 분들은 대개 일 때문에 아픈 팔을 계속 쓸 수밖에 없었던 분들입니다. 힘줄이 수리할 틈도 없이 계속 상하고 있었던 셈이죠.</p>
+    <p>연구 결과도 다르지 않습니다. 네덜란드에서 테니스엘보 환자 185명을 1년 동안 지켜본 연구가 있습니다.<sup>11</sup></p>
+    <ul class="dl">
+      <li><b>6주째:</b> 생활 관리 안내만 받고 지켜본 쪽에서 좋아졌다고 답한 분은 32%, 세 명 중 한 명꼴이었습니다.</li>
+      <li><b>1년째:</b> 지켜본 쪽도 83%, 물리치료를 받은 쪽은 91%가 좋아졌습니다.</li>
+    </ul>
+    <p>한마디로, 대부분은 결국 좋아집니다. 다만 그 시간이 몇 주가 아니라 몇 달, 길게는 1년 가까이 걸리기도 합니다. 증상이 오래된 분일수록 회복에도 시간이 더 걸립니다.</p>
+    <h3 class="sub-h">빨리보다는 덜 아프게, 다시 덧나지 않게</h3>
+    <p>"그럼 치료는 왜 받나요?" 싶으실 수 있습니다. 낫기까지 걸리는 그 몇 달이 문제입니다. 그동안 팔을 쓸 때마다 아프고, 아픈데도 일은 해야 하니까요.</p>
+    <p>그래서 저는 치료의 목표를 이렇게 잡습니다. 힘줄이 스스로 회복하는 그 시간 동안 통증을 덜어 드리고, 팔을 쓰기 편하게 하고, 회복이 잘 이뤄지도록 돕는 것입니다.</p>
+    <p>이를 위해 환자분들께는 주 1~3회, 꾸준히 침을 맞으며 회복력을 함께 끌어올리자고 말씀드립니다. 저는 이것을 공사 현장에 비유하곤 합니다.</p>
+    <p class="key">힘줄 회복은 몸이 매일 조금씩 하는 <b>보수 공사</b>입니다.<br>침은 이 현장에 자재를 더 실어 나르는 <b>트럭</b>과 같습니다.</p>
+    <p>몸도 스스로 자재, 곧 피와 산소를 보내지만, 힘줄은 길이 좁아 자재가 더디게 들어오는 현장이죠. 트럭이 한 번에 몰려오는 것보다, 일주일에 한두 번이라도 꾸준히 와야 공사가 늦어지지 않습니다.</p>
+    <p>그리고, 통증이 사라졌다고 힘줄이 다 나은 것은 아닙니다. 아프지 않게 된 뒤에도 힘줄이 튼튼해지기까지는 시간이 더 걸립니다. 좋아졌다 싶을 때 곧바로 무리하면 다시 아파지기 쉬우니, 이 시기에도 팔을 아껴 주세요.</p>
+
+    <h2 id="s6">아플 때는 아끼고, 가라앉으면 조금씩 움직이세요</h2>
+    <p>침 치료를 받으시는 분들이 자주 물으십니다.</p>
+    <p class="quote">"원장님, 치료 받으면서 집에서 하면 좋은 운동은 뭐가 있을까요?"</p>
+    <p>저는 먼저 이렇게 말씀드립니다. 아플 때는 무엇보다 팔을 아끼셔야 한다고요. 통증이 심한 시기에 억지로 운동하면 회복이 오히려 늦어질 수 있습니다.</p>
+    <p>다만 통증이 어느 정도 가라앉은 뒤에는 가벼운 운동이 도움이 됩니다. 힘줄은 알맞은 힘을 받아야 흐트러진 섬유를 다시 가지런히 정리하기 때문입니다.</p>
+    <p>테니스엘보 임상시험 30편(2,123명)을 모은 분석에서, 운동은 다른 수동적인 치료보다 결과가 좋았습니다. 스테로이드 주사와 비교해도 짧은 기간의 통증을 빼면 모든 시점에서 운동이 나았습니다.<sup>12</sup> 다만 그 차이가 크지는 않았습니다.</p>
+    <p>운동만으로는 효과가 크지 않으니, 다른 치료와 함께하는 편이 좋습니다. 힘줄 운동치료 연구 204편을 종합한 영국 보건기술평가 보고서에서도 운동에 다른 치료를 더했을 때 효과가 커지는 경향이 있었고,<sup>13</sup> 근육과 힘줄에 침을 놓는 치료(건침)를 운동과 함께한 쪽이 운동만 한 쪽보다 통증과 기능이 더 좋아졌다는 분석도 있습니다.<sup>14</sup></p>
+    <p>한마디로, 아플 때는 아끼면서 치료로 회복할 환경을 만들고, 통증이 가라앉으면 가벼운 운동으로 힘줄에 조금씩 힘을 실어 주시면 됩니다.</p>
+    <h3 class="sub-h">테니스엘보 집에서 하는 운동 두 가지</h3>
+    <ol class="steps">
+      <li><b>손목 버티기</b> (통증이 조금 가라앉으면)<br>책상에 팔뚝을 올리고 손바닥이 아래로 가게 손을 내밀어 둡니다. 반대 손으로 손등을 지그시 누르고, 손목은 움직이지 않은 채 30초 동안 버팁니다. 아프지 않을 만큼만 힘을 주세요. 잠시 쉬었다가 다섯 번 되풀이합니다.</li>
+      <li><b>천천히 내리기</b> (통증이 많이 가라앉은 뒤)<br>500mL 생수병을 손바닥이 아래로 가게 쥡니다. 반대 손으로 손목을 위로 올려 준 다음, 3~4초에 걸쳐 천천히 내립니다. 10번을 한 묶음으로, 사이에 1분씩 쉬며 두세 번 합니다. 처음에는 빈 병이나 반만 채운 병으로 시작하셔도 됩니다. 근육이 늘어나면서 힘을 쓰는 이 '편심성 운동'은 테니스엘보의 통증과 근력을 개선했습니다.<sup>15</sup></li>
+    </ol>
+    <figure class="tall"><img src="images/column-13-exercise.jpg" alt="위: 책상에 팔뚝을 올리고 반대 손으로 손등을 눌러 손목을 움직이지 않고 30초 버티는 손목 버티기. 아래: 생수병을 손바닥이 아래로 가게 쥐고 반대 손으로 올려 준 뒤 3~4초에 걸쳐 천천히 내리는 운동" width="743" height="980" loading="lazy"><figcaption>손목 버티기(위)와 생수병으로 천천히 내리기(아래)</figcaption></figure>
+    <div class="qbox qgreen">
+      <p class="qbox-h">얼마나, 어느 정도까지 해도 될까요?</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>운동 뒤에 살짝 뻐근하다가 다음 날 아침에 원래대로 돌아오면 알맞은 양입니다.</span></li>
+        <li>{ic("check")}<span>운동하는 동안 찌릿하게 아프거나, 다음 날까지 평소보다 더 아프면 양을 줄이거나 며칠 쉬세요.</span></li>
+        <li>{ic("check")}<span>매일 무리하기보다 하루 걸러 하세요. 힘줄 운동 연구 110편을 분석한 결과, 매일 하는 것보다 횟수를 줄였을 때 평균적으로 효과가 더 컸습니다.<sup>16</sup></span></li>
+      </ul>
+    </div>
+    <h3 class="sub-h">생활 속 작은 요령</h3>
+    <ul class="checks">
+      <li>{ic("check")}<span>장바구니나 냄비는 손등이 아니라 <b>손바닥이 위로 가게</b> 들어 보세요. 손목 펴는 근육의 부담이 줄어듭니다.</span></li>
+      <li>{ic("check")}<span>걸레나 행주를 비틀어 짜는 동작은 당분간 줄이세요.</span></li>
+      <li>{ic("check")}<span>마우스를 오래 쓰신다면 손목이 꺾이지 않게 높이를 맞추세요.</span></li>
+    </ul>
+
+    <h2 id="s7">오늘 꼭 기억하실 3가지</h2>
+    <ol class="steps">
+      <li><b>테니스엘보는 염증보다 '수리가 덜 된 힘줄'입니다.</b><br>힘줄은 피가 잘 돌지 않아 더디게 낫습니다. 몇 달이 걸리기도 하니 조급해하지 마세요. 우리 몸은 스스로 고치는 힘을 가지고 있습니다.</li>
+      <li><b>주사는 빠르지만, 1년 뒤까지 생각해야 합니다.</b><br>스테로이드 주사로 좋아진 뒤 다시 아파지는 경우가 많습니다. 꼭 필요할 때만, 반복하지 않는 것이 좋습니다.</li>
+      <li><b>아플 때는 아끼고, 가라앉으면 조금씩 움직이세요.</b><br>침과 전침으로 통증을 덜고 힘줄에 피를 돌게 하는 동안 팔을 아끼시고, 통증이 가라앉으면 가벼운 운동을 시작하세요.</li>
+    </ol>
+    <p>힘줄은 하루아침에 상하지 않았듯, 하루아침에 낫지도 않습니다. 그래도 몸은 생각보다 부지런히 스스로를 고치고 있습니다.</p>
+    <p class="key">오늘 장을 보고 돌아오는 길, <b>장바구니를 손바닥이 위로 가게</b> 한번 들어 보세요.<br>작은 습관 하나가 팔꿈치 힘줄에 쉴 틈을 만들어 줍니다.</p>
+    <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
+
+    <details class="refs">
+      <summary>참고문헌{ic("down")}</summary>
+      <ol>
+        <li>최종찬, 지민준, 서경준 외. 외측상과염의 도침 치료에 대한 체계적 문헌고찰 및 메타분석. <i>한방재활의학과학회지</i>. 2024;34(2):101. <a href="https://doi.org/10.18325/jkmr.2024.34.2.101" target="_blank" rel="noopener">doi.org/10.18325/jkmr.2024.34.2.101</a></li>
+        <li>Cook JL, Purdam CR. Is tendon pathology a continuum? A pathology model to explain the clinical presentation of load-induced tendinopathy. <i>Br J Sports Med</i>. 2009;43(6):409–416. <a href="https://doi.org/10.1136/bjsm.2008.051193" target="_blank" rel="noopener">doi.org/10.1136/bjsm.2008.051193</a></li>
+        <li>Bisset L, Beller E, Jull G, et al. Mobilisation with movement and exercise, corticosteroid injection, or wait and see for tennis elbow: randomised trial. <i>BMJ</i>. 2006;333(7575):939. <a href="https://doi.org/10.1136/bmj.38961.584653.AE" target="_blank" rel="noopener">doi.org/10.1136/bmj.38961.584653.AE</a></li>
+        <li>Coombes BK, Bisset L, Vicenzino B. Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials. <i>Lancet</i>. 2010;376(9754):1751–1767. <a href="https://doi.org/10.1016/S0140-6736(10)61160-9" target="_blank" rel="noopener">doi.org/10.1016/S0140-6736(10)61160-9</a></li>
+        <li>Trinh KV, Phillips SD, Ho E, Damsma K. Acupuncture for the alleviation of lateral epicondyle pain: a systematic review. <i>Rheumatology (Oxford)</i>. 2004;43(9):1085–1090. <a href="https://doi.org/10.1093/rheumatology/keh247" target="_blank" rel="noopener">doi.org/10.1093/rheumatology/keh247</a></li>
+        <li>Zhou Y, Guo Y, Zhou R, et al. Effectiveness of acupuncture for lateral epicondylitis: a systematic review and meta-analysis of randomized controlled trials. <i>Pain Res Manag</i>. 2020;2020:8506591. <a href="https://doi.org/10.1155/2020/8506591" target="_blank" rel="noopener">doi.org/10.1155/2020/8506591</a></li>
+        <li>Kubo K, Yajima H, Takayama M, et al. Changes in blood circulation of the contralateral Achilles tendon during and after acupuncture and heating. <i>Int J Sports Med</i>. 2011;32(10):807–813. <a href="https://doi.org/10.1055/s-0031-1277213" target="_blank" rel="noopener">doi.org/10.1055/s-0031-1277213</a></li>
+        <li>Han JS. Acupuncture and endorphins. <i>Neurosci Lett</i>. 2004;361(1–3):258–261. <a href="https://doi.org/10.1016/j.neulet.2003.12.019" target="_blank" rel="noopener">doi.org/10.1016/j.neulet.2003.12.019</a></li>
+        <li>de Almeida MS, de Aro AA, Guerra FR, et al. Electroacupuncture increases the concentration and organization of collagen in a tendon healing model in rats. <i>Connect Tissue Res</i>. 2012;53(6):542–547. <a href="https://doi.org/10.3109/03008207.2012.710671" target="_blank" rel="noopener">doi.org/10.3109/03008207.2012.710671</a></li>
+        <li>Navarro-Santana MJ, Sanchez-Infante J, Gómez-Chiguano GF, et al. Effects of manual acupuncture and electroacupuncture for lateral epicondylalgia of musculoskeletal origin: a systematic review and meta-analysis. <i>Acupunct Med</i>. 2021;39(5):405–422. <a href="https://doi.org/10.1177/0964528420967364" target="_blank" rel="noopener">doi.org/10.1177/0964528420967364</a></li>
+        <li>Smidt N, van der Windt DA, Assendelft WJ, et al. Corticosteroid injections, physiotherapy, or a wait-and-see policy for lateral epicondylitis: a randomised controlled trial. <i>Lancet</i>. 2002;359(9307):657–662. <a href="https://doi.org/10.1016/S0140-6736(02)07811-X" target="_blank" rel="noopener">doi.org/10.1016/S0140-6736(02)07811-X</a></li>
+        <li>Karanasios S, Korakakis V, Whiteley R, et al. Exercise interventions in lateral elbow tendinopathy have better outcomes than passive interventions, but the effects are small: a systematic review and meta-analysis of 2123 subjects in 30 trials. <i>Br J Sports Med</i>. 2021;55(9):477–485. <a href="https://doi.org/10.1136/bjsports-2020-102525" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2020-102525</a></li>
+        <li>Cooper K, Alexander L, Brandie D, et al. Exercise therapy for tendinopathy: a mixed-methods evidence synthesis exploring feasibility, acceptability and effectiveness. <i>Health Technol Assess</i>. 2023;27(24):1–389. <a href="https://doi.org/10.3310/TFWS2748" target="_blank" rel="noopener">doi.org/10.3310/TFWS2748</a></li>
+        <li>Tayyab M, Ahmad Z, Tanveer M, et al. Effectiveness of dry needling combined with exercise versus exercise alone in various tendinopathies: a systematic review and meta-analysis. <i>Cureus</i>. 2025;17(9):e92833. <a href="https://doi.org/10.7759/cureus.92833" target="_blank" rel="noopener">doi.org/10.7759/cureus.92833</a></li>
+        <li>Yoon SY, Kim YW, Shin IS, et al. The beneficial effects of eccentric exercise in the management of lateral elbow tendinopathy: a systematic review and meta-analysis. <i>J Clin Med</i>. 2021;10(17):3968. <a href="https://doi.org/10.3390/jcm10173968" target="_blank" rel="noopener">doi.org/10.3390/jcm10173968</a></li>
+        <li>Pavlova AV, Shim JSC, Moss R, et al. Effect of resistance exercise dose components for tendinopathy management: a systematic review with meta-analysis. <i>Br J Sports Med</i>. 2023;57(20):1327–1334. <a href="https://doi.org/10.1136/bjsports-2022-105754" target="_blank" rel="noopener">doi.org/10.1136/bjsports-2022-105754</a></li>
+      </ol>
+    </details>
+  </div>
+
+  <aside class="ccta" aria-label="진료 안내">
+    <div class="ccta-top"><img src="images/c9de5ada.png" alt="" width="220" height="220"><div><b>정관고려한의원 진료 안내</b><p>예약 없이 방문하세요. {ADDR}</p></div></div>
+    <div class="acts"><a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의 {TEL}</a><a class="btn-line" href="index.html#hours">진료시간</a></div>
+  </aside>
+
+  <p class="src-link"><a href="https://blog.naver.com/jgkorea8275/224502983472" target="_blank" rel="noopener">네이버 블로그에서 원문 보기{ic("ext")}</a></p>
+
+  <div class="tools">
+    <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+    <div class="r">
+      <button type="button" data-share>{ic("share")}공유하기</button>
+      <button type="button" data-font aria-label="글자 크기: 보통"><span class="ga" aria-hidden="true">가</span>글자 크기</button>
+    </div>
+  </div>
+
+  <nav class="related" aria-label="함께 보기">
+    <h2>함께 보기</h2>
+    <ul>
+      <li><a href="column-8.html">칼럼 · 어깨 힘줄(회전근개) 부분 파열, 수술해야 하나요?{ic("chev")}</a></li>
+      <li><a href="column-1.html">칼럼 · 삐끗했는데 왜 이렇게 오래 가죠?{ic("chev")}</a></li>
+      <li><a href="column-6.html">칼럼 · 침 치료 원리, 과학적으로 쉽게 설명드립니다{ic("chev")}</a></li>
+      <li><a href="index.html#treatment">치료 방법 안내{ic("chev")}</a></li>
+    </ul>
+  </nav>
+</main>
+{footer()}
+{dock('index.html')}
+<script src="assets/site.js?v={VER}"></script>
+{ANALYTICS}
+</body>
+</html>
+'''
+    return head + '\n' + body
+
 def v2(html):
     html = html.replace('<body class="has-dock" id="top">', '<body class="v2" id="top">')
     a = '<body class="has-dock">'
@@ -3795,6 +4075,9 @@ def v2(html):
 # ---------------------------------------------------------------- RSS (네이버·검색엔진용 새 글 목록)
 SITE = 'https://jgkorea8275.co.kr/'
 POSTS = [  # 최신 글이 위로. 새 칼럼·에세이를 올리면 여기에 한 줄 추가
+    {'url': 'column-13.html', 'title': '테니스엘보, 왜 자꾸 도질까요? — 테니스엘보와 같은 건병증이 오래가는 이유와 치료', 'date': 'Thu, 03 Dec 2026 18:26:00 +0900', 'cat': '칼럼',
+     'desc': '테니스엘보(외측상과염)는 염증보다 수리가 덜 된 힘줄, 건병증입니다. 스테로이드 주사가 1년 뒤 역전되는 이유, 침과 전침이 힘줄 회복을 돕는 원리, 회복 기간과 집에서 하는 운동을 정리했습니다.',
+     'img': 'images/column-13-hero.jpg'},
     {'url': 'column-12.html', 'title': '젓가락질할 때 손이 떨려요, 혹시 파킨슨병일까요? — 본태성 떨림과 파킨슨병, 이렇게 다릅니다', 'date': 'Tue, 01 Dec 2026 15:33:00 +0900', 'cat': '칼럼',
      'desc': '손떨림, 파킨슨병일까요? 손을 쓸 때 떨리는 본태성 떨림과 쉴 때 떨리는 파킨슨병의 차이, 집에서 해 보는 확인법, 떨림을 키우는 카페인과 약, 치료와 생활 요령을 정리했습니다.',
      'img': 'images/column-12-hero.jpg'},
@@ -3911,5 +4194,6 @@ if __name__ == '__main__':
     open(os.path.join(OUT, 'column-10.html'), 'w').write(v2(column10()))
     open(os.path.join(OUT, 'column-11.html'), 'w').write(v2(column11()))
     open(os.path.join(OUT, 'column-12.html'), 'w').write(v2(column12()))
+    open(os.path.join(OUT, 'column-13.html'), 'w').write(v2(column13()))
     open(os.path.join(OUT, 'rss.xml'), 'w').write(rss())
     print('built')
