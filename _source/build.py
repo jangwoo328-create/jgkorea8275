@@ -157,7 +157,8 @@ TV_TRAFFIC = [('종합편', '교통사고 후유증 치료, 이것만 알면 됩
               ('2편', '대인접수·대물접수·운전자보험, 무엇이 다른가요?', 'traffic-series-2.html', '보험 접수'),
               ('3편', '8주룰, 사고 난 날부터 계산합니다', 'traffic-series-3.html', '치료 기간'),
               ('4편', '치료는 얼마나 자주 받나요?', 'traffic-series-4.html', '치료 횟수·일정'),
-              ('5편', '4주가 지나면 진단서가 필요합니다', 'traffic-series-5.html', '연장 진단서')]
+              ('5편', '4주가 지나면 진단서가 필요합니다', 'traffic-series-5.html', '연장 진단서'),
+              ('6편', '내 과실이 있으면 치료비는 어떻게 되나요?', 'traffic-series-6.html', '과실 비율')]
 TV_BOYAK = [('방송1부', '오해의 종류와 녹용', 'https://blog.naver.com/jgkorea8275/223459097458'),
             ('방송2부', '노년보약, 여름보약', 'https://blog.naver.com/jgkorea8275/223459148340'),
             ('방송3부', '금기식? 먹고 살찌는 거 아닌가?', 'https://blog.naver.com/jgkorea8275/223459164071'),
