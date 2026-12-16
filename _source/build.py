@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261214'
+VER = '20261216'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -146,6 +146,7 @@ TV_SPINE = [('칼럼', '허리디스크, 꼭 수술해야 하나요? 치료 기�
             ('칼럼', '요통을 예방하는 습관 3가지 — 오래 앉지 않기, 바른 자세, 체중 관리', 'column-10.html', '요통예방'),
             ('칼럼', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html', '급성요통'),
             ('칼럼', '목과 등통증이 팔까지 내려가면 목디스크일까요?', 'column-17.html', '목디스크'),
+            ('칼럼', '목디스크 예방을 위한 5가지 생활습관', 'column-18.html', '목디스크 예방'),
             ('방송1부', '허리디스크의 진단', 'https://blog.naver.com/jgkorea8275/223447810095'),
             ('방송2부', '허리디스크 수술해야 하나?', 'https://blog.naver.com/jgkorea8275/223450860463'),
             ('방송3부', '허리디스크의 비수술적 치료', 'https://blog.naver.com/jgkorea8275/223450870734'),
@@ -185,8 +186,9 @@ COL_MUSCLE = [('1', '삐끗했는데 왜 이렇게 오래 가죠? 근육·인대
               ('5', '어깨 힘줄(회전근개) 부분 파열, 수술해야 하나요? 치료방법과 회복기간', 'column-8.html'),
               ('6', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html'),
               ('7', '테니스엘보, 왜 자꾸 도질까요?', 'column-13.html'),
-              ('8', '발목을 삐면 인대가 늘어난 건가요?', 'column-14.html')]
-COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통', '7': '테니스엘보', '8': '발목염좌'}
+              ('8', '발목을 삐면 인대가 늘어난 건가요?', 'column-14.html'),
+              ('9', '뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요?', 'column-19.html')]
+COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통', '7': '테니스엘보', '8': '발목염좌', '9': '뒷머리 두통'}
 CLINIC_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "name": "정관고려한의원", "url": "https://jgkorea8275.co.kr/", "telephone": "+82-51-727-8275", "image": "https://jgkorea8275.co.kr/og-image-2.jpg", "logo": "https://jgkorea8275.co.kr/images/c9de5ada.png", "description": "부산 기장군 정관읍 정관고려한의원. 한의학박사·한방재활의학과 전문의가 직접 진료합니다. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능. 051-727-8275", "medicalSpecialty": "Physiatry", "address": {"@type": "PostalAddress", "streetAddress": "정관4로 37 2층", "addressLocality": "기장군 정관읍", "addressRegion": "부산광역시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00"}], "founder": {"@type": "Person", "name": "박장우", "jobTitle": "대표원장"}, "foundingDate": "2010", "sameAs": ["https://blog.naver.com/jgkorea8275"]}
 
 FAQS = [
@@ -428,6 +430,24 @@ def index():
       <a class="btn-dark" href="{BLOG}" target="_blank" rel="noopener" style="margin-top:22px">블로그에서 더 보기{ic("chev")}</a>
     </div>
     <div class="col-list">
+    <a class="colcard" href="column-19.html">
+      <img src="images/column-19-hero.jpg" alt="뒷머리 두통 · 뒷머리가 찌릿찌릿, 머리 속 문제일까요?" width="743" height="743" loading="lazy">
+      <div class="body">
+        <span class="chip">칼럼 · 뒷머리 두통</span>
+        <h3>뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지</h3>
+        <p>"혹시 머리 속에 뭐가 생긴 건 아닐까요?" 근육성 두통, 후두신경통, 경추성 두통, 감기 두통의 특징과 먼저 병원에 가야 하는 신호, 두통약을 드실 때 조심할 점을 정리했습니다.</p>
+        <time datetime="2026-12-15">2026.12.15</time>
+      </div>
+    </a>
+    <a class="colcard" href="column-18.html">
+      <img src="images/column-18-hero.jpg" alt="목디스크 예방 · 목디스크 예방을 위한 5가지 생활습관" width="743" height="743" loading="lazy">
+      <div class="body">
+        <span class="chip">칼럼 · 목디스크 예방</span>
+        <h3>목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법</h3>
+        <p>"원장님, 다시 안 아프려면 평소에 뭘 조심해야 해요?" 고개 숙이는 시간 줄이기, 컴퓨터·소파 자세, 자세 자주 바꾸기, 내 목에 맞는 베개, 목·어깨 근육 운동까지 정리했습니다.</p>
+        <time datetime="2026-12-14">2026.12.14</time>
+      </div>
+    </a>
     <a class="colcard" href="column-17.html">
       <img src="images/column-17-hero.jpg" alt="목디스크 · 목과 등통증이 팔까지 내려가면 목디스크일까요?" width="743" height="743" loading="lazy">
       <div class="body">
@@ -5086,7 +5106,7 @@ def column17():
       <li><b>팔 통증이 목으로 올라오면 회복 신호, 손끝으로 내려가면 주의 신호입니다.</b></li>
     </ol>
     <p>목디스크를 완전히 막을 수는 없지만, 평소 목에 가해지는 부담을 덜어주는 생활습관은 증상의 악화와 재발을 방지하는 데 큰 도움이 됩니다.</p>
-    <p class="note">다음 칼럼에서는 일상에서 실천할 수 있는 구체적인 목뼈 건강 관리법을 이어서 살펴보겠습니다.</p>
+    <p class="note"><a href="column-18.html">다음 칼럼</a>에서는 일상에서 실천할 수 있는 구체적인 목뼈 건강 관리법을 이어서 살펴봅니다.</p>
     <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
 
     <details class="refs">
@@ -5144,6 +5164,539 @@ def column17():
 '''
     return head + '\n' + body
 
+COL18_URL = 'https://jgkorea8275.co.kr/column-18.html'
+COL18_TITLE = "목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법"
+COL18_LD = {"@context": "https://schema.org", "@type": "Article", "headline": "목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법", "datePublished": "2026-12-14", "image": ["https://jgkorea8275.co.kr/images/column-18-hero.jpg"], "mainEntityOfPage": "https://jgkorea8275.co.kr/column-18.html", "author": {"@type": "Person", "name": "박장우", "jobTitle": "한의학박사, 한방재활의학과 전문의"}, "publisher": {"@type": "Organization", "name": "정관고려한의원", "logo": {"@type": "ImageObject", "url": "https://jgkorea8275.co.kr/favicon.png"}}}
+COL18_CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "정관고려한의원", "item": "https://jgkorea8275.co.kr/"},
+    {"@type": "ListItem", "position": 2, "name": "칼럼 및 에세이", "item": "https://jgkorea8275.co.kr/#column"},
+    {"@type": "ListItem", "position": 3, "name": "목디스크 예방을 위한 5가지 생활습관", "item": "https://jgkorea8275.co.kr/column-18.html"}]}
+
+def column18():
+    title = COL18_TITLE.replace('"', '&quot;')
+    title_plain = title
+    title_attr = title
+    desc = "목디스크를 막는 다섯 가지 생활습관. 고개를 60도 숙이면 목에 27kg 가까운 무게가 걸립니다. 스마트폰·컴퓨터·소파 자세, 자세를 자주 바꾸는 법, 내 목에 맞는 베개 높이, 집에서 하는 턱 당기기와 날개뼈 모으기 운동을 정리했습니다."
+    toc = [('s1', '고개를 숙이고 있는 시간을 줄이세요'), ('s2', '컴퓨터와 TV를 보는 자세'), ('s3', '오래 같은 자세로 있지 마세요'),
+           ('s4', '내 목에 맞는 베개를 쓰세요'), ('s5', '목과 어깨 근육 관리'), ('s6', '꼭 기억하세요')]
+    chk = lambda t: f'<li>{ic("check")}<span>{t}</span></li>'
+    toc_html = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    head = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title_plain} | 칼럼 | 정관고려한의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#171511">
+<link rel="canonical" href="{COL18_URL}">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" type="application/rss+xml" title="정관고려한의원 칼럼·에세이" href="https://jgkorea8275.co.kr/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="정관고려한의원">
+<meta property="og:title" content="{title_attr} | 정관고려한의원 칼럼">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{COL18_URL}">
+<meta property="og:image" content="https://jgkorea8275.co.kr/images/column-18-hero.jpg">
+<meta property="og:image:width" content="743">
+<meta property="og:image:height" content="743">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jgkorea8275.co.kr/images/column-18-hero.jpg">
+<meta property="article:published_time" content="2026-12-14">
+<script type="application/ld+json">{json.dumps(COL18_LD, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(COL18_CRUMB, ensure_ascii=False)}</script>
+{FONTS}
+<link rel="stylesheet" href="assets/site.css?v={VER}">
+</head>'''
+
+    body = f'''<body class="has-dock">
+{SPRITE}
+{header('index.html')}
+<div class="cbanner">
+  <img src="images/column-banner.jpg" alt="" width="1600" height="900">
+  <div class="wrap"><p class="ttl">건강 칼럼</p><p>진료실에서 자주 받는 질문을 쉽게 풀어 씁니다.</p></div>
+</div>
+<main class="art column">
+  <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+  <header class="art-head">
+    <span class="chip">칼럼 · 목디스크 예방</span>
+    <h1>{title}</h1>
+    
+    <p class="art-meta"><span><time datetime="2026-12-14">2026.12.14</time></span><span>정관고려한의원 건강 칼럼</span></p>
+  </header>
+
+  <section class="sum" aria-labelledby="sum-h">
+    <h2 id="sum-h">이 글에서 알 수 있는 내용</h2>
+    <ul>
+      {chk('고개를 숙일수록 목이 받는 무게')}
+      {chk('스마트폰·컴퓨터·소파 자세와 내 목에 맞는 베개')}
+      {chk('집에서 하는 턱 당기기·날개뼈 모으기 운동')}
+    </ul>
+    <details class="toc"><summary>목차 보기{ic("down")}</summary><ol>{toc_html}</ol></details>
+  </section>
+
+  <div class="prose" data-size="0">
+    <figure><img src="images/column-18-hero.jpg" alt="목디스크 예방. “원장님, 다시 안 아프려면 뭘 조심해요?” 목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법. 고개를 숙여 휴대폰을 보는 남성과 휴대폰을 눈높이로 들어 보는 남성" width="743" height="743"></figure>
+
+    <p>안녕하세요, 정관고려한의원 원장 박장우입니다.</p>
+    <p><a href="column-17.html">지난 칼럼</a>에서는 목디스크의 증상과 치료를 살펴봤습니다. 오늘은 약속드린 대로, 목디스크를 막기 위해 평소에 어떻게 목을 관리하면 좋은지 이야기해 보겠습니다.</p>
+    <p>목디스크로 고생해 보신 분들은 이런 질문을 많이 하십니다.</p>
+    <p class="lead-quote">"원장님, 다시 안 아프려면 평소에 뭘 조심해야 해요?"</p>
+    <p>목디스크는 나이가 들며 생기는 디스크의 변화에 여러 요인이 겹쳐 생깁니다. 평소 목에 부담을 주는 습관은 목 통증을 일으키거나, 이미 있는 증상을 더 나쁘게 만들 수 있습니다.</p>
+    <p class="key">나이는 되돌릴 수 없지만,<br><b>습관은 오늘부터 바꿀 수 있습니다.</b></p>
+    <p>그래서 오늘은 목뼈 건강을 지키는 일상 관리법을 다섯 가지로 정리해 보겠습니다.</p>
+
+    <h2 id="s1">고개를 숙이고 있는 시간을 줄이세요</h2>
+    <h3 class="sub-h">목은 하루 종일 볼링공을 받치고 있습니다</h3>
+    <p>사람 머리의 무게는 4.5~5.5kg 정도입니다. 볼링공 하나 무게와 비슷합니다. 목은 깨어 있는 내내 이 볼링공을 받치고 있습니다.</p>
+    <p>목뼈는 옆에서 보면 앞쪽으로 완만하게 휘어 있습니다. 이 곡선이 스프링처럼 머리 무게를 나눠 받고, 걸을 때마다 올라오는 충격을 흡수합니다.</p>
+    <p>문제는 고개를 숙일 때입니다. 볼링공을 몸 가까이 안고 있으면 가볍지만, 팔을 뻗어 멀리 들면 훨씬 무겁게 느껴지는 것과 같습니다. 머리가 앞으로 나갈수록 목이 감당해야 하는 무게는 몇 배로 늘어납니다.</p>
+    <p>미국의 척추외과 의사가 생체역학 모델로 계산한 결과를 보면, 고개를 똑바로 들고 있을 때 목이 받는 무게는 머리 무게 그대로지만, 휴대폰을 보듯 고개를 60도 숙이면 <b>27kg 가까운 무게</b>가 목에 걸립니다.<sup>1</sup> 초등학생 한 명을 목에 매달고 있는 셈입니다.</p>
+    <figure class="tall"><img src="images/column-18-weight.jpg" alt="목디스크 예방 — 고개를 숙일수록 목은 더 무거워집니다. 고개 숙이는 각도에 따라 목이 받는 무게: 0° 약 5kg(머리 무게 그대로), 15° 약 12kg, 30° 약 18kg, 45° 약 22kg, 60° 약 27kg(초등학생 한 명 무게). 자료: Hansraj KK, Surg Technol Int 2014 (계산 모델)" width="743" height="1012" loading="lazy"><figcaption>고개를 숙이는 각도에 따라 목이 받는 무게</figcaption></figure>
+    <p>성인에서는 머리를 앞으로 내민 자세가 심할수록 목 통증과 목 기능 장애가 심하다는 분석도 있습니다.<sup>2</sup> 잠깐 고개를 숙이는 것은 괜찮습니다. 문제는 그 자세로 30분, 1시간씩 있는 것입니다.</p>
+    <h3 class="sub-h">스마트폰을 볼 때</h3>
+    <ul class="checks">
+      <li>{ic("check")}<span>휴대폰은 눈높이 가까이 들어 올려서 봅니다.</span></li>
+      <li>{ic("check")}<span>팔이 아프면 팔꿈치를 책상이나 팔걸이에 받치거나, 반대 손으로 받쳐 주세요.</span></li>
+      <li>{ic("check")}<span>책이나 태블릿은 독서대, 거치대에 세워서 봅니다.</span></li>
+    </ul>
+    <figure class="tall"><img src="images/column-18-phone.jpg" alt="두 컷 그림. 위: ✕ 고개를 숙이고 내려다보기. 아래: ○ 눈높이로 들고, 팔꿈치는 받치기" width="743" height="929" loading="lazy"><figcaption>고개를 숙인 자세(위)와 눈높이를 맞춘 바른 자세(아래)</figcaption></figure>
+    <p class="key">스마트폰을 안 쓸 수는 없습니다.<br>그렇다면 스마트폰에 내 고개를 맞추지 말고, <b>내 눈높이에 스마트폰을 맞추세요.</b></p>
+
+    <h2 id="s2">컴퓨터와 TV를 보는 자세를 살펴보세요</h2>
+    <p>하루 종일 컴퓨터 앞에서 일하시는 분이라면 모니터 높이부터 확인해 보세요. 모니터가 너무 낮으면 고개를 숙이게 되고, 화면이 잘 안 보이면 나도 모르게 목을 앞으로 내밀게 됩니다.</p>
+    <h3 class="sub-h">컴퓨터를 사용할 때</h3>
+    <ul class="checks">
+      <li>{ic("check")}<span>모니터 화면의 상단을 눈높이 또는 그보다 약간 낮게 맞추세요.</span></li>
+      <li>{ic("check")}<span>엉덩이를 의자 깊숙이 넣고 등받이에 허리를 기대세요.</span></li>
+      <li>{ic("check")}<span>어깨에 힘을 빼고 팔꿈치는 몸 가까이에 두세요.</span></li>
+      <li>{ic("check")}<span>노트북을 오래 사용할 때는 거치대와 별도의 키보드를 사용하세요.</span></li>
+    </ul>
+    <figure class="tall"><img src="images/column-18-computer.jpg" alt="네 컷 그림. 노트북 ✕: 화면이 낮아 고개가 숙여집니다. 노트북 ○: 거치대로 화면은 눈높이, 키보드는 따로. 데스크톱 ✕: 몸이 앞으로 쏠리고 등이 굽습니다. 데스크톱 ○: 모니터 윗부분은 눈높이, 등은 등받이에" width="743" height="929" loading="lazy"><figcaption>잘못된 컴퓨터 자세(왼쪽)와 바른 자세(오른쪽) · 노트북(위), 데스크톱(아래)</figcaption></figure>
+    <h3 class="sub-h">집에서도 주의해야 합니다</h3>
+    <p>소파에 비스듬히 누워 고개만 들어 TV를 보거나, 소파 팔걸이에 머리를 얹고 오랫동안 스마트폰을 보는 분들이 많습니다.</p>
+    <figure class="tall"><img src="images/column-18-sofa.jpg" alt="두 컷 그림. ✕ 소파에 비스듬히 누워 TV 보기. ✕ 팔걸이에 머리를 얹고 스마트폰 보기" width="743" height="929" loading="lazy"><figcaption>목이 쉬지 못하는 소파 자세</figcaption></figure>
+    <p>몸은 편하게 쉬고 있는 것 같지만, 목은 그렇지 않을 수 있습니다. <b>쉴 때는 목도 함께 쉴 수 있는 자세로 쉬세요.</b></p>
+
+    <h2 id="s3">아무리 좋은 자세라도 오래 있지 마세요</h2>
+    <p>바른 자세로 앉아 있으면 몇 시간씩 앉아 있어도 괜찮을까요? 그렇지 않습니다. 같은 자세로 오래 있으면 목과 어깨 근육은 지치고 뻣뻣해집니다.</p>
+    <p>사무직 직장인들을 반년 동안 지켜본 연구에서도, 일하는 중간중간 일어나 움직이거나 자세를 자주 바꾼 사람들은 그렇지 않은 사람들보다 목 통증이 훨씬 적게 생겼습니다.<sup>3</sup></p>
+    <p>화면을 한참 봤다 싶으면 자리에서 일어나 잠깐 걷거나, 먼 곳을 바라보며 어깨를 가볍게 돌려 주세요. 휴대폰 알림이나 타이머를 맞춰 두면 잊지 않고 챙기기 좋습니다.</p>
+    <p class="key"><b>바른 자세만큼 중요한 것이<br>자세를 자주 바꾸는 것입니다.</b></p>
+
+    <h2 id="s4">내 목에 맞는 베개를 쓰세요</h2>
+    <p>하루 7~8시간을 잔다면 하루의 3분의 1을 베개 위에서 보내는 셈입니다. 그만큼 베개도 중요합니다.</p>
+    <p>진료실에서 환자분들께 자주 드리는 말씀이 있습니다. 바로 <b>'고침단명(高枕短命)'</b>, 베개를 높이 베면 명이 짧아진다는 옛말입니다. 정말 수명이 줄어든다는 뜻이라기보다, 지나치게 높은 베개를 경계하라는 옛사람들의 지혜로 받아들이시면 됩니다.</p>
+    <p>바로 누운 채 너무 높은 베개를 베면 밤새 고개를 숙이고 있는 것과 같습니다. 낮에 스마트폰을 내려다보는 자세를 잠자는 동안에도 이어 가는 셈입니다.</p>
+    <p>다만 무조건 낮은 베개가 좋은 것도 아닙니다. 자는 자세와 체형에 따라 맞는 높이가 다릅니다.<sup>4</sup></p>
+    <ul class="dl">
+      <li><b>바로 누울 때</b>턱이 가슴 쪽으로 숙여지거나 고개가 뒤로 젖혀지지 않아야 합니다. 목 뒤 오목한 곳을 편안하게 받쳐 주는 높이가 좋습니다.</li>
+      <li><b>옆으로 누울 때</b>어깨와 머리 사이의 빈 공간을 채워 줄 만큼 높아야 합니다. 목이 한쪽으로 꺾이지 않고 등과 일직선이 되어야 합니다.</li>
+      <li><b>엎드려 잘 때</b>고개를 한쪽으로 돌린 채 오래 있게 되어 목에 부담이 큽니다. 되도록 바로 눕거나 옆으로 누워 주무시는 것이 좋습니다.</li>
+    </ul>
+    <p>비싼 경추 베개라고 다 좋은 것은 아닙니다. <b>자고 일어났을 때 목이 편안한 베개가 내게 맞는 베개입니다.</b></p>
+    <figure class="tall"><img src="images/column-18-pillow.jpg" alt="네 컷 그림. 바로 누울 때 ✕: 베개가 너무 높아 턱이 가슴 쪽으로. ○: 목 뒤 오목한 곳을 편안하게 받쳐 줍니다. 옆으로 누울 때 ✕: 베개가 낮아 고개가 아래로 꺾입니다. ○: 어깨와 머리 사이를 채워 목과 등이 일직선" width="743" height="929" loading="lazy"><figcaption>목에 맞는 베개 높이 · 바로 누울 때(위), 옆으로 누울 때(아래)</figcaption></figure>
+    <p>위 그림처럼 옆으로 누울 때는 베개가 좀 높아야 합니다. 그래서 저는 개인적으로 옆으로 누울 때는 낮은 베개를 하나 더 올려두고 눕습니다.</p>
+
+    <h2 id="s5">목과 어깨 근육을 평소에 관리하세요</h2>
+    <p>머리는 목뼈와 디스크만으로 버티는 것이 아닙니다. 목과 어깨 주변의 여러 근육이 함께 머리를 받치고 목의 움직임을 잡아 줍니다. 그래서 이 근육들이 제 역할을 하도록 평소에 관리해 두는 것이 중요합니다.</p>
+    <p>목이 아프지 않은 직장인들을 대상으로 한 여러 연구를 모은 분석에서도, 꾸준히 운동한 사람들은 이후 목 통증이 생길 위험이 줄었습니다.<sup>5</sup></p>
+    <p>집이나 직장에서 틈틈이 할 수 있는 간단한 운동 두 가지를 소개합니다.</p>
+    <h3 class="sub-h">턱 당기기 운동</h3>
+    <ol class="steps">
+      <li>등을 펴고 앉아 시선은 정면을 봅니다.</li>
+      <li>고개를 숙이지 말고, 턱을 수평으로 살짝 뒤로 당깁니다. 머리를 뒤로 밀어 넣는 느낌입니다.</li>
+      <li>5초간 버틴 뒤 힘을 뺍니다.</li>
+      <li>5~10번 반복합니다.</li>
+    </ol>
+    <h3 class="sub-h">날개뼈 모으기 운동</h3>
+    <ol class="steps">
+      <li>어깨에 힘을 빼고 등을 펴고 앉습니다.</li>
+      <li>양쪽 날개뼈를 등 가운데로 가볍게 모아 줍니다.</li>
+      <li>5초간 버틴 뒤 힘을 뺍니다.</li>
+      <li>5~10번 반복합니다.</li>
+    </ol>
+    <p class="note">어깨를 위로 으쓱하거나 허리를 지나치게 젖히지 않도록 주의하세요.</p>
+    <figure class="tall"><img src="images/column-18-exercise.jpg" alt="네 컷 그림. 턱 당기기: 시작 자세 → 턱을 수평으로 살짝 뒤로 당기기. 날개뼈 모으기: 시작 자세 → 날개뼈를 등 가운데로 가볍게 모으기" width="743" height="929" loading="lazy"><figcaption>턱 당기기 운동(위)과 날개뼈 모으기 운동(아래)</figcaption></figure>
+    <p>예방을 위한 운동은 안 아플 때 꾸준히 하는 것입니다. <b>목이 심하게 아프거나 운동하는 동안 팔 저림이 심해진다면 바로 멈추고</b>, 통증부터 다스린 뒤에 다시 시작하시기 바랍니다.</p>
+    <p>목을 세게 꺾어 뚝뚝 소리를 내거나, 손으로 머리를 세게 잡아당기는 습관도 피하세요.</p>
+
+    <h2 id="s6">꼭 기억하세요</h2>
+    <p>오늘 내용을 다섯 가지로 정리하면 이렇습니다.</p>
+    <ol class="steps">
+      <li><b>고개를 숙이고 있는 시간을 줄이세요.</b><br>스마트폰은 눈높이로 올려서 봅니다.</li>
+      <li><b>컴퓨터와 TV를 보는 자세를 살펴보세요.</b><br>모니터는 눈높이로, 소파에서는 목도 쉬게 합니다.</li>
+      <li><b>아무리 좋은 자세라도 오래 있지 마세요.</b><br>자주 일어나고 자세를 바꿉니다.</li>
+      <li><b>내 목에 맞는 베개를 쓰세요.</b><br>자고 일어났을 때 목이 편안한 높이가 맞는 높이입니다.</li>
+      <li><b>목과 어깨 근육을 평소에 관리하세요.</b><br>안 아플 때 턱 당기기와 날개뼈 모으기를 꾸준히 합니다.</li>
+    </ol>
+    <p>목이 뻐근하고 어깨가 자주 결리는 것은 목에 피로가 쌓였다는 신호일 수 있습니다. 이럴 때는 목에 부담을 주는 습관이 없는지 먼저 돌아보세요.</p>
+    <p class="key alert">다만 팔이나 손까지 저리거나 힘이 빠진다면 신경이 눌리고 있지 않은지 확인해 보셔야 합니다.<br><b>특히 손놀림이 둔해지거나 걸음이 불편해질 때는 바로 진료를 받으셔야 합니다.</b></p>
+    <p>아무리 열심히 치료받아도 집과 직장에서 계속 목에 무리를 주면 회복이 더딜 수밖에 없습니다. 반대로 평소에 목의 부담을 줄이고 충분히 쉬어 주면, 우리 몸은 스스로 회복하는 힘을 발휘합니다.</p>
+    <p class="key">목은 평생 머리를 떠받치는 기둥입니다.<br><b>아플 때만 신경 쓰지 마시고, 아프지 않을 때부터 관리하세요.</b></p>
+    <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
+
+    <details class="refs">
+      <summary>참고문헌{ic("down")}</summary>
+      <ol>
+        <li>Hansraj KK. Assessment of stresses in the cervical spine caused by posture and position of the head. <i>Surg Technol Int</i>. 2014;25:277–279. (PMID 25393825)</li>
+        <li>Mahmoud NF, Hassan KA, Abdelmajeed SF, Moustafa IM, Silva AG. The relationship between forward head posture and neck pain: a systematic review and meta-analysis. <i>Curr Rev Musculoskelet Med</i>. 2019;12(4):562–577. <a href="https://doi.org/10.1007/s12178-019-09594-y" target="_blank" rel="noopener">doi.org/10.1007/s12178-019-09594-y</a></li>
+        <li>Waongenngarm P, van der Beek AJ, Akkarakittichoke N, Janwantanakul P. Effects of an active break and postural shift intervention on preventing neck and low-back pain among high-risk office workers: a 3-arm cluster-randomized controlled trial. <i>Scand J Work Environ Health</i>. 2021;47(4):306–317. <a href="https://doi.org/10.5271/sjweh.3949" target="_blank" rel="noopener">doi.org/10.5271/sjweh.3949</a></li>
+        <li>Chun-Yiu JP, Man-Ha ST, Chak-Lun AF. The effects of pillow designs on neck pain, waking symptoms, neck disability, sleep quality and spinal alignment in adults: a systematic review and meta-analysis. <i>Clin Biomech (Bristol)</i>. 2021;85:105353. <a href="https://doi.org/10.1016/j.clinbiomech.2021.105353" target="_blank" rel="noopener">doi.org/10.1016/j.clinbiomech.2021.105353</a></li>
+        <li>Teichert F, Karner V, Döding R, Saueressig T, Owen PJ, Belavy DL. Effectiveness of exercise interventions for preventing neck pain: a systematic review with meta-analysis of randomized controlled trials. <i>J Orthop Sports Phys Ther</i>. 2023;53(10):594–609. <a href="https://doi.org/10.2519/jospt.2023.12063" target="_blank" rel="noopener">doi.org/10.2519/jospt.2023.12063</a></li>
+      </ol>
+    </details>
+  </div>
+
+  <aside class="ccta" aria-label="진료 안내">
+    <div class="ccta-top"><img src="images/c9de5ada.png" alt="" width="220" height="220"><div><b>정관고려한의원 진료 안내</b><p>예약 없이 방문하세요. {ADDR}</p></div></div>
+    <div class="acts"><a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의 {TEL}</a><a class="btn-line" href="index.html#hours">진료시간</a></div>
+  </aside>
+
+  <p class="src-link"><a href="https://blog.naver.com/jgkorea8275/224515352020" target="_blank" rel="noopener">네이버 블로그에서 원문 보기{ic("ext")}</a></p>
+
+  <div class="tools">
+    <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+    <div class="r">
+      <button type="button" data-share>{ic("share")}공유하기</button>
+      <button type="button" data-font aria-label="글자 크기: 보통"><span class="ga" aria-hidden="true">가</span>글자 크기</button>
+    </div>
+  </div>
+
+  <nav class="related" aria-label="함께 보기">
+    <h2>함께 보기</h2>
+    <ul>
+      <li><a href="column-17.html">칼럼 · 목과 등통증이 팔까지 내려가면 목디스크일까요?{ic("chev")}</a></li>
+      <li><a href="column-10.html">칼럼 · 요통을 예방하는 습관 3가지{ic("chev")}</a></li>
+      <li><a href="column-5.html">칼럼 · 자고 일어났더니 목이 안 돌아가요 (목 담결림){ic("chev")}</a></li>
+      <li><a href="index.html#treatment">치료 방법 안내{ic("chev")}</a></li>
+    </ul>
+  </nav>
+</main>
+{footer()}
+{dock('index.html')}
+<script src="assets/site.js?v={VER}"></script>
+{ANALYTICS}
+</body>
+</html>
+'''
+    return head + '\n' + body
+
+COL19_URL = 'https://jgkorea8275.co.kr/column-19.html'
+COL19_TITLE = "뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지"
+COL19_LD = {"@context": "https://schema.org", "@type": "Article", "headline": "뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지", "datePublished": "2026-12-15", "image": ["https://jgkorea8275.co.kr/images/column-19-hero.jpg"], "mainEntityOfPage": "https://jgkorea8275.co.kr/column-19.html", "author": {"@type": "Person", "name": "박장우", "jobTitle": "한의학박사, 한방재활의학과 전문의"}, "publisher": {"@type": "Organization", "name": "정관고려한의원", "logo": {"@type": "ImageObject", "url": "https://jgkorea8275.co.kr/favicon.png"}}}
+COL19_CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "정관고려한의원", "item": "https://jgkorea8275.co.kr/"},
+    {"@type": "ListItem", "position": 2, "name": "칼럼 및 에세이", "item": "https://jgkorea8275.co.kr/#column"},
+    {"@type": "ListItem", "position": 3, "name": "뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요?", "item": "https://jgkorea8275.co.kr/column-19.html"}]}
+
+def column19():
+    title = COL19_TITLE.replace('"', '&quot;')
+    title_plain = title
+    title_attr = title
+    desc = "뒷머리 두통은 머리 속보다 목·어깨 근육과 신경에서 오는 경우가 많습니다. 근육성 두통, 후두신경통(대후두신경 포착), 경추성 두통, 감기 기운 두통의 특징과 먼저 병원에 가야 하는 위험 신호, 약물과용두통과 아세트아미노펜 중복 복용, 한의원 치료와 집에서 하는 관리를 정리했습니다."
+    toc = [('s1', '머리 바깥의 문제인 경우가 많습니다'), ('s2', '근육성 두통'), ('s3', '후두신경통'), ('s4', '경추성 두통'),
+           ('s5', '감기 기운이 있을 때 오는 두통'), ('s6', '먼저 병원으로 가야 할 때'), ('s7', '두통약, 자주 드시면'),
+           ('s8', '한의원 치료'), ('s9', '꼭 기억하세요')]
+    chk = lambda t: f'<li>{ic("check")}<span>{t}</span></li>'
+    toc_html = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    head = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title_plain} | 칼럼 | 정관고려한의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#171511">
+<link rel="canonical" href="{COL19_URL}">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" type="application/rss+xml" title="정관고려한의원 칼럼·에세이" href="https://jgkorea8275.co.kr/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="정관고려한의원">
+<meta property="og:title" content="{title_attr} | 정관고려한의원 칼럼">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{COL19_URL}">
+<meta property="og:image" content="https://jgkorea8275.co.kr/images/column-19-hero.jpg">
+<meta property="og:image:width" content="743">
+<meta property="og:image:height" content="743">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jgkorea8275.co.kr/images/column-19-hero.jpg">
+<meta property="article:published_time" content="2026-12-15">
+<script type="application/ld+json">{json.dumps(COL19_LD, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(COL19_CRUMB, ensure_ascii=False)}</script>
+{FONTS}
+<link rel="stylesheet" href="assets/site.css?v={VER}">
+</head>'''
+
+    body = f'''<body class="has-dock">
+{SPRITE}
+{header('index.html')}
+<div class="cbanner">
+  <img src="images/column-banner.jpg" alt="" width="1600" height="900">
+  <div class="wrap"><p class="ttl">건강 칼럼</p><p>진료실에서 자주 받는 질문을 쉽게 풀어 씁니다.</p></div>
+</div>
+<main class="art column">
+  <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+  <header class="art-head">
+    <span class="chip">칼럼 · 뒷머리 두통</span>
+    <h1>{title}</h1>
+    
+    <p class="art-meta"><span><time datetime="2026-12-15">2026.12.15</time></span><span>정관고려한의원 건강 칼럼</span></p>
+  </header>
+
+  <section class="sum" aria-labelledby="sum-h">
+    <h2 id="sum-h">이 글에서 알 수 있는 내용</h2>
+    <ul>
+      {chk('진료실에서 흔히 보는 뒷머리 두통 네 가지')}
+      {chk('먼저 병원에 가야 하는 두통의 위험 신호')}
+      {chk('두통약을 자주·겹쳐 먹으면 생기는 문제와 한의원 치료')}
+    </ul>
+    <details class="toc"><summary>목차 보기{ic("down")}</summary><ol>{toc_html}</ol></details>
+  </section>
+
+  <div class="prose" data-size="0">
+    <figure><img src="images/column-19-hero.jpg" alt="뒷머리 두통. “원장님, 혹시 머리 속에 뭐가 생긴 건 아닐까요?” 뒷머리가 찌릿찌릿, 머리 속 문제일까요? — 근육성 두통·후두신경통, 흔한 원인과 위험 신호. 진료실에서 흔히 보는 뒷머리 두통 네 가지: 1 근육성 두통, 2 후두신경통, 3 경추성 두통, 4 감기 기운 두통" width="743" height="743"></figure>
+
+    <p>안녕하세요, 정관고려한의원 원장 박장우입니다.</p>
+    <p>얼마 전 한 어머님이 뒷머리를 손으로 감싸 쥐고 진료실에 들어오셨습니다. 며칠 전부터 한쪽 뒷머리가 찌릿찌릿해서, 집에 있던 두통약을 며칠 드셨다고 합니다. 그런데 드실 때만 잠깐 괜찮고 영 낫질 않았답니다.</p>
+    <p class="lead-quote">"원장님, 전에도 가끔 이렇게 아프다가 말곤 했거든요. 그런데 이번엔 약을 며칠 먹어도 안 낫네요. 혹시 머리 속에 뭐가 생긴 건 아닐까 싶어서요."</p>
+    <p>평소 같으면 하루 이틀 참으면 지나갔을 두통입니다. 그런데 이번에는 며칠째 이어지고 약도 잘 듣지 않으니, 걱정이 하나둘 늘어난 것이죠. 이런 분이 진료실에 참 많습니다.</p>
+    <p>제 진료 경험으로 보면, 이렇게 가끔 찾아오는 뒷머리 두통은 목과 어깨 근육이 뭉쳐서 오는 <b>근육성 두통</b>, 뒷머리로 올라가는 신경이 눌려 생기는 <b>후두신경통(대후두신경 포착)</b>, 그리고 <b>감기 기운</b> 때문에 오는 두통인 경우가 많았습니다. 침 치료로 좋아지는 분도 많았습니다.</p>
+    <p>오늘은 진료실에서 흔히 만나는 뒷머리 두통을 하나씩 살펴보고, 어떤 두통은 먼저 병원에 가셔야 하는지, 두통약은 어떻게 드셔야 하는지도 함께 짚어 보겠습니다.</p>
+
+    <h2 id="s1">머리 속보다 '머리 바깥'의 문제인 경우가 많습니다</h2>
+    <p>머리가 아프면 누구나 머리 속부터 걱정합니다. 하지만 뒷머리 두통은 머리 속보다 머리를 받치고 있는 목, 그리고 그 위를 덮고 있는 근육과 신경에서 시작하는 경우가 많습니다.</p>
+    <p>진료실에서 자주 듣는 말씀은 이렇습니다.</p>
+    <ul class="checks">
+      <li>{ic("check")}<span>한쪽 뒷머리에서 옆머리, 귀 위까지 찌릿찌릿합니다.</span></li>
+      <li>{ic("check")}<span>전기가 오듯 콕콕 쑤시다가 잠잠해지기를 되풀이합니다.</span></li>
+      <li>{ic("check")}<span>뒷목과 어깨가 늘 뻐근하고 무겁습니다.</span></li>
+      <li>{ic("check")}<span>머리를 빗거나 베개에 뒷머리가 닿으면 두피가 따끔합니다.</span></li>
+      <li>{ic("check")}<span>고개를 오래 숙이고 있으면 더 심해집니다.</span></li>
+    </ul>
+    <p>진료실에서 흔히 만나는 뒷머리 두통은 크게 네 가지입니다.</p>
+    <ol class="steps">
+      <li><b>근육성 두통</b><br>목·어깨 근육이 뭉쳐서 옵니다.</li>
+      <li><b>후두신경통</b><br>뒷머리 신경이 눌려 아픕니다.</li>
+      <li><b>경추성 두통</b><br>목뼈에서 시작합니다.</li>
+      <li><b>감기 기운 두통</b><br>감기 기운이 있을 때 옵니다.</li>
+    </ol>
+    <p>이 네 가지는 따로 오기도 하지만, 두세 가지가 겹쳐 오는 경우도 많습니다.</p>
+
+    <h2 id="s2">목·어깨 근육이 뭉쳐서 오는 두통 (근육성 두통)</h2>
+    <h3 class="sub-h">뭉친 자리와 아픈 자리가 다릅니다</h3>
+    <p>뒷머리 두통 가운데 가장 흔한 경우입니다. 근육성 두통에는 재미있는 특징이 하나 있는데요.</p>
+    <p class="key"><b>뭉친 곳은 목과 어깨인데,<br>아픈 곳은 머리라는 점입니다.</b></p>
+    <p>근육이 오래 긴장하면 그 안에 단단하게 뭉친 자리가 생깁니다. 이 자리를 누르면 그 자리만 아픈 게 아니라, 멀리 떨어진 곳까지 통증이 뻗칩니다. 이것을 <b>'연관통'</b>이라고 하고, 근육마다 통증을 보내는 자리가 대체로 정해져 있습니다.<sup>1</sup></p>
+    <p>흔히 '긴장형 두통'이라고 부르는 두통에서도 머리와 목 둘레 근육을 누르면 아픈 경우가 많습니다.<sup>2</sup></p>
+    <p>아래 그림에서 × 표시는 근육이 뭉치는 자리, 붉은 점은 통증이 느껴지는 자리입니다.</p>
+    <figure class="tall"><img src="images/column-19-muscles.jpg" alt="뒷머리 두통 — 뭉친 곳은 목인데, 아픈 곳은 머리입니다. × 뭉친 자리, 붉은 점 통증이 느껴지는 자리. 1 후두하근: 뒤통수·옆머리·눈 뒤. 2 승모근: 목 옆·귀 뒤·관자놀이·뒤통수·턱 모서리. 3 두반극근: 옆머리·이마(띠처럼). 4 흉쇄유돌근: 뒤통수·정수리·눈 주위·이마. 5 두판상근: 정수리. 6 경반극근: 뒤통수. ※ 근육별로 흔히 알려진 연관통 자리를 이해를 돕기 위해 그린 그림입니다. 사람마다 아픈 자리는 조금씩 다를 수 있습니다." width="743" height="1692" loading="lazy"><figcaption>목·어깨 근육이 뭉친 자리(×)와 통증이 느껴지는 자리(붉은 점)</figcaption></figure>
+    <p>뒷머리 두통에서 흔히 문제가 되는 근육부터 차례로 보면 이렇습니다.</p>
+    <ul class="dl">
+      <li><b>① 후두하근</b>머리뼈 바로 아래 숨어 있는 작은 근육들입니다. 고개를 앞으로 내미는 자세에서 가장 먼저 지칩니다. 뒤통수에서 옆머리, 눈 뒤까지 띠처럼 아픕니다.</li>
+      <li><b>② 승모근</b>어깨에서 목 옆으로 올라가는 큰 근육입니다. 목 옆과 귀 뒤, 관자놀이, 뒤통수, 턱 모서리까지 아픕니다.</li>
+      <li><b>③ 두반극근</b>목 뒤를 세로로 받치며 뒤통수 뼈에 붙는 근육입니다. 옆머리와 이마까지 띠처럼 아픕니다.</li>
+      <li><b>④ 흉쇄유돌근</b>귀 뒤에서 앞가슴 쪽으로 비스듬히 내려오는 근육입니다. 뒤통수와 정수리, 눈 주위, 이마까지 아픕니다.</li>
+      <li><b>⑤ 두판상근</b>목 뒤에서 머리뼈 옆쪽으로 붙는 근육입니다. 정수리가 아픕니다.</li>
+      <li><b>⑥ 경반극근</b>두반극근보다 깊은 곳에서 목뼈를 받치는 근육입니다. 뒤통수가 아픕니다.</li>
+    </ul>
+    <p>"뒷머리에서 옆머리로 아프다", "눈 뒤가 빠질 것 같다"는 말씀이 바로 이 그림 속 붉은 점 자리와 겹칩니다.</p>
+    <h3 class="sub-h">왜 이 근육들이 뭉칠까요?</h3>
+    <ul class="checks">
+      <li>{ic("check")}<span>고개를 숙이고 휴대폰을 오래 보시는 분</span></li>
+      <li>{ic("check")}<span>손주를 안거나 업어 주시는 분</span></li>
+      <li>{ic("check")}<span>밭일, 김장, 대청소처럼 고개를 숙이고 오래 일하시는 분</span></li>
+      <li>{ic("check")}<span>높은 베개를 베고 주무시는 분</span></li>
+      <li>{ic("check")}<span>걱정거리가 있어 늘 어깨에 힘이 들어가 있는 분</span></li>
+    </ul>
+    <p>가끔 찾아오던 두통이 이번에 유독 오래간다면, 돌아보면 최근에 이런 일이 겹친 경우가 많습니다.</p>
+    <p class="key">목은 볼링공 하나 무게의 머리를 하루 종일 받치고 있습니다.<br><b>그 목이 지치면, 머리가 아프다고 신호를 보내는 셈입니다.</b></p>
+
+    <h2 id="s3">뒷머리 신경이 눌려서 오는 두통 (후두신경통)</h2>
+    <h3 class="sub-h">근육 사이를 뚫고 올라오는 신경</h3>
+    <p>뒷머리의 감각은 <b>'대후두신경'</b>이라는 신경이 맡고 있습니다. 목뼈 위쪽에서 나와 뒷목 근육 사이를 뚫고 올라가 뒤통수 두피에 퍼지는 신경입니다. 뒷머리 신경통의 대부분이 이 신경에서 생깁니다.<sup>3</sup></p>
+    <p>그런데 이 신경은 올라가는 길에 근육 몇 겹을 지나갑니다. 목 근육이 단단하게 뭉치면, 그 사이를 지나는 신경이 눌리고 조여집니다. 이것을 <b>'대후두신경 포착'</b>이라고 합니다. '포착'은 붙잡혀 눌린다는 뜻입니다.</p>
+    <p>이렇게 뒷머리 신경이 아파서 생기는 두통을 <b>'후두신경통'</b>이라고 합니다. 후두신경통의 원인은 여러 가지인데, 대후두신경 포착이 그 대표적인 원인입니다.</p>
+    <figure class="tall"><img src="images/column-19-nerve.jpg" alt="후두신경통 — 신경이 눌리면, 뒷머리가 찌릿합니다. 노란 선 대후두신경: 목 뒤 근육 사이를 뚫고 뒤통수로 올라갑니다. × 신경이 근육 사이에서 눌리는 자리. 붉은 점 신경을 따라 뒤통수에서 정수리 쪽으로 찌릿하게 아픕니다. ※ 이해를 돕기 위해 그린 그림입니다." width="743" height="965" loading="lazy"><figcaption>대후두신경(노란 선)이 눌리는 자리(×)와 통증이 퍼지는 자리(붉은 점)</figcaption></figure>
+    <p>위 그림의 × 자리에서 신경이 눌리면, 통증이 신경을 따라 뒤통수에서 정수리 쪽으로 올라갑니다.</p>
+    <h3 class="sub-h">찌릿하고 쏘는 통증이 특징입니다</h3>
+    <p>근육성 두통이 뻐근하고 무거운 느낌이라면, 후두신경통은 찌릿하고 쏘는 듯한 통증이 특징입니다. 국제두통학회가 꼽는 특징은 이렇습니다.<sup>4</sup></p>
+    <ul class="checks">
+      <li>{ic("check")}<span>뒷머리 한쪽(또는 양쪽)이 몇 초에서 몇 분씩, 쏘거나 찌르듯이 아프기를 되풀이합니다.</span></li>
+      <li>{ic("check")}<span>머리를 빗거나 머리카락을 만지는 가벼운 자극에도 두피가 따끔하고 불편합니다.</span></li>
+      <li>{ic("check")}<span>신경이 지나는 자리, 곧 목 뒤 머리카락이 시작되는 곳을 누르면 아픕니다.</span></li>
+    </ul>
+    <p>통증이 이마나 눈 주위까지 뻗치기도 합니다.<sup>4</sup> 뒷목 신경과 얼굴 감각을 맡은 신경이 뇌의 같은 자리에서 만나기 때문입니다. 그래서 "뒷머리가 아픈데 눈 뒤까지 아프다"는 말씀은 이 두통에서 흔히 듣습니다.</p>
+    <p>도입부의 어머님처럼 '찌릿찌릿'하다고 표현하시는 분은 대부분 이 경우이거나, 근육성 두통과 함께 온 경우입니다. <b>근육이 뭉치면 신경이 눌리고, 신경이 아프면 근육은 더 굳기 때문입니다.</b></p>
+
+    <h2 id="s4">목뼈에서 시작하는 두통 (경추성 두통)</h2>
+    <p>근육과 신경이 아니라, 목뼈와 그 관절에서 시작하는 두통도 있습니다. 목뼈 위쪽의 작은 관절이나 디스크에 탈이 나면, 그 통증이 뒷머리로 올라옵니다. 가장 흔한 자리는 둘째와 셋째 목뼈 사이의 관절입니다.<sup>5</sup></p>
+    <p>경추성 두통은 이런 모습으로 옵니다.<sup>5</sup></p>
+    <ul class="checks">
+      <li>{ic("check")}<span>목에서 시작해 같은 쪽 뒷머리, 옆머리로 아픕니다. 대개 한쪽만 아픕니다.</span></li>
+      <li>{ic("check")}<span>고개를 돌리거나 뒤로 젖히면 두통이 심해집니다.</span></li>
+      <li>{ic("check")}<span>아픈 쪽으로 고개가 잘 돌아가지 않습니다.</span></li>
+      <li>{ic("check")}<span>고개를 숙이고 오래 일한 뒤에 두통이 찾아옵니다.</span></li>
+    </ul>
+    <p>목뼈가 닳기 시작하는 중년 이후에 흔하고, 근육성 두통과 함께 오는 경우가 많습니다. 목뼈에 탈이 나면 그 둘레 근육이 목을 지키려고 굳고, 굳은 근육이 다시 두통을 키우기 때문입니다.</p>
+    <p>그래서 진료실에서는 아픈 곳만 보지 않고, 고개를 앞뒤 좌우로 움직여 보시게 합니다. 어느 방향에서 두통이 심해지는지, 고개가 얼마나 돌아가는지가 원인을 가리는 데 중요한 단서가 됩니다.</p>
+
+    <h2 id="s5">감기 기운이 있을 때 오는 두통</h2>
+    <p class="quote">"감기 기운이 있더니 뒷목이 뻣뻣하고 뒷머리가 아파요."</p>
+    <p>이런 말씀도 자주 듣습니다. 감기나 독감 같은 바이러스에 걸리면 몸 전체에 염증 반응이 생기면서 머리가 아플 수 있습니다. 이런 두통은 감기와 함께 시작해서, <b>감기가 나으면 함께 좋아집니다.</b><sup>6</sup></p>
+    <p>한의학에서는 이 증상을 이미 1,800여 년 전에 기록해 두었습니다. 감기 치료의 고전인 『상한론』은 감기의 첫 모습을 <b>"두항강통(頭項强痛)"</b>, 곧 머리와 뒷목이 뻣뻣하고 아프다고 적었습니다.<sup>7</sup></p>
+    <p>찬 기운을 맞으면 뒷목과 어깨 근육이 움츠러들고 굳으니, 앞에서 본 근육성 두통이 함께 오는 셈입니다. 그래서 감기 기운이 있을 때는 목에 스카프를 두르고 뒷목을 따뜻하게 해 주세요. 그리고 푹 쉬시는 것이 먼저입니다.</p>
+    <div class="qbox qalert">
+      <p class="qbox-h">이럴 때는 감기 두통이 아닙니다 — 바로 응급실로</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>열이 높고, 목이 뻣뻣해 고개를 숙여 턱을 가슴에 대기가 어려울 때</span></li>
+        <li>{ic("check")}<span>머리가 깨질 듯 아프면서 토할 때</span></li>
+        <li>{ic("check")}<span>정신이 흐려지거나, 몸에 붉은 반점이 돋을 때</span></li>
+      </ul>
+      <p>뇌수막염 같은 병일 수 있으니 기다리지 말고 바로 응급실로 가셔야 합니다.</p>
+    </div>
+
+    <h2 id="s6">이럴 때는 먼저 병원으로 가세요</h2>
+    <p>가끔 겪던 두통이 늘 아프던 자리에, 늘 비슷한 느낌으로 왔다면 대개 크게 걱정하실 일은 아닙니다. 하지만 평소와 다른 두통이라면 이야기가 다릅니다. <b>50세가 넘어 처음 생긴 두통</b>도 다른 병이 숨어 있지 않은지 먼저 확인해야 합니다.<sup>8</sup></p>
+    <figure class="tall"><img src="images/column-19-redflags.jpg" alt="뒷머리 두통 — 이런 두통은 먼저 병원으로 가세요. 평소와 다른 두통, 50세가 넘어 처음 생긴 두통은 확인이 먼저입니다. 바로 119를 부르세요: 벼락 치듯 갑자기 시작해 몇 분 안에 견딜 수 없이 심해지는 두통, 한쪽 팔다리에 힘이 빠지거나 말이 어눌해지거나 얼굴 한쪽이 처질 때, 두통과 함께 심하게 어지럽고 토하고 걸음이 비틀거릴 때, 물건이 둘로 보이거나 시야가 갑자기 흐려질 때. 열이 나면서 이러면 바로 응급실로: 열이 높고 목이 심하게 뻣뻣해 고개를 숙이기 어려울 때, 머리가 깨질 듯 아프면서 토할 때, 정신이 흐려지거나 몸에 붉은 반점이 돋을 때. 빨리 진료를 받으세요: 찌릿한 통증 뒤 그 자리에 붉은 발진·물집이 돋을 때(대상포진이 의심됩니다), 두통이 날이 갈수록 심해지거나 기침하거나 힘줄 때마다 심해질 때, 열과 함께 체중이 줄고 기운이 없을 때. ※ 진단을 대신하지 않는 안내입니다." width="743" height="1302" loading="lazy"><figcaption>이런 두통은 먼저 병원으로</figcaption></figure>
+    <div class="qbox qalert">
+      <p class="qbox-h">바로 119를 부르세요</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>벼락 치듯 갑자기 시작해 몇 분 안에 견딜 수 없이 심해지는 두통</span></li>
+        <li>{ic("check")}<span>한쪽 팔다리에 힘이 빠지거나, 말이 어눌해지거나, 얼굴 한쪽이 처질 때</span></li>
+        <li>{ic("check")}<span>두통과 함께 심하게 어지럽고, 토하고, 걸음이 비틀거릴 때</span></li>
+        <li>{ic("check")}<span>물건이 둘로 보이거나 시야가 갑자기 흐려질 때</span></li>
+      </ul>
+    </div>
+    <div class="qbox qwarn">
+      <p class="qbox-h">빨리 병원 진료를 받으세요</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>찌릿한 통증이 며칠 이어지다가 그 자리에 붉은 발진이나 물집이 돋을 때 (대상포진 의심)</span></li>
+        <li>{ic("check")}<span>두통이 날이 갈수록 심해지거나, 기침하거나 힘줄 때마다 두통이 심해질 때</span></li>
+        <li>{ic("check")}<span>열과 함께 체중이 줄고 기운이 없을 때</span></li>
+      </ul>
+    </div>
+    <p>대상포진은 물집이 나오기 전에 찌릿한 신경통부터 먼저 오는 경우가 있어, 처음에는 뒷머리 신경통과 구분하기 어렵습니다.<sup>9</sup> 물집이 보이면 바로 피부과나 내과에서 항바이러스제를 받으세요. <b>발진이 생기고 72시간 안에 시작하는 것이 좋습니다.</b></p>
+    <h3 class="sub-h">혈압 때문에 뒷골이 당기는 걸까요?</h3>
+    <p>"혈압이 올라서 뒷골이 당긴다"는 말씀, 어르신들께 참 많이 듣습니다. 하지만 혈압약으로 조절하는 정도의 고혈압은 두통을 잘 일으키지 않습니다. 혈압 때문에 두통이 오는 것은 혈압이 <b>180/120mmHg 넘게 갑자기 치솟을 때</b>입니다.<sup>10</sup></p>
+    <p>그래서 뒷골이 당길 때 집에서 혈압을 한번 재 보세요. 위 혈압이 180 이상이거나 아래 혈압이 120 이상이면, 잠시 앉아 쉬었다가 다시 재 보시고 그래도 높으면 바로 병원에 연락하세요.</p>
+    <p class="key alert"><b>마비, 말 어눌함, 시야 이상이 함께 있다면<br>다시 잴 것 없이 바로 119를 부르세요.</b></p>
+    <p>반대로 혈압이 평소와 비슷하다면, 그 뒷골 당김은 혈압 탓이 아닐 가능성이 큽니다. 앞에서 살펴본 목과 어깨부터 돌아보세요.</p>
+
+    <h2 id="s7">두통약, 자주 드시면 두통이 늘어납니다</h2>
+    <h3 class="sub-h">약이 두통을 부르기도 합니다</h3>
+    <p>도입부의 어머님처럼, 두통이 있으면 집에 있는 두통약부터 찾게 됩니다. 머리가 아플 때 며칠 드시는 것은 괜찮습니다. 문제는 몇 주, 몇 달씩 자주 드실 때입니다.</p>
+    <p>원래 두통이 있는 분이 두통약을 너무 자주 먹으면, 오히려 두통이 거의 매일 오는 <b>'약물과용두통'</b>이 생길 수 있습니다. 약을 줄이거나 끊으면 대개 좋아지는 두통입니다.<sup>11</sup></p>
+    <p>국제두통학회는 이렇게 기준을 정해 두었습니다.<sup>11</sup></p>
+    <ul class="dl">
+      <li><b>타이레놀처럼 한 가지 성분만 든 진통제</b>한 달에 보름 이상</li>
+      <li><b>카페인 등 여러 성분을 섞은 진통제</b>한 달에 열흘 이상</li>
+    </ul>
+    <p>이렇게 석 달 넘게 드시면 약 때문에 두통이 늘어날 수 있습니다. 게보린은 진통 성분 두 가지에 카페인을 더한 복합제입니다.<sup>12</sup> 그래서 한 달에 열흘이 기준입니다. 생각보다 금방 넘는 숫자입니다.</p>
+    <figure class="tall"><img src="images/column-19-calendar.jpg" alt="뒷머리 두통 — 머리 아픈 날과 약 먹은 날, 달력에 함께 적어 보세요. 몇 알을 먹었는지보다, 한 달에 며칠 먹었는지가 중요합니다. 예시 달력: 아픈 날 15일, 약 먹은 날 11일. 이런 날이 석 달 넘게 이어지면 주의: 열흘 이상 — 카페인 등 여러 성분을 섞은 진통제(예: 게보린정 같은 복합제), 보름 이상 — 한 가지 성분만 든 진통제(예: 타이레놀 같은 단일 성분 약). 원래 두통이 있는 분이 한 달 기준을 넘겨 약을 계속 드시면, 오히려 두통이 잦아지는 ‘약물과용두통’이 생길 수 있습니다. ※ 국제두통학회 기준(ICHD-3)을 쉽게 풀어 쓴 안내입니다." width="743" height="1231" loading="lazy"><figcaption>머리가 아픈 날과 두통약을 먹은 날을 달력에 함께 표시해 보세요</figcaption></figure>
+    <h3 class="sub-h">같은 성분을 겹쳐 드시고 있지 않나요?</h3>
+    <p>더 조심하셔야 할 것은 성분이 겹치는 경우입니다. 타이레놀의 성분은 아세트아미노펜입니다. 그런데 게보린에도 아세트아미노펜이 들어 있고,<sup>12</sup> 약국에서 파는 종합감기약에도 많이 들어 있습니다. 그래서 이런 경우가 생깁니다.</p>
+    <ul class="checks">
+      <li>{ic("check")}<span>게보린을 먹었는데 안 들어서 타이레놀을 또 드실 때</span></li>
+      <li>{ic("check")}<span>감기 기운에 종합감기약을 먹고, 머리가 아파서 두통약을 더 드실 때</span></li>
+    </ul>
+    <p class="key alert"><b>아세트아미노펜은 하루 4,000mg을 넘으면 간이 상할 수 있습니다.</b><br>식약처도 감기약과 두통약을 함께 먹을 때는 아세트아미노펜이 겹치지 않는지 꼭 확인하라고 당부합니다.<sup>13</sup> 평소 술을 자주 드시는 분은 더 조심하셔야 합니다.</p>
+    <h3 class="sub-h">그렇다고 무조건 참으시라는 말씀은 아닙니다</h3>
+    <p>열이 많이 나고 몸살이 심할 때, 통증 때문에 잠을 못 주무실 때는 해열진통제를 정해진 용량대로 드시는 것이 맞습니다. 정해진 양을 짧게 쓰면 비교적 안전한 약입니다.</p>
+    <p>다만 게보린정 설명서에는 5~6회 먹어도 나아지지 않으면 복용을 멈추고 의사나 약사와 상의하라고 적혀 있습니다. 의사나 약사의 지시 없이 통증에 10일 넘게 먹지 말라는 내용도 함께 있습니다.<sup>14</sup></p>
+    <p class="key">약은 급한 불을 끄는 소방차입니다. 불이 자꾸 나는 원인은 따로 찾아야 합니다.<br><b>가끔 찾아오는 뒷머리 두통이라면, 그 원인은 대개 목과 어깨에 있습니다.</b></p>
+
+    <h2 id="s8">한의원에서는 이렇게 치료합니다</h2>
+    <p>한의원 치료는 뭉친 목·어깨 근육을 풀고, 눌린 신경이 숨을 쉴 수 있게 길을 열어 주는 것이 목표입니다.</p>
+    <ul class="dl">
+      <li><b>침</b>아픈 쪽이 위로 오게 옆으로 누우신 자세에서, 아픈 쪽 뒷목과 뒷머리, 옆머리에 침을 놓습니다. 뭉친 근육의 긴장을 풀고, 눌린 신경 둘레를 편하게 해 줍니다.</li>
+      <li><b>전자뜸 · 온찜질</b>굳은 목과 어깨를 따뜻하게 데워 근육을 부드럽게 풀어 줍니다.</li>
+      <li><b>습식 부항</b>뭉친 자리에 가볍게 사혈한 뒤 부항을 붙입니다. 그 자리로 혈액순환이 살아나면서 회복을 돕습니다.</li>
+      <li><b>건식 부항</b>피를 내지 않고 부항의 당기는 힘으로 뭉친 근육과 근막을 풀어 줍니다.</li>
+      <li><b>보험 한약</b>건강보험이 적용되는 한약입니다. 감기 기운과 함께 뒷목이 뻣뻣한 분, 근육이 자꾸 뭉쳐 두통이 되풀이되는 분께 증상에 맞춰 처방합니다.</li>
+    </ul>
+    <p>이러한 치료를 모두 일률적으로 시행하는 것은 아닙니다. 환자마다 두통의 원인과 몸 상태를 살펴, 그에 맞는 치료를 선택하고 조합합니다.</p>
+    <figure class="tall"><img src="images/column-19-treatment.jpg" alt="두 컷 그림. 위: 옆으로 누운 환자의 뒷목을 한의사가 손으로 살펴보는 모습. 아래: 뒷목과 뒷머리에 침을 맞고 옆으로 누워 있는 모습" width="743" height="929" loading="lazy"><figcaption>옆으로 누워 뒷목을 살펴보고(위), 뒷목과 뒷머리, 옆머리에 침을 놓습니다(아래)</figcaption></figure>
+    <p>침 치료가 긴장형 두통을 줄이는 데 도움이 된다는 연구는 여럿 나와 있습니다.<sup>15</sup> 뒷머리 신경통에도 침이 도움이 되었다는 분석이 있지만, 아직 연구가 충분하지는 않습니다.<sup>16</sup></p>
+    <h3 class="sub-h">집에서 해 보세요</h3>
+    <ul class="checks">
+      <li>{ic("check")}<span>뒷목에 따뜻한 수건을 10분 정도 올려 두세요.</span></li>
+      <li>{ic("check")}<span>휴대폰은 눈높이로 올려서 보고, 고개를 숙이고 있는 시간을 줄이세요.</span></li>
+      <li>{ic("check")}<span>베개는 너무 높지 않게, 자고 일어났을 때 목이 편한 높이로 맞추세요.</span></li>
+      <li>{ic("check")}<span>한 시간에 한 번은 어깨를 크게 돌리고 먼 곳을 바라보세요.</span></li>
+    </ul>
+    <p>목을 편하게 하는 습관은 지난 칼럼 <a href="column-18.html">「목디스크 예방을 위한 5가지 생활습관」</a>에 자세히 정리해 두었습니다.</p>
+
+    <h2 id="s9">꼭 기억하세요</h2>
+    <ol class="steps">
+      <li><b>가끔 찾아오는 뒷머리 두통은 머리 속보다 목과 어깻죽지에서 오는 경우가 많습니다.</b><br>뭉친 근육, 눌린 신경, 지친 목뼈가 원인일 때가 많습니다.</li>
+      <li><b>평소와 다른 두통이라면 위험 신호부터 확인하세요.</b><br>갑자기 시작된 극심한 두통, 마비, 심한 어지럼, 물집이 보이면 바로 병원으로 가셔야 합니다.</li>
+      <li><b>두통약은 짧게, 성분이 겹치지 않게 드세요.</b><br>약을 며칠 먹어도 낫지 않는다면, 약보다 원인을 다스릴 때입니다.</li>
+    </ol>
+    <p class="key">머리가 아프다고 머리만 탓하지 마세요.<br>오늘 저녁, <b>따뜻한 수건 한 장을 뒷목에 올려 보세요.</b><br>하루 종일 머리를 받치느라 고생한 목이 한결 가벼워질 겁니다.</p>
+    <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
+
+    <details class="refs">
+      <summary>참고문헌{ic("down")}</summary>
+      <ol>
+        <li>Simons DG, Travell JG, Simons LS. <i>Travell &amp; Simons' Myofascial Pain and Dysfunction: The Trigger Point Manual</i>. Vol. 1, Upper Half of Body. 2nd ed. Baltimore: Williams &amp; Wilkins; 1999.</li>
+        <li>Headache Classification Committee of the International Headache Society. ICHD-3, 2. Tension-type headache. <a href="https://ichd-3.org/2-tension-type-headache/" target="_blank" rel="noopener">ichd-3.org</a></li>
+        <li>Doddamani RS, Meena RK, Sawarkar D, Aggarwal D, Chandra PS. Management options in occipital neuralgia: a review. <i>J Peripher Nerve Surg</i>. 2020;4(1):7–14.</li>
+        <li>Headache Classification Committee of the International Headache Society. ICHD-3, 13.4 Occipital neuralgia. <a href="https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-4-occipital-neuralgia/" target="_blank" rel="noopener">ichd-3.org</a></li>
+        <li>StatPearls. Cervicogenic Headache. <a href="https://www.ncbi.nlm.nih.gov/books/NBK507862/" target="_blank" rel="noopener">ncbi.nlm.nih.gov/books/NBK507862</a></li>
+        <li>Headache Classification Committee of the International Headache Society. ICHD-3, 9.2.2 Headache attributed to systemic viral infection. <a href="https://ichd-3.org/9-headache-attributed-to-infection/9-2-headache-attributed-to-systemic-infection/9-2-2-headache-attributed-to-systemic-viral-infection" target="_blank" rel="noopener">ichd-3.org</a></li>
+        <li>張仲景. 『傷寒論』 辨太陽病脈證幷治 上 第1條: "太陽之爲病, 脈浮, 頭項强痛而惡寒."</li>
+        <li>Headache in the elderly. <i>Aust J Gen Pract</i>. 2021 Oct. <a href="https://www1.racgp.org.au/ajgp/2021/october/headache-in-the-elderly" target="_blank" rel="noopener">racgp.org.au</a></li>
+        <li>국민건강보험공단 건강iN 매거진. 닥터에게 물어봐: 극심한 통증과 피부 발진, 대상포진. <a href="https://www.nhis.or.kr/magazin/130/html/c04.html" target="_blank" rel="noopener">nhis.or.kr</a></li>
+        <li>Headache Classification Committee of the International Headache Society. ICHD-3, 10.3 Headache attributed to arterial hypertension. <a href="https://ichd-3.org/10-headache-attributed-to-disorder-of-homoeostasis/10-3-headache-attributed-to-arterial-hypertension/" target="_blank" rel="noopener">ichd-3.org</a></li>
+        <li>StatPearls. Medication Overuse Headache. <a href="https://www.statpearls.com/point-of-care/24890" target="_blank" rel="noopener">statpearls.com</a></li>
+        <li>약학정보원. 게보린정 의약품 정보. <a href="https://health.kr/drug/A11A1270A0060" target="_blank" rel="noopener">health.kr</a></li>
+        <li>식품의약품안전처. 감기약 먹을 때 한번 더 확인하세요! 보도자료. 2016.01.07. <a href="https://impfood.mfds.go.kr/CFBBB02F02/getCntntsDetail?cntntsSn=281811" target="_blank" rel="noopener">mfds.go.kr</a></li>
+        <li>식품의약품안전처 의약품안전나라. 게보린정 사용상의 주의사항. <a href="https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900277" target="_blank" rel="noopener">nedrug.mfds.go.kr</a></li>
+        <li>Linde K, Allais G, Brinkhaus B, et al. Acupuncture for the prevention of tension-type headache. <i>Cochrane Database Syst Rev</i>. 2016;4:CD007587. <a href="https://doi.org/10.1002/14651858.CD007587.pub2" target="_blank" rel="noopener">doi.org/10.1002/14651858.CD007587.pub2</a></li>
+        <li>Yun JM, Lee SH, Cho JH, Kim KW, Ha IH. The effects of acupuncture on occipital neuralgia: a systematic review and meta-analysis. <i>BMC Complement Med Ther</i>. 2020;20:171. <a href="https://doi.org/10.1186/s12906-020-02955-y" target="_blank" rel="noopener">doi.org/10.1186/s12906-020-02955-y</a></li>
+      </ol>
+    </details>
+  </div>
+
+  <aside class="ccta" aria-label="진료 안내">
+    <div class="ccta-top"><img src="images/c9de5ada.png" alt="" width="220" height="220"><div><b>정관고려한의원 진료 안내</b><p>예약 없이 방문하세요. {ADDR}</p></div></div>
+    <div class="acts"><a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의 {TEL}</a><a class="btn-line" href="index.html#hours">진료시간</a></div>
+  </aside>
+
+  <p class="src-link"><a href="https://blog.naver.com/jgkorea8275/224516888900" target="_blank" rel="noopener">네이버 블로그에서 원문 보기{ic("ext")}</a></p>
+
+  <div class="tools">
+    <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+    <div class="r">
+      <button type="button" data-share>{ic("share")}공유하기</button>
+      <button type="button" data-font aria-label="글자 크기: 보통"><span class="ga" aria-hidden="true">가</span>글자 크기</button>
+    </div>
+  </div>
+
+  <nav class="related" aria-label="함께 보기">
+    <h2>함께 보기</h2>
+    <ul>
+      <li><a href="column-18.html">칼럼 · 목디스크 예방을 위한 5가지 생활습관{ic("chev")}</a></li>
+      <li><a href="column-5.html">칼럼 · 자고 일어났더니 목이 안 돌아가요 (목 담결림){ic("chev")}</a></li>
+      <li><a href="column-7.html">칼럼 · 얼굴이 떨리고 저릴 때, 걱정해야 할까요?{ic("chev")}</a></li>
+      <li><a href="index.html#treatment">치료 방법 안내{ic("chev")}</a></li>
+    </ul>
+  </nav>
+</main>
+{footer()}
+{dock('index.html')}
+<script src="assets/site.js?v={VER}"></script>
+{ANALYTICS}
+</body>
+</html>
+'''
+    return head + '\n' + body
+
 def v2(html):
     html = html.replace('<body class="has-dock" id="top">', '<body class="v2" id="top">')
     a = '<body class="has-dock">'
@@ -5163,6 +5716,12 @@ def v2(html):
 # ---------------------------------------------------------------- RSS (네이버·검색엔진용 새 글 목록)
 SITE = 'https://jgkorea8275.co.kr/'
 POSTS = [  # 최신 글이 위로. 새 칼럼·에세이를 올리면 여기에 한 줄 추가
+    {'url': 'column-19.html', 'title': '뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지', 'date': 'Tue, 15 Dec 2026 12:32:00 +0900', 'cat': '칼럼',
+     'desc': '뒷머리 두통은 머리 속보다 목·어깨 근육과 신경에서 오는 경우가 많습니다. 근육성 두통, 후두신경통(대후두신경 포착), 경추성 두통, 감기 기운 두통의 특징과 먼저 병원에 가야 하는 위험 신호, 약물과용두통과 아세트아미노펜 중복 복용, 한의원 치료와 집에서 하는 관리를 정리했습니다.',
+     'img': 'images/column-19-hero.jpg'},
+    {'url': 'column-18.html', 'title': '목디스크 예방을 위한 5가지 생활습관 — 목뼈 건강을 지키는 일상 관리법', 'date': 'Mon, 14 Dec 2026 13:20:00 +0900', 'cat': '칼럼',
+     'desc': '목디스크를 막는 다섯 가지 생활습관. 고개를 60도 숙이면 목에 27kg 가까운 무게가 걸립니다. 스마트폰·컴퓨터·소파 자세, 자세를 자주 바꾸는 법, 내 목에 맞는 베개 높이, 집에서 하는 턱 당기기와 날개뼈 모으기 운동을 정리했습니다.',
+     'img': 'images/column-18-hero.jpg'},
     {'url': 'column-17.html', 'title': '목과 등통증이 팔까지 내려가면 목디스크일까요? — 증상부터 수술이 필요한 경우, 좋아지는 신호까지', 'date': 'Sat, 12 Dec 2026 09:23:00 +0900', 'cat': '칼럼',
      'desc': '목디스크(경추 추간판 탈출증)는 뒷목·어깨·날개뼈 안쪽 통증으로 시작해 팔 저림으로 이어지는 경우가 많습니다. 대표 증상과 헷갈리기 쉬운 질환, 수술이 필요한 신호(경추 척수증), 회복 기간과 좋아지는 신호, 디스크 위치별로 팔 저린 곳, 양방·한방 치료를 정리했습니다.',
      'img': 'images/column-17-hero.jpg'},
@@ -5299,5 +5858,7 @@ if __name__ == '__main__':
     open(os.path.join(OUT, 'column-15.html'), 'w').write(v2(column15()))
     open(os.path.join(OUT, 'column-16.html'), 'w').write(v2(column16()))
     open(os.path.join(OUT, 'column-17.html'), 'w').write(v2(column17()))
+    open(os.path.join(OUT, 'column-18.html'), 'w').write(v2(column18()))
+    open(os.path.join(OUT, 'column-19.html'), 'w').write(v2(column19()))
     open(os.path.join(OUT, 'rss.xml'), 'w').write(rss())
     print('built')
