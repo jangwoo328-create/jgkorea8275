@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261216'
+VER = '20261218'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -187,8 +187,9 @@ COL_MUSCLE = [('1', '삐끗했는데 왜 이렇게 오래 가죠? 근육·인대
               ('6', '허리 삐끗했는데, 왜 다음 날 더 아플까요?', 'column-11.html'),
               ('7', '테니스엘보, 왜 자꾸 도질까요?', 'column-13.html'),
               ('8', '발목을 삐면 인대가 늘어난 건가요?', 'column-14.html'),
-              ('9', '뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요?', 'column-19.html')]
-COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통', '7': '테니스엘보', '8': '발목염좌', '9': '뒷머리 두통'}
+              ('9', '뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요?', 'column-19.html'),
+              ('10', '무릎 관절염, 꼭 수술해야 하나요?', 'column-20.html')]
+COL_MUSCLE_TOPIC = {'1': '근육·인대·힘줄', '2': '근육통', '3': '야간 다리 경련', '4': '오십견·어깨 통증', '5': '회전근개 파열', '6': '급성요통', '7': '테니스엘보', '8': '발목염좌', '9': '뒷머리 두통', '10': '무릎 관절염'}
 CLINIC_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "name": "정관고려한의원", "url": "https://jgkorea8275.co.kr/", "telephone": "+82-51-727-8275", "image": "https://jgkorea8275.co.kr/og-image-2.jpg", "logo": "https://jgkorea8275.co.kr/images/c9de5ada.png", "description": "부산 기장군 정관읍 정관고려한의원. 한의학박사·한방재활의학과 전문의가 직접 진료합니다. 정관 교통사고 후유증 치료, 허리·목디스크, 근육통·관절통, 담결림, 보약. 예약 없이 방문 가능. 051-727-8275", "medicalSpecialty": "Physiatry", "address": {"@type": "PostalAddress", "streetAddress": "정관4로 37 2층", "addressLocality": "기장군 정관읍", "addressRegion": "부산광역시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00"}], "founder": {"@type": "Person", "name": "박장우", "jobTitle": "대표원장"}, "foundingDate": "2010", "sameAs": ["https://blog.naver.com/jgkorea8275"]}
 
 FAQS = [
@@ -430,6 +431,15 @@ def index():
       <a class="btn-dark" href="{BLOG}" target="_blank" rel="noopener" style="margin-top:22px">블로그에서 더 보기{ic("chev")}</a>
     </div>
     <div class="col-list">
+    <a class="colcard" href="column-20.html">
+      <img src="images/column-20-hero.jpg" alt="무릎 관절염 · 무릎 관절염, 꼭 수술해야 하나요?" width="743" height="743" loading="lazy">
+      <div class="body">
+        <span class="chip">칼럼 · 무릎 관절염</span>
+        <h3>무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복하는 속도를 높이는 관리법</h3>
+        <p>"원장님, 연골이 닳았다는데 꼭 수술해야 하나요?" 치료 기간, 아플 때 걷기 운동, 무릎에 찬 물, 집에서 하는 무릎 관리, 주사와 수술을 생각할 때까지 하나씩 답했습니다.</p>
+        <time datetime="2026-12-17">2026.12.17</time>
+      </div>
+    </a>
     <a class="colcard" href="column-19.html">
       <img src="images/column-19-hero.jpg" alt="뒷머리 두통 · 뒷머리가 찌릿찌릿, 머리 속 문제일까요?" width="743" height="743" loading="lazy">
       <div class="body">
@@ -5697,6 +5707,297 @@ def column19():
 '''
     return head + '\n' + body
 
+COL20_URL = 'https://jgkorea8275.co.kr/column-20.html'
+COL20_TITLE = "무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복하는 속도를 높이는 관리법"
+COL20_LD = {"@context": "https://schema.org", "@type": "Article", "headline": "무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복하는 속도를 높이는 관리법", "datePublished": "2026-12-17", "image": ["https://jgkorea8275.co.kr/images/column-20-hero.jpg"], "mainEntityOfPage": "https://jgkorea8275.co.kr/column-20.html", "author": {"@type": "Person", "name": "박장우", "jobTitle": "한의학박사, 한방재활의학과 전문의"}, "publisher": {"@type": "Organization", "name": "정관고려한의원", "logo": {"@type": "ImageObject", "url": "https://jgkorea8275.co.kr/favicon.png"}}}
+COL20_CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "정관고려한의원", "item": "https://jgkorea8275.co.kr/"},
+    {"@type": "ListItem", "position": 2, "name": "칼럼 및 에세이", "item": "https://jgkorea8275.co.kr/#column"},
+    {"@type": "ListItem", "position": 3, "name": "무릎 관절염, 꼭 수술해야 하나요?", "item": "https://jgkorea8275.co.kr/column-20.html"}]}
+
+def column20():
+    title = COL20_TITLE.replace('"', '&quot;')
+    title_plain = title
+    title_attr = title
+    desc = "퇴행성 무릎 관절염은 나빠지는 속도보다 회복하는 속도가 빠르면 편해지는 '관리하는 병'입니다. 치료 기간, 아플 때 걷기 운동, 무릎에 찬 물, 체중·근력운동·쪼그려 앉기·계단 관리, 한의원 치료와 주사·인공관절 수술을 생각할 때를 정리했습니다."
+    toc = [('s1', '나빠지는 속도와 회복하는 속도'), ('s2', '얼마나 치료해야 낫나요?'), ('s3', '아픈데 걷기 운동 해도 되나요?'),
+           ('s4', '무릎에 물이 찼다는데, 빼야 하나요?'), ('s5', '집에서 하는 무릎 관리 네 가지'), ('s6', '한의원 치료'),
+           ('s7', '주사나 수술은 언제 하나요?'), ('s8', '꼭 기억하세요')]
+    chk = lambda t: f'<li>{ic("check")}<span>{t}</span></li>'
+    toc_html = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    head = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title_plain} | 칼럼 | 정관고려한의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#171511">
+<link rel="canonical" href="{COL20_URL}">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" type="application/rss+xml" title="정관고려한의원 칼럼·에세이" href="https://jgkorea8275.co.kr/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="정관고려한의원">
+<meta property="og:title" content="{title_attr} | 정관고려한의원 칼럼">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{COL20_URL}">
+<meta property="og:image" content="https://jgkorea8275.co.kr/images/column-20-hero.jpg">
+<meta property="og:image:width" content="743">
+<meta property="og:image:height" content="743">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jgkorea8275.co.kr/images/column-20-hero.jpg">
+<meta property="article:published_time" content="2026-12-17">
+<script type="application/ld+json">{json.dumps(COL20_LD, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(COL20_CRUMB, ensure_ascii=False)}</script>
+{FONTS}
+<link rel="stylesheet" href="assets/site.css?v={VER}">
+</head>'''
+
+    body = f'''<body class="has-dock">
+{SPRITE}
+{header('index.html')}
+<div class="cbanner">
+  <img src="images/column-banner.jpg" alt="" width="1600" height="900">
+  <div class="wrap"><p class="ttl">건강 칼럼</p><p>진료실에서 자주 받는 질문을 쉽게 풀어 씁니다.</p></div>
+</div>
+<main class="art column">
+  <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+  <header class="art-head">
+    <span class="chip">칼럼 · 무릎 관절염</span>
+    <h1>{title}</h1>
+    
+    <p class="art-meta"><span><time datetime="2026-12-17">2026.12.17</time></span><span>정관고려한의원 건강 칼럼</span></p>
+  </header>
+
+  <section class="sum" aria-labelledby="sum-h">
+    <h2 id="sum-h">이 글에서 알 수 있는 내용</h2>
+    <ul>
+      {chk('얼마나 치료해야 하는지, 아플 때 걸어도 되는지')}
+      {chk('무릎에 찬 물과 집에서 하는 무릎 관리 네 가지')}
+      {chk('한의원 치료와 주사·인공관절 수술을 생각할 때')}
+    </ul>
+    <details class="toc"><summary>목차 보기{ic("down")}</summary><ol>{toc_html}</ol></details>
+  </section>
+
+  <div class="prose" data-size="0">
+    <figure><img src="images/column-20-hero.jpg" alt="무릎 관절염. “원장님, 연골이 닳았다는데요…” 무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복 속도를 높이는 관리법. 소파에 앉아 아픈 무릎을 감싸 쥔 여성" width="743" height="743"></figure>
+
+    <p>안녕하세요, 정관고려한의원 원장 박장우입니다.</p>
+    <p>무릎 관절염으로 치료받으시는 분들이 자주 물으시는 질문이 있습니다.</p>
+    <p class="quote">"원장님, 연골이 닳았다는데 꼭 수술해야 하나요?"<br>"무릎에 물이 찼다는데, 물을 빼야 하나요?"<br>"아픈데 걷기 운동을 해도 되나요?"<br>"얼마나 치료해야 낫나요?"</p>
+    <p>이 질문들 뒤에는 같은 걱정이 숨어 있습니다.</p>
+    <p class="lead-quote">'내 무릎, 이제 나빠질 일만 남은 걸까?'</p>
+    <p>오늘은 이 질문들에 하나씩 답해 보겠습니다. 먼저 모든 답의 바탕이 되는 이야기부터 시작하겠습니다.</p>
+
+    <h2 id="s1">나빠지는 속도와 회복하는 속도</h2>
+    <p>퇴행성 관절염은 나이가 들면서 무릎 관절에 퇴행성 변화가 생기고, 여기에 무리한 사용이나 체중 등의 영향이 더해지면서 진행되는 병입니다.</p>
+    <p>여기까지만 들으면 마음이 무거워지실 겁니다. 하지만 우리 몸에는 반대 방향으로 움직이는 힘도 있습니다. 지친 곳을 추스르고 회복하려는 힘, 바로 <b>자생력</b>입니다.</p>
+    <p>그러니까 무릎에서는 두 가지 일이 동시에 벌어지고 있는 셈입니다.</p>
+    <ul class="dl">
+      <li><b>쓰면서 나빠지는 속도</b></li>
+      <li><b>몸이 스스로 회복하는 속도</b></li>
+    </ul>
+    <p>통장과 비슷합니다. 나가는 돈이 많으면 잔고가 줄고, 들어오는 돈이 많으면 잔고가 늘어납니다.</p>
+    <p class="key"><b>나빠지는 속도보다 회복하는 속도가 빠르면,<br>무릎은 점차 편해집니다.</b></p>
+    <figure class="tall"><img src="images/column-20-speed.jpg" alt="무릎 관절염 — 무릎에서는 두 가지 속도가 함께 움직입니다. 어느 쪽이 더 빠르냐에 따라 무릎이 달라집니다. 점점 아파지는 무릎: 나빠지는 속도가 회복하는 속도보다 빠릅니다. 점차 편해지는 무릎: 회복하는 속도가 나빠지는 속도보다 빠릅니다. 부담은 줄이고: 늘어난 체중 줄이기, 쪼그려 앉지 않기, 계단 피하기, 아플 때 등산 쉬기. 회복은 키우고: 물속에서 걷기, 고정식 자전거, 앉아서 무릎 펴기, 꾸준한 치료" width="743" height="1259" loading="lazy"><figcaption>나빠지는 속도와 회복하는 속도, 어느 쪽이 더 빠르냐에 따라 무릎이 달라집니다</figcaption></figure>
+    <p>물론 닳은 연골이 젊을 때처럼 새로 돋아난다는 뜻은 아닙니다. 붓기와 통증이 가라앉고, 무릎을 받치는 근육에 힘이 붙어, 걷고 계단을 오르내리는 일이 수월해진다는 뜻입니다.</p>
+    <p>그래서 할 일은 두 가지입니다. <b>무릎에 가는 부담은 줄이고, 회복하는 힘은 키우는 것</b>입니다.</p>
+
+    <h2 id="s2">얼마나 치료해야 낫나요?</h2>
+    <p>저는 환자분들께 퇴행성 관절염은 <b>'관리하는 병'</b>이라고 말씀드립니다. 감기처럼 며칠 앓고 끝나는 병이 아니라, 혈압이나 치아처럼 꾸준히 돌보는 쪽에 가깝습니다. 이를 한 번 닦았다고 평생 안 닦아도 되는 것은 아니니까요.</p>
+    <p>그렇다고 평생 치료에 매달려야 한다는 말씀은 아닙니다. 많이 아플 때는 치료로 급한 통증부터 줄이고, 편해지면 생활 속 관리로 그 상태를 지켜 가시면 됩니다.</p>
+    <p>저희 한의원에서는 통증이 심한 초기에는 대개 일주일에 세 번 정도 치료를 권하고, 무릎 상태에 따라 횟수를 조절합니다. 저희 한의원에 내원하시는 분들을 보면 다음과 같은 경우가 많습니다.</p>
+    <ul class="checks">
+      <li>{ic("check")}<span>안 좋을 때마다 열 번씩 침을 맞고 가시는 분</span></li>
+      <li>{ic("check")}<span>한번 오시면 한두 달 꾸준히 침을 맞고 가시는 분</span></li>
+    </ul>
+    <p>좋아지면 일주일에 한 번으로 횟수를 줄입니다. 그래도 괜찮으면 치료를 쉬고 그냥 지내시면 됩니다. 그러다 다시 아프면, 그때 또 며칠 이어서 침을 맞으시면 됩니다.</p>
+    <p class="key">다시 아프다고 해서 지난 치료가 헛수고였던 것은 아닙니다.<br><b>아플 때 다독이고, 편할 때 지켜 가는 것, 그것이 관리입니다.</b></p>
+    <p>참고로 무릎 관절염 환자분들에게 두 달 동안 꾸준히 전침 치료를 한 연구에서는, 통증과 움직임이 개선된 상태가 치료를 마친 뒤에도 몇 달 더 유지되었습니다.<sup>1</sup></p>
+    <p>침 치료도 한두 번의 반응만으로 판단하기보다는, 일정 기간 치료하면서 무릎 상태가 어떻게 달라지는지 살펴볼 필요가 있습니다.</p>
+
+    <h2 id="s3">아픈데 걷기 운동 해도 되나요?</h2>
+    <p>진료실에서 이 질문을 받으면 저는 늘 이렇게 말씀드립니다.</p>
+    <p class="key"><b>아플 때는 당분간 쉬면서 치료받으시고,<br>나아지면 서서히 다시 걸으세요.</b></p>
+    <p>평소에 매일 한 시간 이상 걷기 운동 하시던 분이, 아플 때도 평소처럼 무리해서 걸으려고 하시면 안 됩니다. 건강할 때는 거뜬하던 한 시간도, 아픈 무릎에는 무리가 됩니다. 회복할 틈을 주지 않고 계속 걸으면, 나빠지는 속도가 회복하는 속도를 앞지르게 됩니다.</p>
+    <p>쉬라는 말씀이 가만히 누워만 계시라는 뜻은 아닙니다. 운동 삼아 걷는 것을 잠시 멈추시고, 집 안에서 움직이는 정도의 생활은 하셔도 됩니다. 허벅지 힘이 빠질까 걱정되시면, 아래에서 소개하는 의자에 앉아서 무릎 펴기를 아프지 않은 만큼만 해 보세요.</p>
+    <div class="qbox qgreen">
+      <p class="qbox-h">나아지면 이렇게 다시 시작하세요</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>통증이 가라앉으면 평지를 10분 정도 걷는 것부터 시작하세요.</span></li>
+        <li>{ic("check")}<span>며칠 걸어 보고 괜찮으면 조금씩 늘리세요.</span></li>
+        <li>{ic("check")}<span>쿠션 있는 신발을 신고, 내리막길과 계단은 피하세요.</span></li>
+        <li>{ic("check")}<span>걷고 나서 2시간이 지나도 걷기 전보다 더 아프거나 다음 날 더 부으면, 그날은 많이 걸으신 겁니다.<sup>2</sup> 다음번에는 운동량을 줄이세요.</span></li>
+      </ul>
+    </div>
+    <p>통증이 가라앉은 뒤의 걷기는 무릎에 좋은 운동입니다. 무릎 관절염이 있는 분들을 몇 년 동안 지켜본 연구에서도, 운동 삼아 걷는 분들이 걷지 않는 분들보다 무릎 통증이 새로 생기는 일이 적었습니다.<sup>3</sup> 운동이 통증을 줄이고 움직임을 개선한다는 연구도 많이 나와 있습니다.<sup>4</sup></p>
+    <p>그러니 걷기를 그만두시는 것이 아니라, <b>잠시 쉬었다가 다시 시작하시는 겁니다.</b></p>
+
+    <h2 id="s4">무릎에 물이 찼다는데, 빼야 하나요?</h2>
+    <p>무릎 안에는 원래 관절을 부드럽게 해 주는 물(관절액)이 조금 있습니다. 관절 안이 자극을 받아 염증이 생기면 이 물이 평소보다 많아집니다. 이것을 "물이 찼다"고 합니다.</p>
+    <p class="key"><b>물은 원인이 아니라 결과입니다.</b><br>불이 나서 연기가 나는 것과 같습니다.</p>
+    <h3 class="sub-h">꼭 빼지 않아도 될 때</h3>
+    <p>퇴행성 관절염 때문에 물이 찬 것으로 확인되었고, 조금 부었지만 무릎을 굽히고 펴는 데 큰 불편이 없다면, 무리하지 않고 염증을 가라앉히면서 지켜보셔도 됩니다.<sup>5</sup></p>
+    <h3 class="sub-h">빼는 것이 나을 때</h3>
+    <p>무릎이 팽팽하게 부어 굽히기 힘들고 아프다면, 물을 빼는 편이 훨씬 편합니다.<sup>5</sup> 이때는 정형외과에서 빼시면 됩니다.</p>
+    <p>"한번 빼면 자꾸 찬다"는 말이 있지만, 물을 빼서 다시 차는 것이 아니라 염증이 남아 있어서 다시 차는 것입니다.<sup>5</sup> 그래서 물을 뺀 뒤에도 무릎을 쉬게 하고 염증을 다스리셔야 합니다.</p>
+    <div class="qbox qalert">
+      <p class="qbox-h">이럴 때는 바로 병원에 가세요</p>
+      <ul class="checks">
+        <li>{ic("check")}<span>무릎이 갑자기 심하게 붓고 뜨겁고 아플 때: 세균 감염이나 통풍일 수 있으니 당일 진료를 받으세요. 세균 감염이 있어도 열이 나지 않는 경우가 있습니다.</span></li>
+        <li>{ic("check")}<span>열이 나거나 오한이 있을 때: 기다리지 말고 바로 응급 진료를 받으셔야 합니다.</span></li>
+        <li>{ic("check")}<span>다친 뒤 갑자기 부었을 때, 물이 한두 달 넘게 계속 차 있을 때: 원인을 꼭 확인하셔야 합니다.<sup>5</sup></span></li>
+      </ul>
+    </div>
+
+    <h2 id="s5">집에서 꼭 하셔야 할 무릎 관리 네 가지</h2>
+    <p>치료실에 계시는 시간보다 집에서 지내는 시간이 훨씬 깁니다. 무릎의 앞날은 이 네 가지에 달려 있다고 해도 지나치지 않습니다.</p>
+    <h3 class="sub-h">① 체중이 많이 나가신다면 줄이세요</h3>
+    <p>몸무게 1kg을 빼면, 걸을 때 무릎이 받는 힘은 한 걸음마다 약 4kg 줄어듭니다.<sup>6</sup> 3kg만 빼도 한 걸음에 약 12kg입니다. 하루에 몇천 걸음을 걸으니, 무릎 입장에서는 큰 짐을 덜어내는 셈입니다.</p>
+    <p>한꺼번에 많이 빼려고 하지 마세요. 저녁밥 두세 숟가락 덜기, 믹스커피 한 잔 줄이기처럼 작은 것부터 시작하시면 됩니다.</p>
+    <p class="note">다만 마른 편인 분은 체중을 더 빼지 마세요. 잘 챙겨 드시면서 허벅지 근육을 지키는 것이 먼저입니다.</p>
+    <h3 class="sub-h">② 무릎에 체중이 덜 실리는 근력운동을 하세요</h3>
+    <p>허벅지 앞쪽 근육(대퇴사두근)은 무릎의 충격을 받아 주는 완충 장치입니다. 무릎에 체중을 덜 실으면서 이 근육을 키우는 운동이 세 가지 있습니다.</p>
+    <ul class="dl">
+      <li><b>물속에서 걷기</b>물이 몸을 띄워 주어 무릎 부담이 크게 줄어듭니다. 허리에서 가슴 높이 물에서 천천히 걸으세요. 무릎 관절염의 통증을 줄이는 데 도움이 된다는 연구가 있습니다.<sup>7</sup></li>
+      <li><b>고정식 자전거 타기</b>체중은 안장이 받아 주고 다리는 움직입니다.<sup>8</sup> 페달이 맨 아래에 왔을 때 무릎이 살짝 굽혀질 만큼 안장을 높이고, 가볍게 돌리세요. 안장이 낮으면 무릎이 많이 꺾여 오히려 아플 수 있습니다.</li>
+      <li><b>의자에 앉아서 무릎 펴기 (좌식 무릎 신전 운동)</b>의자에 깊숙이 앉아 한쪽 무릎을 천천히 펴고, 허벅지에 힘을 준 채 5초 버텼다가 천천히 내립니다. 양쪽 10번씩, 하루 두세 번이면 됩니다. 처음에는 모래주머니 같은 무게는 달지 마시고, 끝까지 펼 때 아프면 아프지 않은 데까지만 펴세요.</li>
+    </ul>
+    <figure class="tall"><img src="images/column-20-exercise.jpg" alt="세 컷 그림. 수영장 물속에서 걷는 여성, 고정식 자전거를 타는 여성, 의자에 앉아 한쪽 무릎을 펴는 여성" width="743" height="1115" loading="lazy"><figcaption>물속에서 걷기(위), 고정식 자전거 타기(가운데), 의자에 앉아서 무릎 펴기(아래)</figcaption></figure>
+    <h3 class="sub-h">③ 쪼그려 앉지 마세요</h3>
+    <p>쪼그려 앉으면 무릎이 깊이 꺾이면서 관절이 강하게 눌립니다. 쪼그리거나 무릎을 꿇고 오래 일하는 분들에게 무릎 관절염이 더 많다는 연구도 있습니다.<sup>9</sup></p>
+    <ul class="checks">
+      <li>{ic("check")}<span>밭일할 때는 엉덩이에 다는 작업 의자를 쓰세요.</span></li>
+      <li>{ic("check")}<span>걸레질은 손걸레 대신 밀대로 하세요.</span></li>
+      <li>{ic("check")}<span>나물은 바닥 대신 식탁에 앉아 다듬으세요.</span></li>
+      <li>{ic("check")}<span>방바닥 대신 소파와 침대를, 양반다리 대신 의자를 쓰세요.</span></li>
+    </ul>
+    <figure class="tall"><img src="images/column-20-squat.jpg" alt="무릎 관절염 — 무릎을 괴롭히는 습관, 이렇게 바꿔 보세요. 한꺼번에 말고, 하나씩만 바꾸셔도 됩니다. ✕ 쪼그려 앉아 밭일하기 → ○ 작업 의자에 앉아 일하기. ✕ 바닥에 엎드려 손걸레질 → ○ 서서 밀대로 닦기. ✕ 바닥에서 나물 다듬기 → ○ 식탁에 앉아 다듬기. ✕ 방바닥에 양반다리 → ○ 의자나 소파에 앉기. ✕ 운동 삼아 계단 오르내리기 → ○ 승강기 타고 평지 걷기. ✕ 아픈데 참고 등산하기 → ○ 다 가라앉을 때까지 쉬기. 계단을 꼭 이용해야 한다면: 올라갈 때는 안 아픈 다리부터, 내려갈 때는 아픈 다리부터 난간을 잡고 천천히" width="743" height="1085" loading="lazy"><figcaption>무릎을 괴롭히는 습관, 이렇게 바꿔 보세요</figcaption></figure>
+    <h3 class="sub-h">④ 계단은 피하고, 아플 때는 등산도 쉬세요</h3>
+    <p>계단 오르기가 건강에 좋다는 이야기를 많이 들으셨을 겁니다. 무릎이 튼튼한 분에게는 맞는 말이지만, 관절염으로 아픈 무릎에는 짐이 됩니다.</p>
+    <p>특히 내려갈 때가 문제입니다. 계단을 내려갈 때는 몸무게의 몇 배나 되는 힘이 무릎에 실립니다.<sup>2</sup></p>
+    <ul class="checks">
+      <li>{ic("check")}<span>운동 삼아 계단을 오르내리지 마시고, 엘리베이터나 에스컬레이터를 타세요.</span></li>
+      <li>{ic("check")}<span>어쩔 수 없이 계단을 이용할 때는 난간을 잡고 한 칸씩 천천히 가세요. 올라갈 때는 안 아픈 다리부터, 내려갈 때는 아픈 다리부터 내디디면 한결 수월합니다.</span></li>
+      <li>{ic("check")}<span>무릎이 아프거나 부었을 때는 등산을 쉬세요. 산은 올라간 만큼 내려와야 하고, 긴 내리막길은 계단을 계속 내려가는 것과 비슷합니다.</span></li>
+      <li>{ic("check")}<span>통증이 가라앉으면 평평한 공원길부터 걸어 보시고, 괜찮으면 낮고 완만한 산길을 등산 스틱을 짚고 다녀오세요.</span></li>
+    </ul>
+
+    <h2 id="s6">한의원에서는 이렇게 치료합니다</h2>
+    <p>한방 치료의 목표는 <b>회복하는 속도를 높여 주는 것</b>입니다. 통증과 염증을 가라앉히고, 굳은 근육을 풀고, 혈액순환을 도와 몸이 스스로 회복할 여건을 만들어 드립니다.</p>
+    <ul class="dl">
+      <li><b>침 · 전침</b>바로 누워 무릎 밑에 베개를 받친 편안한 자세로 침을 맞으십니다. 무릎 주변의 굳은 근육을 풀고 통증을 줄입니다. 전침은 침에 약한 전기 자극을 더해 진통 효과를 높입니다.</li>
+      <li><b>봉침 · 약침</b>정제한 봉독이나 한약 추출물을 소량 주입해 통증과 염증을 다스립니다. 봉침은 알레르기를 잘 일으키는 성분을 걸러 낸 정제 봉독(SBV)을 씁니다. 다만 정제 봉독도 드물게 심한 알레르기 반응을 일으킬 수 있습니다. 벌에 쏘이거나 봉침을 맞고 온몸에 두드러기가 나거나 숨이 찼던 적이 있다면 꼭 미리 말씀해 주세요.</li>
+      <li><b>전자뜸 · 온찜질</b>무릎을 따뜻하게 데워 뻣뻣함을 풀고 혈액순환을 돕습니다. 무릎이 붓고 뜨거울 때는 피합니다.</li>
+      <li><b>습식 부항</b>아픈 부위에 가볍게 사혈한 뒤 부항을 붙여, 그 자리의 순환과 회복을 돕습니다.</li>
+      <li><b>물리치료 (간섭파)</b>부드러운 전기 자극으로 통증을 줄이고 긴장한 근육을 풀어 줍니다.</li>
+      <li><b>한약</b>무릎 관절에 도움을 주는 한약재를 쓰되, 환자분의 체력과 소화 상태, 드시는 약까지 함께 살펴 처방합니다.</li>
+    </ul>
+    <p>이러한 치료를 모두 일률적으로 시행하는 것은 아닙니다. 환자마다 무릎 상태와 통증의 정도를 살펴, 그에 맞는 치료를 선택하고 조합합니다.</p>
+    <figure class="tall"><img src="images/column-20-treatment.jpg" alt="두 컷 그림. 위: 무릎 밑에 베개를 받치고 바로 누운 환자의 무릎을 한의사가 손으로 살펴보는 모습. 아래: 같은 자세로 무릎 주변에 침을 맞고 있는 모습" width="743" height="929" loading="lazy"><figcaption>무릎 밑에 베개를 받치고 바로 누운 자세로 무릎을 살펴보고(위), 침을 놓습니다(아래)</figcaption></figure>
+    <p>침 치료가 무릎 관절염의 통증을 줄이고 움직임을 개선하는 데 도움이 된다는 연구는 여럿 나와 있습니다.<sup>10</sup> 정제 봉독으로도 통증이 줄었다는 임상시험이 있습니다.<sup>11</sup></p>
+    <p>물론 이런 치료가 닳은 연골을 되돌린다는 뜻은 아닙니다. 다만 치료 효과에 대해서는 앞으로 더 체계적인 연구가 뒷받침되어야 합니다.</p>
+
+    <h2 id="s7">그럼 주사나 수술은 언제 하나요?</h2>
+    <h3 class="sub-h">주사의 도움을 받아도 좋을 때</h3>
+    <p>저는 되도록 몸이 스스로 회복하는 쪽을 먼저 권합니다. 하지만 통증이 심해 걷기조차 힘들거나, 쉬지 못하고 일을 하셔야 하는 분이라면 주사의 도움을 받으셔도 됩니다.</p>
+    <p>흔히 맞으시는 주사는 두 가지인데요. 역할이 서로 다릅니다.</p>
+    <ul class="dl">
+      <li><b>스테로이드 주사 (뼈주사)</b>심하게 붓고 아플 때 빠르게 듣습니다. 하지만 석 달 간격으로 2년 동안 되풀이해 맞은 연구에서는 연골이 더 얇아졌다는 결과가 있습니다.<sup>12</sup> 급할 때 짧게 쓰는 약으로 생각하시고, 횟수는 꼭 의사와 상의하세요.</li>
+      <li><b>연골주사 (히알루론산)</b>이름 때문에 연골이 생긴다고 여기기 쉽지만, 연골을 새로 만드는 주사는 아닙니다. 편해졌다는 분도 계시지만, 연구를 모아 보면 평균적인 효과는 크지 않았습니다.<sup>13</sup></li>
+    </ul>
+    <h3 class="sub-h">수술은 사진만 보고 정하지 않습니다</h3>
+    <p class="quote">"연골이 닳았다는데 꼭 수술해야 하나요?"</p>
+    <p>이제 첫 질문에 답할 차례입니다.</p>
+    <p class="key"><b>연골이 닳았다고 해서 모두 수술해야 하는 것은 아닙니다.</b></p>
+    <p>엑스레이상 손상이 심해 보여도 일상생활을 무리 없이 하시는 분이 있는 반면, 영상 소견은 양호한데도 통증을 크게 느끼시는 분도 있습니다. 따라서 엑스레이 결과만 단편적으로 보고 수술 여부를 판단해서는 안 됩니다.<sup>14</sup></p>
+    <p>인공관절 수술은 대개 다음과 같은 경우에 생각해 봅니다.<sup>15</sup></p>
+    <ol class="steps">
+      <li>엑스레이에서 관절염이 많이 진행되었고</li>
+      <li>약물, 주사, 침, 운동 치료 등을 몇 달 이상 꾸준히 받았는데도</li>
+      <li>통증이 계속되고 일상생활이 많이 불편할 때</li>
+    </ol>
+    <p>건강보험 급여 기준에서도 비슷한 기준을 두고 있습니다. 퇴행성 관절염으로 무릎 관절 전체를 인공관절로 바꾸는 수술(전치환술)은 다음 조건을 갖추었을 때 인정됩니다.<sup>16</sup></p>
+    <ul class="checks">
+      <li>{ic("check")}<span>석 달 이상 비수술적 치료를 받았는데도 통증과 불편이 이어질 때</span></li>
+      <li>{ic("check")}<span>검사에서 연골이 닳아 없어진 것이 확인되고, 다른 수술로는 치료하기 어려울 때</span></li>
+      <li>{ic("check")}<span>엑스레이상 관절염이 만 65세 이상은 3단계 이상, 만 60~64세는 가장 심한 4단계일 때</span></li>
+    </ul>
+    <p>이 조건에 맞지 않더라도, 꼭 필요한 경우에는 환자 상태에 따라 인정되기도 합니다. 인공관절에도 수명이 있어 가급적 65세 이후에 수술을 권하는 경우가 많습니다.<sup>15</sup></p>
+    <figure class="tall"><img src="images/column-20-surgery.jpg" alt="무릎 관절염 — 수술은 대개 이럴 때 생각해 봅니다. 연골이 닳았다고 모두 수술하는 것은 아닙니다. 1 엑스레이에서 관절염이 많이 진행되었고, 2 약·주사·침·운동 치료를 몇 달 이상 꾸준히 받았는데도, 3 통증이 계속되고 일상생활이 많이 불편할 때. 이런 상황이고, 본인이 원하시면 정형외과에서 수술을 상의하세요. 이럴 때는 정형외과 진료를 먼저 받으세요: 아파서 밤잠을 깰 때, 다리가 눈에 띄게 휠 때, 무릎이 걸려 펴지지 않을 때. 갑자기 심하게 붓고 뜨겁고 아프면 당일 진료, 열이나 오한까지 있으면 바로 응급 진료. ※ 진단을 대신하지 않는 안내입니다." width="743" height="1199" loading="lazy"><figcaption>수술은 대개 이럴 때 생각해 봅니다</figcaption></figure>
+    <p>저 역시 침 치료와 운동, 필요한 경우 주사 치료까지 받아 보았는데도 일상생활이 많이 불편하신 분께는 수술 상담을 권해 드립니다.</p>
+    <p class="key">수술은 치료에 실패해서 받는 벌이 아닙니다.<br><b>다시 걷기 위한 또 하나의 방법입니다.</b></p>
+    <p>잘 걷지 못하는 시간이 길어지면 다리 근육이 빠지고 몸 전체가 약해지니, 꼭 필요할 때는 너무 미루지 마세요.</p>
+    <p class="key alert"><b>밤잠을 깰 만큼 아프거나, 다리가 눈에 띄게 휘거나, 무릎이 걸려 잘 펴지지 않는다면</b><br>정형외과 진료를 먼저 받아 보셔야 합니다.</p>
+
+    <h2 id="s8">꼭 기억하세요</h2>
+    <ol class="steps">
+      <li><b>퇴행성 관절염은 관리하는 병입니다.</b><br>나빠지는 속도보다 회복하는 속도가 빠르면 무릎은 편해집니다.</li>
+      <li><b>체중이 많이 나가신다면, 1kg만 빼도 걸을 때마다 무릎은 약 4kg 가벼워집니다.</b><br>물속 걷기, 고정식 자전거, 앉아서 무릎 펴기로 허벅지 힘을 키우세요. 쪼그려 앉기와 계단은 피하고, 아플 때는 걷기 운동과 등산도 잠시 쉬세요.</li>
+      <li><b>수술은 사진만 보고 정하지 않습니다.</b><br>충분히 치료했는데도 일상이 많이 불편하다면, 수술도 하나의 방법으로 상의해 보세요.</li>
+    </ol>
+    <p class="key">무릎은 평생 우리를 원하는 곳까지 데려다준 고마운 관절입니다.<br>오늘 저녁 텔레비전을 보실 때, <b>의자에 앉아 무릎을 천천히 열 번만 펴 보세요.</b><br>회복하는 속도는 그렇게 조금씩 빨라집니다.</p>
+    <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
+
+    <details class="refs">
+      <summary>참고문헌{ic("down")}</summary>
+      <ol>
+        <li>Tu JF, Yang JW, Shi GX, et al. Efficacy of intensive acupuncture versus sham acupuncture in knee osteoarthritis: a randomized controlled trial. <i>Arthritis Rheumatol</i>. 2021;73(3):448–458. <a href="https://doi.org/10.1002/art.41584" target="_blank" rel="noopener">doi.org/10.1002/art.41584</a></li>
+        <li>김진구. 무릎이 계절을 먼저 안다, 걷는 힘을 지키는 관절염 치료 사용 설명서. 경기도 소식지. 2026.11. <a href="https://www.gg.go.kr/myggd/vol209/3_2.php" target="_blank" rel="noopener">gg.go.kr</a></li>
+        <li>Lo GH, Vinod S, Richard MJ, et al. Association between walking for exercise and symptomatic and structural progression in individuals with knee osteoarthritis. <i>Arthritis Rheumatol</i>. 2022;74(10):1660–1667. <a href="https://doi.org/10.1002/art.42241" target="_blank" rel="noopener">doi.org/10.1002/art.42241</a></li>
+        <li>Lawford BJ, Hall M, Hinman RS, et al. Exercise for osteoarthritis of the knee. <i>Cochrane Database Syst Rev</i>. 2024;12:CD004376. <a href="https://doi.org/10.1002/14651858.CD004376.pub4" target="_blank" rel="noopener">doi.org/10.1002/14651858.CD004376.pub4</a></li>
+        <li>코메디닷컴. 무릎에 물이 차 있으면 빼야 하나? [스포츠의학 명의 왕준호의 무릎이야기]. 2021.11.01. <a href="https://kormedi.com/1363334/" target="_blank" rel="noopener">kormedi.com</a></li>
+        <li>Messier SP, Gutekunst DJ, Davis C, DeVita P. Weight loss reduces knee-joint loads in overweight and obese older adults with knee osteoarthritis. <i>Arthritis Rheum</i>. 2005;52(7):2026–2032. <a href="https://doi.org/10.1002/art.21139" target="_blank" rel="noopener">doi.org/10.1002/art.21139</a></li>
+        <li>Bartels EM, Juhl CB, Christensen R, et al. Aquatic exercise for the treatment of knee and hip osteoarthritis. <i>Cochrane Database Syst Rev</i>. 2016;3:CD005523. <a href="https://doi.org/10.1002/14651858.CD005523.pub3" target="_blank" rel="noopener">doi.org/10.1002/14651858.CD005523.pub3</a></li>
+        <li>Luan L, Bousie J, Pranata A, Adams R, Han J. Stationary cycling exercise for knee osteoarthritis: a systematic review and meta-analysis. <i>Clin Rehabil</i>. 2021;35(4):522–533. <a href="https://doi.org/10.1177/0269215520971795" target="_blank" rel="noopener">doi.org/10.1177/0269215520971795</a></li>
+        <li>Wang X, Perry TA, Arden N, et al. Occupational risk in knee osteoarthritis: a systematic review and meta-analysis of observational studies. <i>Arthritis Care Res</i>. 2020;72(9):1213–1223. <a href="https://doi.org/10.1002/acr.24333" target="_blank" rel="noopener">doi.org/10.1002/acr.24333</a></li>
+        <li>Liu CY, Duan YS, Zhou H, et al. Clinical effect and contributing factors of acupuncture for knee osteoarthritis: a systematic review and pairwise and exploratory network meta-analysis. <i>BMJ Evid Based Med</i>. 2024;29(6):374–384. <a href="https://doi.org/10.1136/bmjebm-2023-112626" target="_blank" rel="noopener">doi.org/10.1136/bmjebm-2023-112626</a></li>
+        <li>Conrad VJ, Hazan LL, Latorre AJ, Jakubowska A, Kim CMH. Efficacy and safety of honey bee venom (Apis mellifera) dermal injections to treat osteoarthritis knee pain and physical disability: a randomized controlled trial. <i>J Altern Complement Med</i>. 2019;25(8):845–855. <a href="https://doi.org/10.1089/acm.2019.0121" target="_blank" rel="noopener">doi.org/10.1089/acm.2019.0121</a></li>
+        <li>McAlindon TE, LaValley MP, Harvey WF, et al. Effect of intra-articular triamcinolone vs saline on knee cartilage volume and pain in patients with knee osteoarthritis: a randomized clinical trial. <i>JAMA</i>. 2017;317(19):1967–1975. <a href="https://doi.org/10.1001/jama.2017.5283" target="_blank" rel="noopener">doi.org/10.1001/jama.2017.5283</a></li>
+        <li>Pereira TV, Jüni P, Saadat P, et al. Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis. <i>BMJ</i>. 2022;378:e069722. <a href="https://doi.org/10.1136/bmj-2022-069722" target="_blank" rel="noopener">doi.org/10.1136/bmj-2022-069722</a></li>
+        <li>Bedson J, Croft PR. The discordance between clinical and radiographic knee osteoarthritis: a systematic search and summary of the literature. <i>BMC Musculoskelet Disord</i>. 2008;9:116. <a href="https://doi.org/10.1186/1471-2474-9-116" target="_blank" rel="noopener">doi.org/10.1186/1471-2474-9-116</a></li>
+        <li>국민건강보험공단. 건강보험 웹진 2023년 12월호(무릎관절염 편). <a href="https://www.nhis.or.kr/static/alim/paper/oldpaper/202312/sub/section1_3.html" target="_blank" rel="noopener">nhis.or.kr</a></li>
+        <li>보건복지부 고시 제2023-242호. 요양급여의 적용기준 및 방법에 관한 세부사항: 인공관절치환술-전치환-슬관절의 급여기준.</li>
+      </ol>
+    </details>
+  </div>
+
+  <aside class="ccta" aria-label="진료 안내">
+    <div class="ccta-top"><img src="images/c9de5ada.png" alt="" width="220" height="220"><div><b>정관고려한의원 진료 안내</b><p>예약 없이 방문하세요. {ADDR}</p></div></div>
+    <div class="acts"><a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의 {TEL}</a><a class="btn-line" href="index.html#hours">진료시간</a></div>
+  </aside>
+
+  <p class="src-link"><a href="https://blog.naver.com/jgkorea8275/224520298555" target="_blank" rel="noopener">네이버 블로그에서 원문 보기{ic("ext")}</a></p>
+
+  <div class="tools">
+    <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+    <div class="r">
+      <button type="button" data-share>{ic("share")}공유하기</button>
+      <button type="button" data-font aria-label="글자 크기: 보통"><span class="ga" aria-hidden="true">가</span>글자 크기</button>
+    </div>
+  </div>
+
+  <nav class="related" aria-label="함께 보기">
+    <h2>함께 보기</h2>
+    <ul>
+      <li><a href="column-1.html">칼럼 · 삐끗했는데 왜 이렇게 오래 가죠?{ic("chev")}</a></li>
+      <li><a href="column-2.html">칼럼 · 근육통 회복 속도를 결정하는 네 가지 요인{ic("chev")}</a></li>
+      <li><a href="column-6.html">칼럼 · 침 치료 원리, 과학적으로 쉽게 설명드립니다{ic("chev")}</a></li>
+      <li><a href="index.html#treatment">치료 방법 안내{ic("chev")}</a></li>
+    </ul>
+  </nav>
+</main>
+{footer()}
+{dock('index.html')}
+<script src="assets/site.js?v={VER}"></script>
+{ANALYTICS}
+</body>
+</html>
+'''
+    return head + '\n' + body
+
 def v2(html):
     html = html.replace('<body class="has-dock" id="top">', '<body class="v2" id="top">')
     a = '<body class="has-dock">'
@@ -5716,6 +6017,9 @@ def v2(html):
 # ---------------------------------------------------------------- RSS (네이버·검색엔진용 새 글 목록)
 SITE = 'https://jgkorea8275.co.kr/'
 POSTS = [  # 최신 글이 위로. 새 칼럼·에세이를 올리면 여기에 한 줄 추가
+    {'url': 'column-20.html', 'title': '무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복하는 속도를 높이는 관리법', 'date': 'Thu, 17 Dec 2026 09:00:00 +0900', 'cat': '칼럼',
+     'desc': "퇴행성 무릎 관절염은 나빠지는 속도보다 회복하는 속도가 빠르면 편해지는 '관리하는 병'입니다. 치료 기간, 아플 때 걷기 운동, 무릎에 찬 물, 체중·근력운동·쪼그려 앉기·계단 관리, 한의원 치료와 주사·인공관절 수술을 생각할 때를 정리했습니다.",
+     'img': 'images/column-20-hero.jpg'},
     {'url': 'column-19.html', 'title': '뒷머리가 찌릿찌릿, 머리 속에 문제가 생긴 걸까요? — 진료실에서 흔히 보는 뒷머리 두통 네 가지', 'date': 'Tue, 15 Dec 2026 12:32:00 +0900', 'cat': '칼럼',
      'desc': '뒷머리 두통은 머리 속보다 목·어깨 근육과 신경에서 오는 경우가 많습니다. 근육성 두통, 후두신경통(대후두신경 포착), 경추성 두통, 감기 기운 두통의 특징과 먼저 병원에 가야 하는 위험 신호, 약물과용두통과 아세트아미노펜 중복 복용, 한의원 치료와 집에서 하는 관리를 정리했습니다.',
      'img': 'images/column-19-hero.jpg'},
@@ -5860,5 +6164,6 @@ if __name__ == '__main__':
     open(os.path.join(OUT, 'column-17.html'), 'w').write(v2(column17()))
     open(os.path.join(OUT, 'column-18.html'), 'w').write(v2(column18()))
     open(os.path.join(OUT, 'column-19.html'), 'w').write(v2(column19()))
+    open(os.path.join(OUT, 'column-20.html'), 'w').write(v2(column20()))
     open(os.path.join(OUT, 'rss.xml'), 'w').write(rss())
     print('built')
