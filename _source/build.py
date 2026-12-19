@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261218'
+VER = '20261219'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -210,7 +210,7 @@ TREAT = [
     ('침과 전침', '통증 부위와 경혈에 침을 놓고, 필요하면 전기 자극을 더해 치료합니다.', ('column-6.html', '칼럼 · 침 치료 원리, 과학적으로 쉽게 설명드립니다')),
     ('전자뜸', '연기와 화상 부담 없이 환부에 온열 자극을 줍니다.'),
     ('왕뜸', '복부를 깊이 데워 순환을 돕는 전통 뜸 치료입니다. 무연뜸이라 냄새가 밸 염려가 없습니다.'),
-    ('부항요법', '건식부항과 습식부항(피 뽑는 부항)을 상태에 맞게 번갈아 시행합니다.'),
+    ('부항요법', '건식부항과 습식부항(피 뽑는 부항)을 상태에 맞게 번갈아 시행합니다.', ('column-21.html', '칼럼 · 부항 자국이 진하면 정말 나쁜 피가 많은 걸까요?')),
     ('약침', '어혈약침과 재생약침(PDRN약침)을 환자 상태에 맞게 사용합니다.'),
     ('봉침', '알러지 부작용이 없게 나온 봉침을 활용합니다.'),
     ('물리치료', '한방 치료와 함께 통증과 근육 긴장을 풀어 주는 물리치료를 병행합니다.'),
@@ -432,6 +432,15 @@ def index():
       <a class="btn-dark" href="{BLOG}" target="_blank" rel="noopener" style="margin-top:22px">블로그에서 더 보기{ic("chev")}</a>
     </div>
     <div class="col-list">
+    <a class="colcard" href="column-21.html">
+      <img src="images/column-21-hero.jpg" alt="부항요법 · 부항 자국이 진하면 나쁜 피가 많은 걸까요?" width="743" height="743" loading="lazy">
+      <div class="body">
+        <span class="chip">칼럼 · 부항요법</span>
+        <h3>부항 자국이 진하면 정말 '나쁜 피'가 많은 걸까요? — 부항 자국이 생기는 이유와 흔한 오해</h3>
+        <p>"원장님, 여기는 왜 이렇게 시커멓게 됐어요?" 부항 자국이 생기는 원리, 건식부항과 습식부항의 차이, 습식부항에서 나온 피의 정체, 알맞은 부항 시간을 정리했습니다.</p>
+        <time datetime="2026-12-18">2026.12.18</time>
+      </div>
+    </a>
     <a class="colcard" href="column-20.html">
       <img src="images/column-20-hero.jpg" alt="무릎 관절염 · 무릎 관절염, 꼭 수술해야 하나요?" width="743" height="743" loading="lazy">
       <div class="body">
@@ -5999,6 +6008,197 @@ def column20():
 '''
     return head + '\n' + body
 
+COL21_URL = 'https://jgkorea8275.co.kr/column-21.html'
+COL21_TITLE = "부항 자국이 진하면 정말 '나쁜 피'가 많은 걸까요? — 부항 자국이 생기는 이유와 흔한 오해"
+COL21_LD = {"@context": "https://schema.org", "@type": "Article", "headline": "부항 자국이 진하면 정말 '나쁜 피'가 많은 걸까요? — 부항 자국이 생기는 이유와 흔한 오해", "datePublished": "2026-12-18", "image": ["https://jgkorea8275.co.kr/images/column-21-hero.jpg"], "mainEntityOfPage": "https://jgkorea8275.co.kr/column-21.html", "author": {"@type": "Person", "name": "박장우", "jobTitle": "한의학박사, 한방재활의학과 전문의"}, "publisher": {"@type": "Organization", "name": "정관고려한의원", "logo": {"@type": "ImageObject", "url": "https://jgkorea8275.co.kr/favicon.png"}}}
+COL21_CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "정관고려한의원", "item": "https://jgkorea8275.co.kr/"},
+    {"@type": "ListItem", "position": 2, "name": "칼럼 및 에세이", "item": "https://jgkorea8275.co.kr/#column"},
+    {"@type": "ListItem", "position": 3, "name": "부항 자국이 진하면 정말 '나쁜 피'가 많은 걸까요?", "item": "https://jgkorea8275.co.kr/column-21.html"}]}
+
+def column21():
+    title = COL21_TITLE.replace('"', '&quot;')
+    title_plain = title
+    title_attr = title
+    desc = "부항 자국이 검붉다는 이유만으로 몸 상태가 나쁘다고 판단할 수는 없습니다. 부항 자국이 생기는 원리, 건식부항과 습식부항의 차이, 습식부항에서 나온 피가 '나쁜 피'가 아닌 이유, 알맞은 부항 시간, 부항이 도움이 되는 경우와 집에서 사혈부항을 하면 안 되는 이유를 정리했습니다."
+    toc = [('s1', '펠프스의 어깨에 남은 동그란 자국'), ('s2', '부항 자국은 왜 생길까요?'), ('s3', '건식부항과 습식부항'),
+           ('s4', '습식부항에서 나온 피는 나쁜 피인가요?'), ('s5', '부항은 오래 붙일수록 좋을까요?'), ('s6', '부항은 어디에 도움이 될까요?'),
+           ('s7', '집에서 피를 내는 부항은 하지 마세요'), ('s8', '마치며')]
+    chk = lambda t: f'<li>{ic("check")}<span>{t}</span></li>'
+    toc_html = ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+    head = f'''<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title_plain} | 칼럼 | 정관고려한의원</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#171511">
+<link rel="canonical" href="{COL21_URL}">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" type="application/rss+xml" title="정관고려한의원 칼럼·에세이" href="https://jgkorea8275.co.kr/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="정관고려한의원">
+<meta property="og:title" content="{title_attr} | 정관고려한의원 칼럼">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{COL21_URL}">
+<meta property="og:image" content="https://jgkorea8275.co.kr/images/column-21-hero.jpg">
+<meta property="og:image:width" content="743">
+<meta property="og:image:height" content="743">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jgkorea8275.co.kr/images/column-21-hero.jpg">
+<meta property="article:published_time" content="2026-12-18">
+<script type="application/ld+json">{json.dumps(COL21_LD, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(COL21_CRUMB, ensure_ascii=False)}</script>
+{FONTS}
+<link rel="stylesheet" href="assets/site.css?v={VER}">
+</head>'''
+
+    body = f'''<body class="has-dock">
+{SPRITE}
+{header('index.html')}
+<div class="cbanner">
+  <img src="images/column-banner.jpg" alt="" width="1600" height="900">
+  <div class="wrap"><p class="ttl">건강 칼럼</p><p>진료실에서 자주 받는 질문을 쉽게 풀어 씁니다.</p></div>
+</div>
+<main class="art column">
+  <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+  <header class="art-head">
+    <span class="chip">칼럼 · 부항요법</span>
+    <h1>{title}</h1>
+    
+    <p class="art-meta"><span><time datetime="2026-12-18">2026.12.18</time></span><span>정관고려한의원 건강 칼럼</span></p>
+  </header>
+
+  <section class="sum" aria-labelledby="sum-h">
+    <h2 id="sum-h">이 글에서 알 수 있는 내용</h2>
+    <ul>
+      {chk('부항 자국이 생기는 이유와 색깔의 의미')}
+      {chk('건식부항과 습식부항의 차이, 습식부항에서 나온 피')}
+      {chk('알맞은 부항 시간과 집에서 사혈부항을 하면 안 되는 이유')}
+    </ul>
+    <details class="toc"><summary>목차 보기{ic("down")}</summary><ol>{toc_html}</ol></details>
+  </section>
+
+  <div class="prose" data-size="0">
+    <figure><img src="images/column-21-hero.jpg" alt="부항요법. “원장님, 여기는 왜 이렇게 시커멓게 됐어요?” 부항 자국이 진하면 나쁜 피가 많은 걸까요? — 부항요법(附缸療法), 자국이 생기는 이유와 흔한 오해. 거울에 비친 어깨의 부항 자국을 보고 놀란 여성" width="743" height="743"></figure>
+
+    <p>안녕하세요, 정관고려한의원 원장 박장우입니다.</p>
+    <p>부항을 떼고 거울을 보신 환자분이 깜짝 놀라 물으십니다.</p>
+    <p class="lead-quote">"원장님, 여기는 왜 이렇게 시커멓게 됐어요? 나쁜 피가 많이 쌓여 있어서 그런가요?"</p>
+    <figure class="tall"><img src="images/column-21-mirror.jpg" alt="거울 앞에서 옷깃을 내리고 어깨에 남은 검붉은 부항 자국을 보며 놀란 여성" width="743" height="929" loading="lazy"></figure>
+    <p>예전부터 부항 자국이 검게 올라오면 어혈이 많다는 말을 들어 오셨으니 걱정되실 수 있습니다.</p>
+    <p class="key">결론부터 말씀드리면,<br><b>부항 자국이 검붉다는 이유만으로 몸 상태가 더 나쁘거나 병이 깊다고 판단할 수는 없습니다.</b></p>
+    <p>부항 자국은 왜 생기는지, 습식부항에서 나오는 피는 무엇인지 하나씩 말씀드리겠습니다.</p>
+
+    <h2 id="s1">펠프스의 어깨에 남은 동그란 자국</h2>
+    <p>2016년 리우 올림픽을 기억하시나요? 수영 선수 마이클 펠프스의 어깨와 등에 동그란 자국이 여러 개 보이면서 화제가 됐습니다. 바로 부항을 붙였던 자리였습니다.</p>
+    <figure><img src="images/column-21-phelps.jpg" alt="접영으로 물살을 가르는 마이클 펠프스. 어깨와 등에 동그란 부항 자국이 보입니다" width="743" height="495" loading="lazy"><figcaption>2016년 리우 올림픽의 마이클 펠프스<br>사진: Fernando Frazão/Agência Brasil, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en" target="_blank" rel="noopener">CC BY 3.0 BR</a></figcaption></figure>
+    <p>우리에게는 익숙한 부항 자국이지만, 처음 보는 사람들은 "저게 뭐지?" 하고 궁금해했습니다.</p>
+    <p>부항은 한자로 붙일 부(附), 항아리 항(缸)을 씁니다. 말 그대로 몸에 작은 항아리를 붙이는 치료입니다.</p>
+    <p>부항컵을 피부에 대고 공기를 빼내면 피부가 컵 안쪽으로 볼록하게 당겨집니다. 마사지가 바깥에서 안쪽으로 누르는 치료라면, 부항은 반대로 <b>피부와 그 아래 조직을 위로 당기는 치료</b>입니다.</p>
+    <figure class="tall"><img src="images/column-21-mechanism.jpg" alt="네 컷 그림. 위: 손가락으로 피부를 누르는 마사지와 손가락을 뗀 뒤의 피부. 아래: 부항컵이 피부를 위로 당기는 모습과 컵을 뗀 뒤 피부 아래 혈관에 피가 다시 도는 모습" width="743" height="929" loading="lazy"><figcaption>마사지(위)와 부항(아래). 왼쪽은 자극하는 동안, 오른쪽은 자극을 푼 뒤</figcaption></figure>
+    <p>누르든 당기든, 자극을 받은 피부에서는 혈류가 달라집니다. 마사지를 받으면 그 부위 피부의 혈류가 늘어납니다.<sup>1</sup></p>
+    <p>부항은 조금 다릅니다. 컵을 붙여 두는 동안에는 오히려 그 자리의 피가 잘 드나들지 못합니다. 그러다 컵을 떼면 잠시 멈췄던 피가 한꺼번에 다시 들어오면서, <b>몇 분 사이 피부 혈류가 평소의 몇 배까지 늘었다가 서서히 돌아옵니다.</b><sup>2</sup></p>
+
+    <h2 id="s2">부항 자국은 왜 생길까요?</h2>
+    <p>피부가 당겨지면 피부의 가는 혈관에서 피가 조금씩 새어 나와 피부 아래에 고일 수 있습니다. 그러면 동그란 자국이 남는데, 어딘가에 부딪혀 멍이 드는 것과 비슷한 원리입니다.</p>
+    <p>자국의 색깔은 컵을 당기는 힘과 붙여 둔 시간, 피부와 혈관의 상태 등에 따라 달라집니다. 같은 사람이라도 등과 어깨의 색이 다르게 올라오기도 합니다.</p>
+    <p>피부가 얇거나 멍이 잘 드는 분, 피가 잘 굳지 않게 하는 약을 드시는 분은 자국이 더 진하게 남을 수 있습니다. 자국은 대개 며칠에서 1~2주 사이에 서서히 옅어집니다.</p>
+    <p>한의학에서는 예로부터 부항을 붙인 뒤 나타나는 피부의 색깔과 반응을 몸의 상태를 살피는 데 참고해 왔습니다. 자국의 색깔과 체질의 관계를 살펴본 연구도 있는데, 뚜렷한 관련은 찾지 못했습니다.<sup>3</sup></p>
+    <p class="key">부항 자국은 컵을 당기는 힘과 시간, 피부와 혈관의 상태에 따라서도 달라집니다.<br><b>자국의 색깔 하나만 보고 몸이 얼마나 나쁜지, 병이 얼마나 깊은지 판단할 수는 없습니다.</b></p>
+
+    <h2 id="s3">건식부항과 습식부항은 무엇이 다른가요?</h2>
+    <p>부항은 크게 건식부항과 습식부항으로 나눕니다.</p>
+    <figure class="tall"><img src="images/column-21-drywet.jpg" alt="두 컷 그림. 위: 엎드린 환자의 등에 한의사가 부항컵 여러 개를 붙이는 건식부항. 아래: 등의 좁은 부위에 부항컵 두 개를 붙인 습식부항" width="743" height="929" loading="lazy"><figcaption>건식부항(위)과 습식부항(아래)</figcaption></figure>
+    <h3 class="sub-h">건식부항: 넓은 부위를 부드럽게</h3>
+    <p>건식부항은 피부에 상처를 내지 않고 컵을 붙이는 방법입니다. 컵을 떼고 나면 동그란 자국이 남을 수 있지만, 피가 밖으로 나오지는 않습니다.</p>
+    <p>저는 주로 등이나 어깨, 허리처럼 넓은 부위가 뻐근하고 뭉쳐 있을 때 건식부항을 사용합니다. 넓은 부위에 부드럽게 자극을 주어 혈액과 림프의 순환을 돕고, 뻐근한 통증을 덜어 주려는 목적입니다.</p>
+    <h3 class="sub-h">습식부항: 아픈 부위를 집중적으로</h3>
+    <p>습식부항은 피부를 작은 침으로 가볍게 찌른 뒤 컵을 붙여 소량의 피를 내는 방법입니다. 흔히 <b>사혈부항</b>이라고도 합니다.</p>
+    <p>저는 아픈 곳이 좁은 부위에 집중되어 있거나, 치료하고자 하는 부위에 집중적으로 혈액순환을 도와 회복력을 끌어올리고자 할 때 습식부항을 주로 활용합니다. 삐거나 부딪혀 붓고 멍이 든 부위를 치료할 때도 습식부항을 활용합니다.</p>
+
+    <h2 id="s4">습식부항에서 나온 피는 '나쁜 피'인가요?</h2>
+    <p>습식부항을 하고 나면 꼭 이렇게 물어보시는 분들이 있습니다.</p>
+    <p class="quote">"원장님, 피 많이 나왔어요?"<br>"피 색깔은 검어요?"</p>
+    <figure class="tall"><img src="images/column-21-talk.jpg" alt="치료 침대에 누운 여성 환자가 고개를 들어 묻고, 옆에 앉은 한의사가 웃으며 설명하는 모습" width="743" height="929" loading="lazy"></figure>
+    <p>피가 많이 나오거나 색이 검붉어야 나쁜 피가 잘 빠졌다고 생각하시는 겁니다. 그럴 때마다 저는 이렇게 말씀드립니다.</p>
+    <p class="quote">"이건 나쁜 피를 뽑으려고 하는 게 아닙니다. 아픈 부위의 순환을 도와준다는 개념으로 하는 거예요. 체했을 때 손끝을 따는 것처럼요."<br>"진짜 피를 뽑으려면 주사기로 뽑아야죠.^^"</p>
+    <p>습식부항을 하고 나면 컵 안에 검붉은 피가 고이거나 덩어리져 있는 것을 볼 수 있습니다. 한의학에서는 오래전부터 몸의 순환이 원활하지 않은 상태를 <b>'어혈(瘀血)'</b>이라 설명하며, 이를 다스리는 치료로 습식부항을 활용해 왔습니다.</p>
+    <p>그렇지만 컵에 나온 피의 색깔이나 덩어리만 보고 나쁜 피나 독소라고 판단할 수는 없습니다.</p>
+    <p class="key">피는 원래 산소가 적으면 검붉게 보이고, 몸 밖으로 나오면 시간이 지나면서 굳습니다.<br><b>색이 진하거나 덩어리가 있다고 해서 특별히 더 나쁜 피가 빠져나온 것은 아닙니다.</b></p>
+
+    <h2 id="s5">부항은 오래 붙일수록 좋을까요?</h2>
+    <p>오래 붙인다고 더 좋은 것은 아닙니다. 부항을 너무 오래 붙이거나 강하게 당기면 피부에 물집이 생길 수 있습니다.</p>
+    <p>그래서 저희 한의원에서는 부항을 <b>대개 3분 정도</b> 붙입니다. 피부 상태를 살피면서 가급적 5분 이내로 치료합니다.</p>
+    <p>부항을 붙이는 시간과 관련해 흥미로운 연구도 있습니다. 건강한 성인 12명을 대상으로 부항의 세기와 시간을 달리해 피부 혈류를 살펴봤습니다. 그 결과, 일부 조건에서는 5분 붙였을 때가 10분 붙였을 때보다 피부 혈류 반응이 더 큰 경향을 보였습니다.<sup>2</sup></p>
+    <p class="key"><b>부항을 오래 붙여야만 혈액순환이 더 잘되는 것은 아닙니다.</b><br>몸 상태와 피부 반응을 보면서 알맞게 치료하는 것이 중요합니다.</p>
+
+    <h2 id="s6">부항은 어디에 도움이 될까요?</h2>
+    <p>목과 어깨가 뻐근하거나 등과 허리가 욱신거릴 때 부항을 받으면 뭉친 곳이 시원해지고 통증이 한결 편해졌다고 말씀하시는 분들이 많습니다.</p>
+    <p>특히 목이나 등에 담이 결려 뻣뻣하고 아플 때, 습식부항을 받고 나면 시원하고 한결 편해졌다고 느끼시는 분들이 많습니다. 부항은 이렇게 불편한 부위의 통증과 뻐근함을 덜어 주기 위해 사용하는 치료입니다.</p>
+    <p>2025년 발표된 연구 분석에서도 부항이 오래된 근육·관절 통증을 줄이는 데 도움이 될 가능성을 보였습니다.<sup>4</sup> 침이나 뜸 등 다른 치료와 함께 환자분의 증상에 맞춰 활용할 수 있습니다.</p>
+
+    <h2 id="s7">집에서 직접 피를 내는 부항은 하지 마세요</h2>
+    <p>진료를 보다 보면 집에서 가족끼리 습식부항을 하고 오시는 분들이 더러 계십니다. 얼마나 불편하셨으면 그러셨을까 싶지만, <b>집에서 직접 피를 내는 부항은 하지 마세요.</b></p>
+    <p>습식부항은 피부에 상처를 내고 피를 다루는 시술인 만큼 감염에 주의해야 합니다. 소독이 제대로 되지 않은 도구를 사용하면 상처를 통해 세균이 들어갈 수 있습니다. 피가 묻은 기구를 여러 사람이 함께 쓰면 B형·C형 간염처럼 혈액을 통해 전파되는 감염의 위험도 있습니다.<sup>5</sup></p>
+    <p>한의원에서는 습식부항을 할 때 <b>멸균 포장된 일회용 컵</b>을 사용합니다.</p>
+    <figure><img src="images/column-21-cups.jpg" alt="멸균 포장된 일회용 부항컵 네 개와 포장을 뜯은 컵 두 개" width="743" height="709" loading="lazy"><figcaption>멸균 포장된 일회용 부항컵</figcaption></figure>
+
+    <h2 id="s8">마치며</h2>
+    <p>부항을 받고 나서 "등이 한결 가벼워졌어요", "목을 돌리기가 편해졌어요"라고 말씀하시는 분들이 있습니다. 물론 느끼시는 정도는 사람마다 다를 수 있습니다.</p>
+    <p>부항은 이렇게 통증과 뻐근함을 덜어 일상에서 몸을 조금 더 편하게 쓸 수 있도록 돕는 치료입니다.</p>
+    <p class="key">부항을 받고 남은 동그란 자국은 몸이 나쁘다는 도장이 아니라,<br><b>아픈 몸을 돌보며 치료받은 훈장이라고 생각하세요.^^</b></p>
+    <p class="sign">한의학박사 · 한방재활의학과 전문의 <b>박장우</b></p>
+
+    <details class="refs">
+      <summary>참고문헌{ic("down")}</summary>
+      <ol>
+        <li>다리 마사지가 국소 피부 혈류와 전신 혈액순환에 미치는 영향. <a href="https://pubmed.ncbi.nlm.nih.gov/32191595/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/32191595</a></li>
+        <li>부항의 압력과 시간이 피부 혈류에 미치는 영향. <a href="https://doi.org/10.3389/fbioe.2020.608509" target="_blank" rel="noopener">doi.org/10.3389/fbioe.2020.608509</a></li>
+        <li>부항 자국의 색깔과 체질·건강 상태의 관계. <a href="https://www.sciopen.com/article/10.26599/eCMTA.2025.9570012" target="_blank" rel="noopener">sciopen.com</a></li>
+        <li>만성 근골격계 통증에 대한 부항 치료의 체계적 문헌고찰 및 메타분석. <a href="https://pubmed.ncbi.nlm.nih.gov/40441767/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/40441767</a></li>
+        <li>미국 국립보완통합보건센터(NCCIH). 부항 치료 안내. <a href="https://www.nccih.nih.gov/health/cupping" target="_blank" rel="noopener">nccih.nih.gov</a></li>
+      </ol>
+    </details>
+  </div>
+
+  <aside class="ccta" aria-label="진료 안내">
+    <div class="ccta-top"><img src="images/c9de5ada.png" alt="" width="220" height="220"><div><b>정관고려한의원 진료 안내</b><p>예약 없이 방문하세요. {ADDR}</p></div></div>
+    <div class="acts"><a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의 {TEL}</a><a class="btn-line" href="index.html#hours">진료시간</a></div>
+  </aside>
+
+  <p class="src-link"><a href="https://blog.naver.com/jgkorea8275/224521409300" target="_blank" rel="noopener">네이버 블로그에서 원문 보기{ic("ext")}</a></p>
+
+  <div class="tools">
+    <a class="back" href="index.html#column">{ic("back")}목록으로</a>
+    <div class="r">
+      <button type="button" data-share>{ic("share")}공유하기</button>
+      <button type="button" data-font aria-label="글자 크기: 보통"><span class="ga" aria-hidden="true">가</span>글자 크기</button>
+    </div>
+  </div>
+
+  <nav class="related" aria-label="함께 보기">
+    <h2>함께 보기</h2>
+    <ul>
+      <li><a href="column-6.html">칼럼 · 침 치료 원리, 과학적으로 쉽게 설명드립니다{ic("chev")}</a></li>
+      <li><a href="column-5.html">칼럼 · 자고 일어났더니 목이 안 돌아가요 (목 담결림){ic("chev")}</a></li>
+      <li><a href="column-1.html">칼럼 · 삐끗했는데 왜 이렇게 오래 가죠?{ic("chev")}</a></li>
+      <li><a href="index.html#treatment">치료 방법 안내{ic("chev")}</a></li>
+    </ul>
+  </nav>
+</main>
+{footer()}
+{dock('index.html')}
+<script src="assets/site.js?v={VER}"></script>
+{ANALYTICS}
+</body>
+</html>
+'''
+    return head + '\n' + body
+
 def v2(html):
     html = html.replace('<body class="has-dock" id="top">', '<body class="v2" id="top">')
     a = '<body class="has-dock">'
@@ -6018,6 +6218,9 @@ def v2(html):
 # ---------------------------------------------------------------- RSS (네이버·검색엔진용 새 글 목록)
 SITE = 'https://jgkorea8275.co.kr/'
 POSTS = [  # 최신 글이 위로. 새 칼럼·에세이를 올리면 여기에 한 줄 추가
+    {'url': 'column-21.html', 'title': "부항 자국이 진하면 정말 '나쁜 피'가 많은 걸까요? — 부항 자국이 생기는 이유와 흔한 오해", 'date': 'Fri, 18 Dec 2026 11:30:00 +0900', 'cat': '칼럼',
+     'desc': "부항 자국이 검붉다는 이유만으로 몸 상태가 나쁘다고 판단할 수는 없습니다. 부항 자국이 생기는 원리, 건식부항과 습식부항의 차이, 습식부항에서 나온 피가 '나쁜 피'가 아닌 이유, 알맞은 부항 시간, 부항이 도움이 되는 경우와 집에서 사혈부항을 하면 안 되는 이유를 정리했습니다.",
+     'img': 'images/column-21-hero.jpg'},
     {'url': 'column-20.html', 'title': '무릎 관절염, 꼭 수술해야 하나요? — 퇴행성 무릎 관절염, 회복하는 속도를 높이는 관리법', 'date': 'Thu, 17 Dec 2026 09:00:00 +0900', 'cat': '칼럼',
      'desc': "퇴행성 무릎 관절염은 나빠지는 속도보다 회복하는 속도가 빠르면 편해지는 '관리하는 병'입니다. 치료 기간, 아플 때 걷기 운동, 무릎에 찬 물, 체중·근력운동·쪼그려 앉기·계단 관리, 한의원 치료와 주사·인공관절 수술을 생각할 때를 정리했습니다.",
      'img': 'images/column-20-hero.jpg'},
@@ -6166,5 +6369,6 @@ if __name__ == '__main__':
     open(os.path.join(OUT, 'column-18.html'), 'w').write(v2(column18()))
     open(os.path.join(OUT, 'column-19.html'), 'w').write(v2(column19()))
     open(os.path.join(OUT, 'column-20.html'), 'w').write(v2(column20()))
+    open(os.path.join(OUT, 'column-21.html'), 'w').write(v2(column21()))
     open(os.path.join(OUT, 'rss.xml'), 'w').write(rss())
     print('built')
