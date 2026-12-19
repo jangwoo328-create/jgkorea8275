@@ -27,7 +27,7 @@ KAKAO_EMBED = '''<div class="kmap" id="kmap" aria-label="카카오맵 – 손가
           </script>
         </div>'''
 BLOG = 'https://blog.naver.com/jgkorea8275'
-VER = '20261219'
+VER = '20261219d'
 
 # ---------------------------------------------------------------- icons
 SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -121,7 +121,7 @@ def footer():
     <div class="row"><span>{ADDR} 정관고려한의원</span></div>
     <div class="row"><span>대표원장 박장우</span><span>전화 <a href="{TEL_HREF}">{TEL}</a></span></div>
     <div class="row"><span>평일 09:00–19:00 (점심 13:00–14:00) · 토요일 09:00–13:00 · 일요일·공휴일 휴진</span></div>
-    <div class="row"><a href="{BLOG}" target="_blank" rel="noopener">공식 네이버 블로그</a></div>
+    <div class="row"><a href="about.html">한의원 소개</a><a href="{BLOG}" target="_blank" rel="noopener">공식 네이버 블로그</a></div>
     <p class="copy">© since 2010 정관고려한의원</p>
   </div>
 </footer>'''
@@ -320,8 +320,7 @@ def index():
 <section class="hero" aria-label="정관고려한의원 소개">
   <div class="wrap hero-grid">
     <div class="hero-txt">
-      <p class="eyebrow-d">정관고려한의원 · SINCE 2010</p>
-      <h1>편하게 찾는<br>우리 동네 한의원,<br><em>전문의의 정확한 진료</em></h1>
+      <h1 class="h1-eb"><span class="eyebrow-d">정관고려한의원 · SINCE 2010</span>편하게 찾는<br>우리 동네 한의원,<br><em>전문의의 정확한 진료</em></h1>
       <p class="hero-sub"><b>한의학박사·한방재활의학과 전문의</b>가 직접 진료합니다.<br>예약 없이 편한 시간에 들러 주세요.</p>
       <div class="hero-cta">
         <a class="btn-gold" href="{TEL_HREF}">{ic("phone")}전화 문의하기{ic("chev","ic chev")}</a>
@@ -361,6 +360,7 @@ def index():
         <h2>오래된 이웃같은<br>동네 한의원입니다</h2>
         <p class="lead">2010년 정관 최초로 개원해 오랜 시간 정관 주민의 건강을 지켜 왔습니다. 오래된 이웃처럼 편하게 들르실 수 있는 한의원을 지향합니다.</p>
         <a class="btn-dark" href="#doctor">원장 소개 보기{ic("chev")}</a>
+        <a class="ab-more" href="about.html">한의원 소개 자세히 보기</a>
       </div>
       <figure class="about-fig">
         <img src="images/74aee4ac.jpg" alt="정관고려한의원 접수 데스크와 대기실" width="960" height="640">
@@ -6344,9 +6344,68 @@ def index_fix(html):
         html = html.replace(a, b)
     return html
 
+# ── 부위별 칼럼 찾기 (인체 그림) ─────────────────────────────
+# 새 칼럼을 올리면 여기에 한 줄 추가: 'column-N.html': '부위 키' (여러 부위는 공백으로)
+# 부위 키: head 머리·얼굴 / neck 목 / shoulder 어깨 / elbow 팔꿈치 / hand 손 / back 허리
+#          knee 무릎 / calf 종아리 / foot 발목·발 / whole 온몸·치료
+COL_PARTS = {
+    'column-1.html': 'whole', 'column-2.html': 'whole', 'column-3.html': 'shoulder',
+    'column-4.html': 'calf', 'column-5.html': 'neck', 'column-6.html': 'whole',
+    'column-7.html': 'head', 'column-8.html': 'shoulder', 'column-9.html': 'back',
+    'column-10.html': 'back', 'column-11.html': 'back', 'column-12.html': 'hand',
+    'column-13.html': 'elbow', 'column-14.html': 'foot', 'column-15.html': 'hand foot',
+    'column-16.html': 'hand foot', 'column-17.html': 'neck', 'column-18.html': 'neck',
+    'column-19.html': 'head neck', 'column-20.html': 'knee', 'column-21.html': 'whole',
+}
+BODY_PARTS = [('head', '머리·얼굴'), ('neck', '목'), ('shoulder', '어깨'), ('elbow', '팔꿈치'), ('hand', '손'),
+              ('back', '허리'), ('knee', '무릎'), ('calf', '종아리'), ('foot', '발목·발'), ('whole', '온몸·치료')]
+# 인체 그림: 피그마에서 그린 앞모습 실루엣 (파일 '정관고려한의원 · 부위별 칼럼 인체 그림')
+BODY_PATH = "M200 60C178 60 165 76 165 99C165 108 167 117 170 125C173 139 180 150 187 155V170C184 178 168 181 153 184C138 187 129 195 125 210C119 232 116 257 110 281C105 302 99 324 94 346L81 400C79 408 74 415 71 422L61 445C59 450 62 453 66 450L75 435C76 433 78 434 77 438L70 470C69 476 75 478 77 472L84 445L81 480C81 486 87 486 88 480L92 447L94 481C94 487 100 486 100 480L101 446L106 471C107 476 112 474 112 469L109 435C109 426 104 417 105 409C110 389 117 370 123 349C129 328 133 306 138 286L145 255C148 274 150 289 153 305C156 321 160 333 159 347C158 366 148 385 145 405C142 425 144 446 146 468L150 534C152 555 156 577 155 598C154 619 150 641 151 663C152 694 159 726 160 754L159 780C155 789 145 797 141 803C138 808 141 814 148 815C157 817 173 815 182 812C188 810 188 805 186 798C182 785 181 772 182 757C184 726 188 695 187 664C186 639 183 618 184 598C185 574 190 550 192 527L197 469C197 461 198 457 200 457C202 457 203 461 203 469L208 527C210 550 215 574 216 598C217 618 214 639 213 664C212 695 216 726 218 757C219 772 218 785 214 798C212 805 212 810 218 812C227 815 243 817 252 815C259 814 262 808 259 803C255 797 245 789 241 780L240 754C241 726 248 694 249 663C250 641 246 619 245 598C244 577 248 555 250 534L254 468C256 446 258 425 255 405C252 385 242 366 241 347C240 333 244 321 247 305C250 289 252 274 255 255L262 286C267 306 271 328 277 349C283 370 290 389 295 409C296 417 291 426 291 435L288 469C288 474 293 476 294 471L299 446L300 480C300 486 306 487 306 481L308 447L312 480C313 486 319 486 319 480L316 445L323 472C325 478 331 476 330 470L323 438C322 434 324 433 325 435L334 450C338 453 341 450 339 445L329 422C326 415 321 408 319 400L306 346C301 324 295 302 290 281C284 257 281 232 275 210C271 195 262 187 247 184C232 181 216 178 213 170V155C220 150 227 139 230 125C233 117 235 108 235 99C235 76 222 60 200 60Z"
+# 그림 위 점 위치 (위 그림 좌표)
+BODY_DOTS = {'head': [(200, 100)], 'neck': [(200, 166)], 'shoulder': [(147, 200), (253, 200)],
+             'elbow': [(121, 300), (279, 300)], 'hand': [(90, 452), (310, 452)], 'back': [(200, 340)],
+             'knee': [(170, 600), (230, 600)], 'calf': [(169, 690), (231, 690)], 'foot': [(166, 795), (234, 795)]}
+
+
+def body_map_html():
+    names = dict(BODY_PARTS)
+    dots = ''
+    for key, pts in BODY_DOTS.items():
+        for x, y in pts:
+            dots += (f'<g class="bm-dot" data-part="{key}" role="button" tabindex="-1" aria-label="{names[key]}">'
+                     f'<circle class="bm-hit" cx="{x}" cy="{y}" r="28"/><circle class="bm-ring" cx="{x}" cy="{y}" r="18"/><circle class="bm-pin" cx="{x}" cy="{y}" r="10"/></g>')
+    fig = ('<svg class="bm-fig" viewBox="50 50 300 780" aria-hidden="true" focusable="false">'
+           f'<path class="bm-body" d="{BODY_PATH}"/>' + dots + '</svg>')
+    chips = '<button type="button" class="bm-chip on" data-part="all" aria-pressed="true">전체<span></span></button>'
+    for key, name in BODY_PARTS:
+        chips += f'<button type="button" class="bm-chip" data-part="{key}" aria-pressed="false">{name}<span></span></button>'
+    return f'''
+      <div class="bodymap" id="bodymap">
+        <p class="bm-title">아픈 곳을 눌러 보세요</p>
+        <p class="bm-sub">그 부위를 다룬 칼럼만 골라 보여 드립니다.</p>
+        <div class="bm-stage">{fig}</div>
+        <div class="bm-chips" role="group" aria-label="부위별 칼럼">{chips}</div>
+        <p class="bm-status" aria-live="polite"></p>
+      </div>'''
+
+
+def bodymap_fix(html):
+    """메인 페이지: 칼럼란에 인체 그림을 넣고, 칼럼 카드마다 부위 표시"""
+    a = '      <a class="btn-dark" href="https://blog.naver.com/jgkorea8275" target="_blank" rel="noopener" style="margin-top:22px">블로그에서 더 보기'
+    assert html.count(a) == 1
+    i = html.index(a)
+    j = html.index('</a>\n', i) + len('</a>\n')
+    html = html[:j] + body_map_html().lstrip('\n') + '\n' + html[j:]
+    for url, parts in COL_PARTS.items():
+        a = f'<a class="colcard" href="{url}">'
+        assert html.count(a) == 1, url
+        html = html.replace(a, f'<a class="colcard" href="{url}" data-parts="{parts}">')
+    return html
+
+
 if __name__ == '__main__':
     # 확정안(v2): 대문 전화 바로 연결, 하단 검은 바·떠 있는 메뉴 단추 없음, 로고 키움, 메뉴 글자 표시
-    open(os.path.join(OUT, 'index.html'), 'w').write(index_fix(v2(index())))
+    open(os.path.join(OUT, 'index.html'), 'w').write(bodymap_fix(index_fix(v2(index()))))
     open(os.path.join(OUT, 'column-1.html'), 'w').write(v2(column1()))
     open(os.path.join(OUT, 'essay-2.html'), 'w').write(v2(essay2()))
     open(os.path.join(OUT, 'essay-3.html'), 'w').write(v2(essay3()))
