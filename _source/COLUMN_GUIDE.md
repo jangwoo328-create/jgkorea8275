@@ -9,13 +9,8 @@
 ## 1. 꼭 지킬 원칙
 
 1. **먼저 미리보기, 올리기는 나중에.** 페이지를 만들어 보여드리고, 원장님이 **"반영하자"**라고 하실 때만 GitHub에 올립니다.
-2. **두 저장소에 함께 올립니다.**
-   - `jangwoo328-create/jgkorea8275` : 실제 홈페이지 (jgkorea8275.co.kr)
-   - `jangwoo328-create/jgkr1` : 복사본. 세 가지 조건이 있습니다.
-     - 대표 썸네일(og:image)은 흰 가운 원장 사진 `images/db6368d7.jpg`를 유지합니다.
-     - 페이지 안의 주소는 GitHub 주소(`https://jangwoo328-create.github.io/jgkr1/`)로 바꿉니다.
-     - 단, 원본 표시(canonical)는 index.html만 jgkr1 자신이고, 칼럼·에세이·연재·소개 등 나머지 페이지는 `https://jgkorea8275.co.kr/…`를 가리킵니다. sync_jgkr1.py가 자동으로 처리합니다.
-     - CNAME 파일은 넣지 않습니다.
+2. **올리는 곳은 `jangwoo328-create/jgkorea8275` 하나입니다** (실제 홈페이지 jgkorea8275.co.kr).
+   - 예전 복사본 `jgkr1`은 2026-12-19에 정리했습니다. 모든 페이지가 공식 홈페이지로 자동 이동하므로 **jgkr1에는 더 이상 아무것도 올리지 않습니다.** 새 칼럼 페이지를 jgkr1에 만들 필요도 없습니다.
 3. **다른 대화에서 바꾼 내용을 지킵니다.** 홈페이지 프로젝트 등 다른 대화에서도 같은 저장소에 올립니다. 작업을 시작할 때와 올리기 직전에 반드시 `git pull`로 최신 상태를 받고, 최근 커밋을 확인합니다. 다른 대화의 변경을 덮어쓰면 안 됩니다.
 4. **같은 칼럼을 두 곳에서 올리지 않습니다.** 시작 전에 저장소에 이미 `column-N.html`이 있는지 확인합니다.
 5. **교통사고 후유증 연재는 칼럼이 아닙니다.** `traffic-accident.html`, `traffic-series-N.html`은 칼럼 목록·RSS에 넣지 않고 건드리지 않습니다.
@@ -42,7 +37,7 @@
   - `TV_TRAFFIC` : 교통사고 연재 (칼럼 작업에서는 건드리지 않음).
 - `_source/tools/columnN_body.html` : 각 칼럼 본문 원고
 - `_source/tools/add_colN.py` : 칼럼 N편을 build.py에 넣는 스크립트 (앞 편 것을 복사해 고쳐 씀)
-- `_source/tools/sync_jgkr1.py` : jgkr1용 변환
+- `_source/tools/jgkr1_redirect.py` : jgkr1 정리(자동 이동 페이지) 때 쓴 도구. 평소에는 쓰지 않습니다.
 - `_source/tools/precheck.sh` : 올리기 전 점검 (경로는 작업 환경에 맞게 고쳐 씀)
 
 ## 4. 작업 순서
@@ -50,7 +45,6 @@
 ### ① 준비
 ```bash
 git clone https://github.com/jangwoo328-create/jgkorea8275.git
-git clone https://github.com/jangwoo328-create/jgkr1.git
 mkdir -p draft/site
 cp jgkorea8275/_source/build.py draft/
 cp -r jgkorea8275/*.html jgkorea8275/rss.xml jgkorea8275/assets jgkorea8275/images draft/site/
@@ -106,16 +100,12 @@ cd jgkorea8275 && git log --oneline -8   # 최근 커밋 확인
 - 원장님께 캡처나 미리보기로 보여드리고 "반영하자"를 기다립니다.
 
 ### ⑥ 올리기 ("반영하자" 이후)
-1. **점검**: 두 저장소 `git pull`. 최근 커밋에 다른 대화의 변경이 있으면, 그 내용을 내 draft에 먼저 반영한 뒤 다시 build합니다. 저장소 페이지와 내 페이지를 비교해 의도하지 않은 차이가 없는지 봅니다.
+1. **점검**: `git pull`. 최근 커밋에 다른 대화의 변경이 있으면, 그 내용을 내 draft에 먼저 반영한 뒤 다시 build합니다. 저장소 페이지와 내 페이지를 비교해 의도하지 않은 차이가 없는지 봅니다.
 2. **jgkorea8275**: 바뀐 html·rss.xml·assets·새 이미지를 저장소 루트로 복사. `build.py`, 새 `columnN_body.html`, `add_colN.py`를 `_source/`에 복사.
 3. **sitemap.xml**: 새 칼럼 주소를 앞 편 바로 위에 lastmod와 함께 추가, 홈(루트) lastmod도 오늘로.
-4. **jgkr1**: 각 html과 rss.xml을 `python3 sync_jgkr1.py 원본 파일이름 jgkr1/파일이름`으로 변환해 넣고, assets·새 이미지 복사.
-5. **검증**:
-   - `grep -h "jgkorea8275.co.kr" jgkr1/*.html jgkr1/rss.xml | grep -v 'rel="canonical"'` → 아무것도 나오지 않아야 함 (canonical 줄만 공식 주소)
-   - jgkr1의 og:image가 `https://jangwoo328-create.github.io/jgkr1/images/db6368d7.jpg`
-   - jgkr1에 CNAME 없음
-6. 두 저장소 커밋·푸시. 커밋 메시지 예: `칼럼 16편 수족냉증 2부 '평생 손이 찼는데, …' 게시`
-7. 원장님께 결과를 짧게 알리고, 네이버 서치어드바이저 [요청] → [웹 페이지 수집]에 넣을 주소(`https://jgkorea8275.co.kr/column-N.html`)를 알려 드립니다.
+4. **검증**: 새 페이지가 열리는지, 칼럼 목록·RSS·사이트맵에 들어갔는지 확인합니다.
+5. 커밋·푸시. 커밋 메시지 예: `칼럼 16편 수족냉증 2부 '평생 손이 찼는데, …' 게시`
+6. 원장님께 결과를 짧게 알리고, 네이버 서치어드바이저 [요청] → [웹 페이지 수집]에 넣을 주소(`https://jgkorea8275.co.kr/column-N.html`)를 알려 드립니다.
 
 ## 5. 지금까지 올린 칼럼 (2026-12-19 기준)
 
