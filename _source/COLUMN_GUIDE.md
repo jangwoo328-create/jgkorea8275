@@ -14,6 +14,7 @@
    - `jangwoo328-create/jgkr1` : 복사본. 세 가지 조건이 있습니다.
      - 대표 썸네일(og:image)은 흰 가운 원장 사진 `images/db6368d7.jpg`를 유지합니다.
      - 페이지 안의 주소는 GitHub 주소(`https://jangwoo328-create.github.io/jgkr1/`)로 바꿉니다.
+     - 단, 원본 표시(canonical)는 index.html만 jgkr1 자신이고, 칼럼·에세이·연재·소개 등 나머지 페이지는 `https://jgkorea8275.co.kr/…`를 가리킵니다. sync_jgkr1.py가 자동으로 처리합니다.
      - CNAME 파일은 넣지 않습니다.
 3. **다른 대화에서 바꾼 내용을 지킵니다.** 홈페이지 프로젝트 등 다른 대화에서도 같은 저장소에 올립니다. 작업을 시작할 때와 올리기 직전에 반드시 `git pull`로 최신 상태를 받고, 최근 커밋을 확인합니다. 다른 대화의 변경을 덮어쓰면 안 됩니다.
 4. **같은 칼럼을 두 곳에서 올리지 않습니다.** 시작 전에 저장소에 이미 `column-N.html`이 있는지 확인합니다.
@@ -110,7 +111,7 @@ cd jgkorea8275 && git log --oneline -8   # 최근 커밋 확인
 3. **sitemap.xml**: 새 칼럼 주소를 앞 편 바로 위에 lastmod와 함께 추가, 홈(루트) lastmod도 오늘로.
 4. **jgkr1**: 각 html과 rss.xml을 `python3 sync_jgkr1.py 원본 파일이름 jgkr1/파일이름`으로 변환해 넣고, assets·새 이미지 복사.
 5. **검증**:
-   - `grep -l "jgkorea8275.co.kr" jgkr1/*.html jgkr1/rss.xml` → 아무것도 나오지 않아야 함
+   - `grep -h "jgkorea8275.co.kr" jgkr1/*.html jgkr1/rss.xml | grep -v 'rel="canonical"'` → 아무것도 나오지 않아야 함 (canonical 줄만 공식 주소)
    - jgkr1의 og:image가 `https://jangwoo328-create.github.io/jgkr1/images/db6368d7.jpg`
    - jgkr1에 CNAME 없음
 6. 두 저장소 커밋·푸시. 커밋 메시지 예: `칼럼 16편 수족냉증 2부 '평생 손이 찼는데, …' 게시`
