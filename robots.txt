@@ -1,3 +1,10 @@
+# 네이버 로봇(Yeti): 칼럼·에세이는 네이버 블로그 원문과 같은 글이라 수집하지 않음 (2026-12-20)
+# 첫 화면·소개·교통사고 글 등 나머지는 그대로 수집. 구글 등 다른 검색엔진은 아래 * 규칙대로 모두 수집.
+User-agent: Yeti
+Disallow: /column-
+Disallow: /essay-
+Allow: /
+
 User-agent: *
 Allow: /
 
