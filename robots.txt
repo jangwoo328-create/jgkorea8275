@@ -1,4 +1,7 @@
-User-agent: Yeti
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
 Disallow: /column-1.html
 Disallow: /column-2.html
 Disallow: /column-3.html
@@ -23,11 +26,6 @@ Disallow: /column-21.html
 Disallow: /essay-2.html
 Disallow: /essay-3.html
 Disallow: /essay-4.html
-Disallow: /column-
-Disallow: /essay-
-
-User-agent: *
-Allow: /
 
 Sitemap: https://jgkorea8275.co.kr/sitemap.xml
 
