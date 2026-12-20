@@ -6432,4 +6432,12 @@ if __name__ == '__main__':
     open(os.path.join(OUT, 'column-20.html'), 'w').write(v2(column20()))
     open(os.path.join(OUT, 'column-21.html'), 'w').write(v2(column21()))
     open(os.path.join(OUT, 'rss.xml'), 'w').write(rss())
+    # 칼럼·에세이는 네이버 블로그 원문과 같은 글 → 네이버 검색에서만 제외 (Yeti noindex, 2026-12-20). 구글은 그대로.
+    import re as _re, glob as _glob
+    for _f in _glob.glob(os.path.join(OUT, '*.html')):
+        if not _re.match(r'(column|essay)-\d+\.html$', os.path.basename(_f)): continue
+        _s = open(_f).read()
+        if 'name="Yeti"' not in _s:
+            _s = _re.sub(r'(<link rel="canonical"[^>]*>)', r'\1\n<meta name="Yeti" content="noindex">', _s, count=1)
+            open(_f, 'w').write(_s)
     print('built')
