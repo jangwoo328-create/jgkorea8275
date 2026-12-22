@@ -1,6 +1,11 @@
 User-agent: Googlebot
 Allow: /
 
+User-agent: Bingbot
+User-agent: Daumoa
+User-agent: Daum
+Allow: /
+
 User-agent: *
 Disallow: /column-1.html
 Disallow: /column-2.html
